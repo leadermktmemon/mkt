@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T22:31:35.763Z",
+  "generatedAt": "2026-11-28T23:31:30.992Z",
   "since": "2025-01-01",
   "until": "2026-11-28",
   "accounts": [
@@ -5524,11 +5524,11 @@
       "igPurchaseValue": 0
     },
     "2026-11-28": {
-      "facebook": 1782715,
+      "facebook": 1782977,
       "instagram": 30804,
       "messenger": 0,
       "audience_network": 0,
-      "total": 1813519,
+      "total": 1813781,
       "igPurchaseValue": 0
     }
   },
@@ -13236,8 +13236,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 213712,
-      "impressions": 3282,
+      "spend": 213715,
+      "impressions": 3283,
       "reach": 2822,
       "clicks": 147,
       "engagement": 95,
@@ -13294,8 +13294,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 182218,
-      "impressions": 3160,
+      "spend": 182225,
+      "impressions": 3161,
       "reach": 2621,
       "clicks": 108,
       "engagement": 74,
@@ -13323,11 +13323,11 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 180757,
-      "impressions": 2478,
+      "spend": 180792,
+      "impressions": 2479,
       "reach": 1916,
       "clicks": 62,
-      "engagement": 661,
+      "engagement": 662,
       "messages": 8,
       "leads": 0,
       "purchases": 0,
@@ -13352,8 +13352,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 157552,
-      "impressions": 1767,
+      "spend": 157769,
+      "impressions": 1769,
       "reach": 1341,
       "clicks": 53,
       "engagement": 26,
@@ -13361,7 +13361,7 @@
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 1085000,
-      "roas": 6.89
+      "roas": 6.88
     },
     {
       "day": "2026-11-28",
@@ -13469,8 +13469,8 @@
         "images": []
       },
       "spend": 83235,
-      "impressions": 1086,
-      "reach": 918,
+      "impressions": 1087,
+      "reach": 920,
       "clicks": 28,
       "engagement": 184,
       "messages": 5,
@@ -13527,7 +13527,7 @@
         "images": []
       },
       "spend": 75312,
-      "impressions": 1131,
+      "impressions": 1132,
       "reach": 995,
       "clicks": 45,
       "engagement": 313,
@@ -13672,10 +13672,10 @@
         "images": []
       },
       "spend": 66508,
-      "impressions": 1948,
-      "reach": 1830,
+      "impressions": 1949,
+      "reach": 1833,
       "clicks": 78,
-      "engagement": 594,
+      "engagement": 595,
       "messages": 8,
       "leads": 2,
       "purchases": 1,
