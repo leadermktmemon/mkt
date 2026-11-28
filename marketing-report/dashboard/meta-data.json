@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T19:31:33.552Z",
+  "generatedAt": "2026-11-28T20:31:32.750Z",
   "since": "2025-01-01",
   "until": "2026-11-28",
   "accounts": [
@@ -5524,11 +5524,11 @@
       "igPurchaseValue": 0
     },
     "2026-11-28": {
-      "facebook": 1782384,
+      "facebook": 1782530,
       "instagram": 30804,
       "messenger": 0,
       "audience_network": 0,
-      "total": 1813188,
+      "total": 1813334,
       "igPurchaseValue": 0
     }
   },
@@ -13323,11 +13323,11 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 180665,
-      "impressions": 2475,
-      "reach": 1915,
+      "spend": 180699,
+      "impressions": 2476,
+      "reach": 1916,
       "clicks": 62,
-      "engagement": 660,
+      "engagement": 661,
       "messages": 8,
       "leads": 0,
       "purchases": 0,
@@ -13439,11 +13439,11 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 83286,
-      "impressions": 1006,
-      "reach": 779,
+      "spend": 83371,
+      "impressions": 1009,
+      "reach": 782,
       "clicks": 22,
-      "engagement": 193,
+      "engagement": 194,
       "messages": 0,
       "leads": 0,
       "purchases": 0,
@@ -13468,9 +13468,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 83208,
-      "impressions": 1085,
-      "reach": 917,
+      "spend": 83235,
+      "impressions": 1086,
+      "reach": 918,
       "clicks": 28,
       "engagement": 184,
       "messages": 5,
@@ -13614,7 +13614,7 @@
         "images": []
       },
       "spend": 70446,
-      "impressions": 1165,
+      "impressions": 1166,
       "reach": 1056,
       "clicks": 31,
       "engagement": 260,
