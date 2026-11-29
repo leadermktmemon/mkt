@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:32:18.541Z",
+  "generatedAt": "2026-11-29T15:02:01.040Z",
   "source": "lark",
   "period": {
     "days": 582,
@@ -49981,15 +49981,17 @@
       "bc": {},
       "store": {
         "Xã Đàn": 9665000,
+        "Outlet": 831000,
         "Nguyễn Gia Trí": 954000,
         "Lê Văn Sỹ": 3991000,
+        "Xuân Thủy": 850000,
         "Nguyễn Trãi": 2726250
       },
-      "storeRev": 17336250,
-      "storeOnline": 1331000,
-      "storeTarget": 29168120,
-      "custIn": 20,
-      "custBuy": 20,
+      "storeRev": 19017250,
+      "storeOnline": 1816000,
+      "storeTarget": 36854520,
+      "custIn": 28,
+      "custBuy": 28,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -56238,20 +56240,20 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2174174502,
-    "walkinOrders": 4171,
-    "marketingRevenue": 380643358,
-    "marketingOrdersEst": 612,
-    "custIn": 4403,
+    "walkinRevenue": 2175855502,
+    "walkinOrders": 4179,
+    "marketingRevenue": 381128358,
+    "marketingOrdersEst": 613,
+    "custIn": 4411,
     "closeRate": 95,
     "marketingPct": 15
   },
   "sales": {
-    "totalRevenue": 2600852001,
+    "totalRevenue": 2602533001,
     "salesCount": 686,
     "byType": {
       "Online": 426677499,
-      "Cửa hàng": 2174174502
+      "Cửa hàng": 2175855502
     },
     "onlinePct": 16,
     "storePct": 84
@@ -56268,20 +56270,20 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 384235006,
-    "walkinOrders": 760,
-    "marketingRevenue": 83531202,
-    "marketingOrdersEst": 142,
-    "custIn": 804,
+    "walkinRevenue": 385916006,
+    "walkinOrders": 768,
+    "marketingRevenue": 84016202,
+    "marketingOrdersEst": 143,
+    "custIn": 812,
     "closeRate": 95,
     "marketingPct": 18
   },
   "weekSales": {
-    "totalRevenue": 451165506,
+    "totalRevenue": 452846506,
     "salesCount": 114,
     "byType": {
       "Online": 66930500,
-      "Cửa hàng": 384235006
+      "Cửa hàng": 385916006
     },
     "onlinePct": 15,
     "storePct": 85
