@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:31:39.164Z",
+  "generatedAt": "2026-11-30T17:31:40.435Z",
   "since": "2025-01-01",
   "until": "2026-11-30",
   "accounts": [
@@ -5540,11 +5540,11 @@
       "igPurchaseValue": 195000
     },
     "2026-11-30": {
-      "facebook": 1820754,
-      "instagram": 42530,
+      "facebook": 1836364,
+      "instagram": 44400,
       "messenger": 0,
       "audience_network": 0,
-      "total": 1863284,
+      "total": 1880764,
       "igPurchaseValue": 370000
     }
   },
@@ -13745,16 +13745,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 334629,
-      "impressions": 2349,
-      "reach": 1438,
-      "clicks": 79,
+      "spend": 339608,
+      "impressions": 2414,
+      "reach": 1468,
+      "clicks": 80,
       "engagement": 44,
       "messages": 3,
       "leads": 4,
       "purchases": 1,
       "purchaseValue": 330000,
-      "roas": 0.99
+      "roas": 0.97
     },
     {
       "day": "2026-11-30",
@@ -13774,16 +13774,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 232789,
-      "impressions": 1592,
-      "reach": 904,
-      "clicks": 48,
-      "engagement": 289,
+      "spend": 235436,
+      "impressions": 1617,
+      "reach": 921,
+      "clicks": 49,
+      "engagement": 297,
       "messages": 2,
       "leads": 2,
       "purchases": 2,
       "purchaseValue": 825000,
-      "roas": 3.54
+      "roas": 3.5
     },
     {
       "day": "2026-11-30",
@@ -13803,16 +13803,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 226873,
-      "impressions": 3675,
-      "reach": 2853,
-      "clicks": 121,
-      "engagement": 85,
+      "spend": 228399,
+      "impressions": 3724,
+      "reach": 2908,
+      "clicks": 123,
+      "engagement": 86,
       "messages": 6,
       "leads": 0,
       "purchases": 0,
       "purchaseValue": 950000,
-      "roas": 4.19
+      "roas": 4.16
     },
     {
       "day": "2026-11-30",
@@ -13832,9 +13832,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 213294,
-      "impressions": 1925,
-      "reach": 1245,
+      "spend": 214427,
+      "impressions": 1954,
+      "reach": 1260,
       "clicks": 67,
       "engagement": 38,
       "messages": 9,
@@ -13861,16 +13861,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 122372,
-      "impressions": 3600,
-      "reach": 3266,
-      "clicks": 130,
-      "engagement": 998,
+      "spend": 123792,
+      "impressions": 3650,
+      "reach": 3297,
+      "clicks": 134,
+      "engagement": 1023,
       "messages": 15,
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 229000,
-      "roas": 1.87
+      "roas": 1.85
     },
     {
       "day": "2026-11-30",
@@ -13890,11 +13890,11 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 119925,
-      "impressions": 2848,
-      "reach": 2519,
+      "spend": 120578,
+      "impressions": 2875,
+      "reach": 2551,
       "clicks": 72,
-      "engagement": 554,
+      "engagement": 563,
       "messages": 11,
       "leads": 0,
       "purchases": 0,
@@ -13919,12 +13919,12 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 117779,
-      "impressions": 2544,
-      "reach": 2241,
-      "clicks": 68,
-      "engagement": 766,
-      "messages": 6,
+      "spend": 119350,
+      "impressions": 2579,
+      "reach": 2278,
+      "clicks": 70,
+      "engagement": 782,
+      "messages": 7,
       "leads": 0,
       "purchases": 0,
       "purchaseValue": 0,
@@ -13948,16 +13948,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 82816,
-      "impressions": 1387,
-      "reach": 1178,
-      "clicks": 39,
-      "engagement": 279,
+      "spend": 83375,
+      "impressions": 1404,
+      "reach": 1193,
+      "clicks": 40,
+      "engagement": 281,
       "messages": 3,
       "leads": 4,
       "purchases": 2,
       "purchaseValue": 2149000,
-      "roas": 25.95
+      "roas": 25.78
     },
     {
       "day": "2026-11-30",
@@ -13977,16 +13977,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 79757,
-      "impressions": 1411,
-      "reach": 1207,
+      "spend": 80074,
+      "impressions": 1425,
+      "reach": 1218,
       "clicks": 42,
-      "engagement": 406,
+      "engagement": 409,
       "messages": 10,
       "leads": 4,
       "purchases": 2,
       "purchaseValue": 640000,
-      "roas": 8.02
+      "roas": 7.99
     },
     {
       "day": "2026-11-30",
@@ -14006,11 +14006,11 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 72231,
-      "impressions": 589,
-      "reach": 429,
-      "clicks": 14,
-      "engagement": 9,
+      "spend": 72691,
+      "impressions": 599,
+      "reach": 436,
+      "clicks": 15,
+      "engagement": 10,
       "messages": 1,
       "leads": 0,
       "purchases": 0,
@@ -14035,11 +14035,11 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 71691,
-      "impressions": 773,
-      "reach": 596,
+      "spend": 72191,
+      "impressions": 784,
+      "reach": 603,
       "clicks": 24,
-      "engagement": 141,
+      "engagement": 144,
       "messages": 3,
       "leads": 0,
       "purchases": 0,
