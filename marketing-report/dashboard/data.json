@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:42:28.221Z",
+  "generatedAt": "2026-11-30T11:02:53.892Z",
   "source": "lark",
   "period": {
     "days": 583,
@@ -50034,15 +50034,16 @@
       "brands": {},
       "bc": {},
       "store": {
+        "Outlet": 539000,
         "Lê Văn Sỹ": 1540000,
         "Nguyễn Gia Trí": 1135000,
         "Nguyễn Trãi": 4347500
       },
-      "storeRev": 7022500,
+      "storeRev": 7561500,
       "storeOnline": 1190000,
-      "storeTarget": 13112000,
-      "custIn": 8,
-      "custBuy": 8,
+      "storeTarget": 14152000,
+      "custIn": 12,
+      "custBuy": 11,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -56638,20 +56639,20 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2139948752,
-    "walkinOrders": 4117,
+    "walkinRevenue": 2140487752,
+    "walkinOrders": 4120,
     "marketingRevenue": 379559608,
     "marketingOrdersEst": 604,
-    "custIn": 4346,
+    "custIn": 4350,
     "closeRate": 95,
     "marketingPct": 15
   },
   "sales": {
-    "totalRevenue": 2558398251,
+    "totalRevenue": 2558937251,
     "salesCount": 666,
     "byType": {
       "Online": 418449499,
-      "Cửa hàng": 2139948752
+      "Cửa hàng": 2140487752
     },
     "onlinePct": 16,
     "storePct": 84
@@ -56668,20 +56669,20 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 7022500,
-    "walkinOrders": 8,
+    "walkinRevenue": 7561500,
+    "walkinOrders": 11,
     "marketingRevenue": 1190000,
     "marketingOrdersEst": 0,
-    "custIn": 8,
-    "closeRate": 100,
+    "custIn": 12,
+    "closeRate": 92,
     "marketingPct": 14
   },
   "weekSales": {
-    "totalRevenue": 7022500,
+    "totalRevenue": 7561500,
     "salesCount": 0,
     "byType": {
       "Online": 0,
-      "Cửa hàng": 7022500
+      "Cửa hàng": 7561500
     },
     "onlinePct": 0,
     "storePct": 100
