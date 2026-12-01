@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T20:31:30.379Z",
+  "generatedAt": "2026-12-01T21:31:38.064Z",
   "since": "2025-01-01",
   "until": "2026-12-01",
   "accounts": [
@@ -5548,11 +5548,11 @@
       "igPurchaseValue": 370000
     },
     "2026-12-01": {
-      "facebook": 1699861,
-      "instagram": 45081,
+      "facebook": 1700388,
+      "instagram": 45091,
       "messenger": 0,
       "audience_network": 0,
-      "total": 1744942,
+      "total": 1745479,
       "igPurchaseValue": 0
     }
   },
@@ -14217,8 +14217,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 226722,
-      "impressions": 3660,
+      "spend": 226785,
+      "impressions": 3662,
       "reach": 2829,
       "clicks": 149,
       "engagement": 112,
@@ -14246,8 +14246,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 213226,
-      "impressions": 2221,
+      "spend": 213524,
+      "impressions": 2222,
       "reach": 1480,
       "clicks": 68,
       "engagement": 42,
@@ -14333,8 +14333,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 113704,
-      "impressions": 2841,
+      "spend": 113709,
+      "impressions": 2842,
       "reach": 2429,
       "clicks": 74,
       "engagement": 878,
@@ -14362,8 +14362,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 112979,
-      "impressions": 3913,
+      "spend": 113030,
+      "impressions": 3914,
       "reach": 3632,
       "clicks": 150,
       "engagement": 1040,
@@ -14420,9 +14420,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 109784,
-      "impressions": 1838,
-      "reach": 1588,
+      "spend": 109849,
+      "impressions": 1839,
+      "reach": 1591,
       "clicks": 58,
       "engagement": 404,
       "messages": 13,
@@ -14449,9 +14449,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 102608,
-      "impressions": 2832,
-      "reach": 2525,
+      "spend": 102663,
+      "impressions": 2834,
+      "reach": 2528,
       "clicks": 67,
       "engagement": 593,
       "messages": 9,
