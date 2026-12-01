@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-01T17:02:18.598Z",
+  "generatedAt": "2026-12-01T17:13:20.215Z",
   "source": "lark",
   "period": {
-    "days": 584,
+    "days": 585,
     "fromDate": "2025-01-01",
-    "toDate": "2026-12-01"
+    "toDate": "2026-12-02"
   },
   "channels": [
     "Facebook",
@@ -50127,6 +50127,49 @@
       "metaTotal": 1708634,
       "metaIgPixelRev": 0,
       "googleAds": 0
+    },
+    {
+      "day": "2026-12-02",
+      "online": {},
+      "onlineRev": 0,
+      "onlineRev31": 0,
+      "onlineOrders": 0,
+      "onlineProducts": 0,
+      "onlineTarget": 0,
+      "fbAds": 0,
+      "ggAds": 0,
+      "social": 0,
+      "brands": {},
+      "bc": {},
+      "store": {},
+      "storeRev": 0,
+      "storeOnline": 0,
+      "storeTarget": 0,
+      "custIn": 0,
+      "custBuy": 0,
+      "memonRev": 0,
+      "leadRaw": 0,
+      "leadQual": 0,
+      "leadL4": 0,
+      "leadFB": 0,
+      "leadL4FB": 0,
+      "leadFBAds": 0,
+      "leadL4FBAds": 0,
+      "leadL5FB": 0,
+      "leadIG": 0,
+      "leadL4IG": 0,
+      "leadL5IG": 0,
+      "leadZalo": 0,
+      "leadL4Zalo": 0,
+      "leadL5Zalo": 0,
+      "leadWeb": 0,
+      "leadL5Web": 0,
+      "leadL5FBAds": 0,
+      "metaFb": 0,
+      "metaIg": 0,
+      "metaTotal": 0,
+      "metaIgPixelRev": 0,
+      "googleAds": 0
     }
   ],
   "creativeMap": {
@@ -56811,29 +56854,29 @@
   ],
   "memonBills": [],
   "marketing": {
-    "onlineRevenue": 426616000,
-    "onlineOrders": 678,
-    "onlineAov": 629227,
+    "onlineRevenue": 403225500,
+    "onlineOrders": 647,
+    "onlineAov": 623223,
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2144738602,
-    "walkinOrders": 4153,
-    "marketingRevenue": 404130108,
-    "marketingOrdersEst": 642,
-    "custIn": 4390,
+    "walkinRevenue": 2092336852,
+    "walkinOrders": 4063,
+    "marketingRevenue": 397335107,
+    "marketingOrdersEst": 638,
+    "custIn": 4296,
     "closeRate": 95,
     "marketingPct": 16
   },
   "sales": {
-    "totalRevenue": 2571354602,
-    "salesCount": 678,
+    "totalRevenue": 2495562352,
+    "salesCount": 647,
     "byType": {
-      "Online": 426616000,
-      "Cửa hàng": 2144738602
+      "Online": 403225500,
+      "Cửa hàng": 2092336852
     },
-    "onlinePct": 17,
-    "storePct": 83
+    "onlinePct": 16,
+    "storePct": 84
   },
   "brands": {
     "Bemori": 0,
@@ -56873,7 +56916,7 @@
   "weekPeriod": {
     "from": "2026-11-30",
     "to": "2026-12-02",
-    "days": 2
+    "days": 3
   },
   "monthlyTargets": {
     "2025-01": 860000000,
