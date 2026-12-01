@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T19:31:33.605Z",
+  "generatedAt": "2026-12-01T20:31:30.379Z",
   "since": "2025-01-01",
   "until": "2026-12-01",
   "accounts": [
@@ -5548,11 +5548,11 @@
       "igPurchaseValue": 370000
     },
     "2026-12-01": {
-      "facebook": 1699466,
+      "facebook": 1699861,
       "instagram": 45081,
       "messenger": 0,
       "audience_network": 0,
-      "total": 1744547,
+      "total": 1744942,
       "igPurchaseValue": 0
     }
   },
@@ -14246,9 +14246,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 213039,
-      "impressions": 2219,
-      "reach": 1478,
+      "spend": 213226,
+      "impressions": 2221,
+      "reach": 1480,
       "clicks": 68,
       "engagement": 42,
       "messages": 6,
@@ -14275,8 +14275,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 201959,
-      "impressions": 1626,
+      "spend": 202053,
+      "impressions": 1627,
       "reach": 929,
       "clicks": 37,
       "engagement": 269,
@@ -14362,8 +14362,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 112928,
-      "impressions": 3912,
+      "spend": 112979,
+      "impressions": 3913,
       "reach": 3632,
       "clicks": 150,
       "engagement": 1040,
@@ -14393,9 +14393,9 @@
       },
       "spend": 110471,
       "impressions": 2237,
-      "reach": 1974,
+      "reach": 1976,
       "clicks": 66,
-      "engagement": 613,
+      "engagement": 614,
       "messages": 14,
       "leads": 2,
       "purchases": 0,
@@ -14420,8 +14420,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 109774,
-      "impressions": 1837,
+      "spend": 109784,
+      "impressions": 1838,
       "reach": 1588,
       "clicks": 58,
       "engagement": 404,
@@ -14449,11 +14449,11 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 102555,
-      "impressions": 2830,
+      "spend": 102608,
+      "impressions": 2832,
       "reach": 2525,
       "clicks": 67,
-      "engagement": 592,
+      "engagement": 593,
       "messages": 9,
       "leads": 0,
       "purchases": 0,
