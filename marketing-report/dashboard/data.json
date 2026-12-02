@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:32:25.429Z",
+  "generatedAt": "2026-12-02T16:02:04.472Z",
   "source": "lark",
   "period": {
     "days": 585,
@@ -50142,20 +50142,22 @@
       "brands": {},
       "bc": {},
       "store": {
-        "Nguyễn Trãi": 1941500,
+        "Nguyễn Trãi": 7524750,
         "Outlet": 1064000,
-        "Nguyễn Gia Trí": 1134000,
-        "Xuân Thủy": 8721250,
-        "Xã Đàn": 3899000,
-        "Cầu Giấy": 1195000,
-        "Bạch Mai": 2190000,
-        "Lê Văn Sỹ": 1627500
+        "Nguyễn Gia Trí": 4319500,
+        "Xuân Thủy": 9206250,
+        "Láng": 1611000,
+        "Xã Đàn": 4544000,
+        "Nguyễn Văn Cừ": 5602000,
+        "Cầu Giấy": 7166750,
+        "Bạch Mai": 7033000,
+        "Lê Văn Sỹ": 4480000
       },
-      "storeRev": 21772250,
-      "storeOnline": 5795000,
-      "storeTarget": 26850000,
-      "custIn": 48,
-      "custBuy": 43,
+      "storeRev": 52551250,
+      "storeOnline": 19606000,
+      "storeTarget": 41550000,
+      "custIn": 117,
+      "custBuy": 108,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -57037,20 +57039,20 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2114109102,
-    "walkinOrders": 4106,
-    "marketingRevenue": 403130107,
-    "marketingOrdersEst": 647,
-    "custIn": 4344,
+    "walkinRevenue": 2144888102,
+    "walkinOrders": 4171,
+    "marketingRevenue": 416941107,
+    "marketingOrdersEst": 669,
+    "custIn": 4413,
     "closeRate": 95,
     "marketingPct": 16
   },
   "sales": {
-    "totalRevenue": 2517334602,
+    "totalRevenue": 2548113602,
     "salesCount": 647,
     "byType": {
       "Online": 403225500,
-      "Cửa hàng": 2114109102
+      "Cửa hàng": 2144888102
     },
     "onlinePct": 16,
     "storePct": 84
@@ -57067,23 +57069,23 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 122069000,
-    "walkinOrders": 253,
-    "marketingRevenue": 41089500,
-    "marketingOrdersEst": 60,
-    "custIn": 274,
-    "closeRate": 92,
-    "marketingPct": 25
+    "walkinRevenue": 152848000,
+    "walkinOrders": 318,
+    "marketingRevenue": 54900500,
+    "marketingOrdersEst": 81,
+    "custIn": 343,
+    "closeRate": 93,
+    "marketingPct": 26
   },
   "weekSales": {
-    "totalRevenue": 134319500,
+    "totalRevenue": 165098500,
     "salesCount": 18,
     "byType": {
       "Online": 12250500,
-      "Cửa hàng": 122069000
+      "Cửa hàng": 152848000
     },
-    "onlinePct": 9,
-    "storePct": 91
+    "onlinePct": 7,
+    "storePct": 93
   },
   "weekBrands": {
     "Bemori": 0,
