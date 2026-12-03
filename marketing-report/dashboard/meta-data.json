@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T19:31:29.674Z",
+  "generatedAt": "2026-12-03T20:31:39.071Z",
   "since": "2025-01-01",
   "until": "2026-12-03",
   "accounts": [
@@ -5564,11 +5564,11 @@
       "igPurchaseValue": 0
     },
     "2026-12-03": {
-      "facebook": 1524363,
-      "instagram": 50191,
+      "facebook": 1524471,
+      "instagram": 50172,
       "messenger": 0,
       "audience_network": 0,
-      "total": 1581577,
+      "total": 1581663,
       "igPurchaseValue": 0
     }
   },
@@ -14784,9 +14784,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 93714,
-      "impressions": 1273,
-      "reach": 926,
+      "spend": 93760,
+      "impressions": 1275,
+      "reach": 928,
       "clicks": 29,
       "engagement": 12,
       "messages": 1,
