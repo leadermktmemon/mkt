@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T22:31:53.911Z",
+  "generatedAt": "2026-12-05T23:31:32.200Z",
   "since": "2025-01-01",
   "until": "2026-12-05",
   "accounts": [
@@ -5580,11 +5580,11 @@
       "igPurchaseValue": 0
     },
     "2026-12-05": {
-      "facebook": 2050455,
+      "facebook": 2050614,
       "instagram": 76279,
       "messenger": 0,
       "audience_network": 0,
-      "total": 2131024,
+      "total": 2131183,
       "igPurchaseValue": 234000
     }
   },
@@ -15555,8 +15555,8 @@
         "images": []
       },
       "spend": 197401,
-      "impressions": 1418,
-      "reach": 974,
+      "impressions": 1419,
+      "reach": 975,
       "clicks": 72,
       "engagement": 36,
       "messages": 3,
@@ -15642,7 +15642,7 @@
         "images": []
       },
       "spend": 136208,
-      "impressions": 1504,
+      "impressions": 1505,
       "reach": 1122,
       "clicks": 40,
       "engagement": 25,
@@ -15670,11 +15670,11 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 134418,
-      "impressions": 4275,
+      "spend": 134437,
+      "impressions": 4277,
       "reach": 3731,
       "clicks": 116,
-      "engagement": 1279,
+      "engagement": 1280,
       "messages": 7,
       "leads": 0,
       "purchases": 0,
@@ -15815,16 +15815,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 94487,
-      "impressions": 5256,
-      "reach": 4906,
+      "spend": 94533,
+      "impressions": 5259,
+      "reach": 4913,
       "clicks": 172,
       "engagement": 1454,
       "messages": 25,
       "leads": 2,
       "purchases": 0,
       "purchaseValue": 389000,
-      "roas": 4.12
+      "roas": 4.11
     },
     {
       "day": "2026-12-05",
@@ -15859,35 +15859,6 @@
       "day": "2026-12-05",
       "account": "Pa15",
       "bm": "BM1",
-      "id": "120249490243050340",
-      "name": "04.12. Cánh cụt yếm caro nuông chiều (reel)",
-      "status": "ACTIVE",
-      "objective": "OUTCOME_SALES",
-      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
-      "thumb": "thumbs/120249490243050340.jpg",
-      "creative": {
-        "title": "",
-        "body": "nó hạnh phúc gì đâu\n#Bemori #gaubong #quatang",
-        "cta": "MESSAGE_PAGE",
-        "linkUrl": "",
-        "imageUrl": "",
-        "images": []
-      },
-      "spend": 88804,
-      "impressions": 1536,
-      "reach": 1240,
-      "clicks": 26,
-      "engagement": 275,
-      "messages": 2,
-      "leads": 2,
-      "purchases": 0,
-      "purchaseValue": 0,
-      "roas": 0
-    },
-    {
-      "day": "2026-12-05",
-      "account": "Pa15",
-      "bm": "BM1",
       "id": "120249490243040340",
       "name": "04.12. Noel – cánh cụt còn 3 tuần (reel)",
       "status": "ACTIVE",
@@ -15902,13 +15873,42 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 88626,
-      "impressions": 1239,
+      "spend": 88843,
+      "impressions": 1241,
       "reach": 1013,
       "clicks": 15,
-      "engagement": 257,
+      "engagement": 258,
       "messages": 0,
       "leads": 0,
+      "purchases": 0,
+      "purchaseValue": 0,
+      "roas": 0
+    },
+    {
+      "day": "2026-12-05",
+      "account": "Pa15",
+      "bm": "BM1",
+      "id": "120249490243050340",
+      "name": "04.12. Cánh cụt yếm caro nuông chiều (reel)",
+      "status": "ACTIVE",
+      "objective": "OUTCOME_SALES",
+      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
+      "thumb": "thumbs/120249490243050340.jpg",
+      "creative": {
+        "title": "",
+        "body": "nó hạnh phúc gì đâu\n#Bemori #gaubong #quatang",
+        "cta": "MESSAGE_PAGE",
+        "linkUrl": "",
+        "imageUrl": "",
+        "images": []
+      },
+      "spend": 88831,
+      "impressions": 1537,
+      "reach": 1240,
+      "clicks": 26,
+      "engagement": 275,
+      "messages": 2,
+      "leads": 2,
       "purchases": 0,
       "purchaseValue": 0,
       "roas": 0
@@ -16018,16 +16018,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 83610,
-      "impressions": 1127,
-      "reach": 914,
+      "spend": 83682,
+      "impressions": 1130,
+      "reach": 917,
       "clicks": 17,
       "engagement": 190,
       "messages": 1,
       "leads": 0,
       "purchases": 1,
       "purchaseValue": 998000,
-      "roas": 11.94
+      "roas": 11.93
     },
     {
       "day": "2026-12-05",
