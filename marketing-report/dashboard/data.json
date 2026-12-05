@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T17:00:00.625Z",
+  "generatedAt": "2026-12-05T17:01:49.427Z",
   "source": "lark",
   "period": {
-    "days": 588,
+    "days": 589,
     "fromDate": "2025-01-01",
-    "toDate": "2026-12-05"
+    "toDate": "2026-12-06"
   },
   "channels": [
     "Facebook",
@@ -50343,6 +50343,49 @@
       "metaTotal": 2088432,
       "metaIgPixelRev": 234000,
       "googleAds": 0
+    },
+    {
+      "day": "2026-12-06",
+      "online": {},
+      "onlineRev": 0,
+      "onlineRev31": 0,
+      "onlineOrders": 0,
+      "onlineProducts": 0,
+      "onlineTarget": 0,
+      "fbAds": 0,
+      "ggAds": 0,
+      "social": 0,
+      "brands": {},
+      "bc": {},
+      "store": {},
+      "storeRev": 0,
+      "storeOnline": 0,
+      "storeTarget": 0,
+      "custIn": 0,
+      "custBuy": 0,
+      "memonRev": 0,
+      "leadRaw": 0,
+      "leadQual": 0,
+      "leadL4": 0,
+      "leadFB": 0,
+      "leadL4FB": 0,
+      "leadFBAds": 0,
+      "leadL4FBAds": 0,
+      "leadL5FB": 0,
+      "leadIG": 0,
+      "leadL4IG": 0,
+      "leadL5IG": 0,
+      "leadZalo": 0,
+      "leadL4Zalo": 0,
+      "leadL5Zalo": 0,
+      "leadWeb": 0,
+      "leadL5Web": 0,
+      "leadL5FBAds": 0,
+      "metaFb": 0,
+      "metaIg": 0,
+      "metaTotal": 0,
+      "metaIgPixelRev": 0,
+      "googleAds": 0
     }
   ],
   "creativeMap": {
@@ -58278,26 +58321,26 @@
   ],
   "memonBills": [],
   "marketing": {
-    "onlineRevenue": 374049500,
-    "onlineOrders": 603,
-    "onlineAov": 620314,
+    "onlineRevenue": 357707000,
+    "onlineOrders": 579,
+    "onlineAov": 617801,
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2218485603,
-    "walkinOrders": 4342,
-    "marketingRevenue": 431812107,
-    "marketingOrdersEst": 696,
-    "custIn": 4586,
+    "walkinRevenue": 2150245103,
+    "walkinOrders": 4218,
+    "marketingRevenue": 418601607,
+    "marketingOrdersEst": 678,
+    "custIn": 4453,
     "closeRate": 95,
     "marketingPct": 16
   },
   "sales": {
-    "totalRevenue": 2592535103,
-    "salesCount": 603,
+    "totalRevenue": 2507952103,
+    "salesCount": 579,
     "byType": {
-      "Online": 374049500,
-      "Cửa hàng": 2218485603
+      "Online": 357707000,
+      "Cửa hàng": 2150245103
     },
     "onlinePct": 14,
     "storePct": 86
@@ -58340,7 +58383,7 @@
   "weekPeriod": {
     "from": "2026-11-30",
     "to": "2026-12-06",
-    "days": 6
+    "days": 7
   },
   "monthlyTargets": {
     "2025-01": 860000000,
