@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:31:36.837Z",
+  "generatedAt": "2026-12-05T21:31:32.102Z",
   "since": "2025-01-01",
   "until": "2026-12-05",
   "accounts": [
@@ -5580,11 +5580,11 @@
       "igPurchaseValue": 0
     },
     "2026-12-05": {
-      "facebook": 2050144,
+      "facebook": 2050249,
       "instagram": 76279,
       "messenger": 0,
       "audience_network": 0,
-      "total": 2130713,
+      "total": 2130818,
       "igPurchaseValue": 234000
     }
   },
@@ -15612,9 +15612,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 144292,
-      "impressions": 2661,
-      "reach": 2200,
+      "spend": 144322,
+      "impressions": 2663,
+      "reach": 2201,
       "clicks": 126,
       "engagement": 89,
       "messages": 9,
@@ -15641,8 +15641,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 136186,
-      "impressions": 1503,
+      "spend": 136208,
+      "impressions": 1504,
       "reach": 1122,
       "clicks": 40,
       "engagement": 25,
@@ -15650,7 +15650,7 @@
       "leads": 4,
       "purchases": 3,
       "purchaseValue": 1620000,
-      "roas": 11.9
+      "roas": 11.89
     },
     {
       "day": "2026-12-05",
@@ -15670,8 +15670,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 134408,
-      "impressions": 4274,
+      "spend": 134418,
+      "impressions": 4275,
       "reach": 3731,
       "clicks": 116,
       "engagement": 1279,
@@ -15699,8 +15699,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 110760,
-      "impressions": 1659,
+      "spend": 110771,
+      "impressions": 1660,
       "reach": 1243,
       "clicks": 21,
       "engagement": 245,
@@ -15815,9 +15815,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 94478,
-      "impressions": 5255,
-      "reach": 4905,
+      "spend": 94487,
+      "impressions": 5256,
+      "reach": 4906,
       "clicks": 172,
       "engagement": 1454,
       "messages": 25,
@@ -15989,11 +15989,11 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 83962,
-      "impressions": 1448,
+      "spend": 83985,
+      "impressions": 1449,
       "reach": 1337,
       "clicks": 44,
-      "engagement": 354,
+      "engagement": 355,
       "messages": 7,
       "leads": 2,
       "purchases": 0,
