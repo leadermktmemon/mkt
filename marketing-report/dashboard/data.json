@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T02:32:13.783Z",
+  "generatedAt": "2026-12-06T03:02:00.772Z",
   "source": "lark",
   "period": {
     "days": 589,
@@ -50357,8 +50357,10 @@
       "social": 0,
       "brands": {},
       "bc": {},
-      "store": {},
-      "storeRev": 0,
+      "store": {
+        "Bạch Mai": 230000
+      },
+      "storeRev": 230000,
       "storeOnline": 0,
       "storeTarget": 0,
       "custIn": 0,
@@ -58621,7 +58623,7 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2150245103,
+    "walkinRevenue": 2150475103,
     "walkinOrders": 4218,
     "marketingRevenue": 418601607,
     "marketingOrdersEst": 678,
@@ -58630,11 +58632,11 @@
     "marketingPct": 16
   },
   "sales": {
-    "totalRevenue": 2507952103,
+    "totalRevenue": 2508182103,
     "salesCount": 579,
     "byType": {
       "Online": 357707000,
-      "Cửa hàng": 2150245103
+      "Cửa hàng": 2150475103
     },
     "onlinePct": 14,
     "storePct": 86
@@ -58651,7 +58653,7 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 387904751,
+    "walkinRevenue": 388134751,
     "walkinOrders": 786,
     "marketingRevenue": 106941000,
     "marketingOrdersEst": 170,
@@ -58660,11 +58662,11 @@
     "marketingPct": 22
   },
   "weekSales": {
-    "totalRevenue": 413020251,
+    "totalRevenue": 413250251,
     "salesCount": 40,
     "byType": {
       "Online": 25115500,
-      "Cửa hàng": 387904751
+      "Cửa hàng": 388134751
     },
     "onlinePct": 6,
     "storePct": 94
