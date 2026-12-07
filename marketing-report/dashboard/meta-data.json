@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:31:41.576Z",
+  "generatedAt": "2026-12-07T18:31:35.173Z",
   "since": "2025-01-01",
   "until": "2026-12-07",
   "accounts": [
@@ -5596,11 +5596,11 @@
       "igPurchaseValue": 0
     },
     "2026-12-07": {
-      "facebook": 3044592,
-      "instagram": 110761,
+      "facebook": 3049270,
+      "instagram": 110722,
       "messenger": 0,
       "audience_network": 0,
-      "total": 3163343,
+      "total": 3167980,
       "igPurchaseValue": 0
     }
   },
@@ -16672,8 +16672,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 308115,
-      "impressions": 2159,
+      "spend": 308372,
+      "impressions": 2161,
       "reach": 1621,
       "clicks": 59,
       "engagement": 36,
@@ -16681,7 +16681,7 @@
       "leads": 4,
       "purchases": 1,
       "purchaseValue": 350000,
-      "roas": 1.14
+      "roas": 1.13
     },
     {
       "day": "2026-12-07",
@@ -16701,9 +16701,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 188869,
-      "impressions": 1297,
-      "reach": 759,
+      "spend": 190360,
+      "impressions": 1299,
+      "reach": 760,
       "clicks": 24,
       "engagement": 203,
       "messages": 4,
@@ -16730,8 +16730,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 179166,
-      "impressions": 1275,
+      "spend": 179670,
+      "impressions": 1278,
       "reach": 872,
       "clicks": 36,
       "engagement": 19,
@@ -16739,7 +16739,7 @@
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 780000,
-      "roas": 4.35
+      "roas": 4.34
     },
     {
       "day": "2026-12-07",
@@ -16759,8 +16759,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 173668,
-      "impressions": 2434,
+      "spend": 173724,
+      "impressions": 2436,
       "reach": 1905,
       "clicks": 84,
       "engagement": 60,
@@ -16788,11 +16788,11 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 112548,
-      "impressions": 3411,
+      "spend": 112637,
+      "impressions": 3413,
       "reach": 3048,
       "clicks": 44,
-      "engagement": 544,
+      "engagement": 545,
       "messages": 4,
       "leads": 0,
       "purchases": 0,
@@ -16817,11 +16817,11 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 107076,
-      "impressions": 5787,
-      "reach": 5193,
+      "spend": 107248,
+      "impressions": 5799,
+      "reach": 5196,
       "clicks": 134,
-      "engagement": 2019,
+      "engagement": 2022,
       "messages": 8,
       "leads": 0,
       "purchases": 0,
@@ -16846,16 +16846,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 104175,
-      "impressions": 3068,
-      "reach": 2881,
+      "spend": 104279,
+      "impressions": 3072,
+      "reach": 2889,
       "clicks": 79,
-      "engagement": 825,
+      "engagement": 827,
       "messages": 6,
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 355000,
-      "roas": 3.41
+      "roas": 3.4
     },
     {
       "day": "2026-12-07",
@@ -16875,11 +16875,11 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 101557,
-      "impressions": 6532,
+      "spend": 101590,
+      "impressions": 6534,
       "reach": 6024,
       "clicks": 200,
-      "engagement": 1708,
+      "engagement": 1712,
       "messages": 36,
       "leads": 0,
       "purchases": 0,
@@ -16904,8 +16904,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 99872,
-      "impressions": 1697,
+      "spend": 99962,
+      "impressions": 1698,
       "reach": 1424,
       "clicks": 38,
       "engagement": 276,
@@ -16933,8 +16933,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 96864,
-      "impressions": 847,
+      "spend": 96970,
+      "impressions": 849,
       "reach": 695,
       "clicks": 31,
       "engagement": 15,
@@ -16942,7 +16942,7 @@
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 900000,
-      "roas": 9.29
+      "roas": 9.28
     },
     {
       "day": "2026-12-07",
@@ -16962,8 +16962,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 95771,
-      "impressions": 631,
+      "spend": 95812,
+      "impressions": 632,
       "reach": 485,
       "clicks": 23,
       "engagement": 13,
@@ -16991,9 +16991,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 94031,
-      "impressions": 1199,
-      "reach": 998,
+      "spend": 94212,
+      "impressions": 1202,
+      "reach": 1000,
       "clicks": 18,
       "engagement": 229,
       "messages": 2,
@@ -17107,8 +17107,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 92950,
-      "impressions": 1477,
+      "spend": 92966,
+      "impressions": 1478,
       "reach": 1173,
       "clicks": 26,
       "engagement": 271,
@@ -17194,12 +17194,41 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 91513,
-      "impressions": 1439,
+      "spend": 91556,
+      "impressions": 1440,
       "reach": 1227,
       "clicks": 27,
       "engagement": 211,
       "messages": 1,
+      "leads": 0,
+      "purchases": 0,
+      "purchaseValue": 0,
+      "roas": 0
+    },
+    {
+      "day": "2026-12-07",
+      "account": "Pa15",
+      "bm": "BM1",
+      "id": "120249473196350340",
+      "name": "03.12. Noel – ẻm đòi 1 xe gấu (reel)",
+      "status": "ACTIVE",
+      "objective": "OUTCOME_SALES",
+      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
+      "thumb": "thumbs/120249473196350340.jpg",
+      "creative": {
+        "title": "",
+        "body": "Chắc ý ẻm là 1 xe :))) #bemori #HugTeddyUnboxLove #quatang #xmas #christmas #noel",
+        "cta": "MESSAGE_PAGE",
+        "linkUrl": "",
+        "imageUrl": "",
+        "images": []
+      },
+      "spend": 91288,
+      "impressions": 1962,
+      "reach": 1704,
+      "clicks": 31,
+      "engagement": 347,
+      "messages": 6,
       "leads": 0,
       "purchases": 0,
       "purchaseValue": 0,
@@ -17223,9 +17252,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 90978,
-      "impressions": 923,
-      "reach": 751,
+      "spend": 91057,
+      "impressions": 926,
+      "reach": 756,
       "clicks": 24,
       "engagement": 14,
       "messages": 0,
@@ -17267,35 +17296,6 @@
       "day": "2026-12-07",
       "account": "Pa15",
       "bm": "BM1",
-      "id": "120249473196350340",
-      "name": "03.12. Noel – ẻm đòi 1 xe gấu (reel)",
-      "status": "ACTIVE",
-      "objective": "OUTCOME_SALES",
-      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
-      "thumb": "thumbs/120249473196350340.jpg",
-      "creative": {
-        "title": "",
-        "body": "Chắc ý ẻm là 1 xe :))) #bemori #HugTeddyUnboxLove #quatang #xmas #christmas #noel",
-        "cta": "MESSAGE_PAGE",
-        "linkUrl": "",
-        "imageUrl": "",
-        "images": []
-      },
-      "spend": 90586,
-      "impressions": 1959,
-      "reach": 1702,
-      "clicks": 31,
-      "engagement": 346,
-      "messages": 6,
-      "leads": 0,
-      "purchases": 0,
-      "purchaseValue": 0,
-      "roas": 0
-    },
-    {
-      "day": "2026-12-07",
-      "account": "Pa15",
-      "bm": "BM1",
       "id": "120249473196320340",
       "name": "03.12. Noel – Teddy ôm ngủ thay anh (bài ảnh)",
       "status": "ACTIVE",
@@ -17310,9 +17310,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 89532,
-      "impressions": 755,
-      "reach": 617,
+      "spend": 89604,
+      "impressions": 756,
+      "reach": 619,
       "clicks": 14,
       "engagement": 8,
       "messages": 2,
@@ -17368,9 +17368,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 81519,
-      "impressions": 655,
-      "reach": 507,
+      "spend": 81845,
+      "impressions": 656,
+      "reach": 508,
       "clicks": 7,
       "engagement": 6,
       "messages": 0,
@@ -17426,8 +17426,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 58200,
-      "impressions": 588,
+      "spend": 58345,
+      "impressions": 589,
       "reach": 508,
       "clicks": 24,
       "engagement": 16,
@@ -17435,7 +17435,7 @@
       "leads": 0,
       "purchases": 1,
       "purchaseValue": 280000,
-      "roas": 4.81
+      "roas": 4.8
     },
     {
       "day": "2026-12-07",
@@ -17542,9 +17542,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 44094,
-      "impressions": 6790,
-      "reach": 6790,
+      "spend": 44241,
+      "impressions": 6813,
+      "reach": 6813,
       "clicks": 11,
       "engagement": 9,
       "messages": 0,
