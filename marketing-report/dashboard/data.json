@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:32:48.888Z",
+  "generatedAt": "2026-12-08T11:02:24.676Z",
   "source": "lark",
   "period": {
     "days": 591,
@@ -50469,13 +50469,14 @@
         "Nguyễn Trãi": 1141500,
         "Xã Đàn": 2584000,
         "Lê Văn Sỹ": 1310000,
+        "Outlet": 222500,
         "Cầu Giấy": 3715000
       },
-      "storeRev": 8750500,
+      "storeRev": 8973000,
       "storeOnline": 918000,
-      "storeTarget": 18792000,
-      "custIn": 20,
-      "custBuy": 20,
+      "storeTarget": 20088000,
+      "custIn": 22,
+      "custBuy": 21,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -60040,20 +60041,20 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2114827353,
-    "walkinOrders": 4149,
+    "walkinRevenue": 2115049853,
+    "walkinOrders": 4150,
     "marketingRevenue": 429660607,
     "marketingOrdersEst": 692,
-    "custIn": 4393,
+    "custIn": 4395,
     "closeRate": 94,
     "marketingPct": 17
   },
   "sales": {
-    "totalRevenue": 2440885853,
+    "totalRevenue": 2441108353,
     "salesCount": 525,
     "byType": {
       "Online": 326058500,
-      "Cửa hàng": 2114827353
+      "Cửa hàng": 2115049853
     },
     "onlinePct": 13,
     "storePct": 87
@@ -60070,20 +60071,20 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 71066750,
-    "walkinOrders": 140,
+    "walkinRevenue": 71289250,
+    "walkinOrders": 141,
     "marketingRevenue": 12327000,
     "marketingOrdersEst": 0,
-    "custIn": 147,
+    "custIn": 149,
     "closeRate": 95,
     "marketingPct": 15
   },
   "weekSales": {
-    "totalRevenue": 71066750,
+    "totalRevenue": 71289250,
     "salesCount": 0,
     "byType": {
       "Online": 0,
-      "Cửa hàng": 71066750
+      "Cửa hàng": 71289250
     },
     "onlinePct": 0,
     "storePct": 100
