@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T12:02:58.598Z",
+  "generatedAt": "2026-12-09T12:31:55.595Z",
   "source": "lark",
   "period": {
     "days": 592,
@@ -50088,7 +50088,7 @@
       "brands": {},
       "bc": {},
       "store": {
-        "Bạch Mai": 4337500,
+        "Bạch Mai": 4437500,
         "Láng": 2000000,
         "Xuân Thủy": 6532500,
         "Cầu Giấy": 6721500,
@@ -50099,9 +50099,9 @@
         "Xã Đàn": 5476000,
         "Nguyễn Trãi": 7069250
       },
-      "storeRev": 45165000,
+      "storeRev": 45265000,
       "storeOnline": 13885500,
-      "storeTarget": 73659000,
+      "storeTarget": 77859000,
       "custIn": 120,
       "custBuy": 110,
       "memonRev": 0,
@@ -50150,12 +50150,12 @@
         "Xã Đàn": 4544000,
         "Nguyễn Văn Cừ": 5602000,
         "Cầu Giấy": 7166750,
-        "Bạch Mai": 7033000,
+        "Bạch Mai": 7143000,
         "Lê Văn Sỹ": 4480000
       },
-      "storeRev": 52551250,
+      "storeRev": 52661250,
       "storeOnline": 19606000,
-      "storeTarget": 84474000,
+      "storeTarget": 88674000,
       "custIn": 118,
       "custBuy": 108,
       "memonRev": 0,
@@ -60714,7 +60714,7 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2140800603,
+    "walkinRevenue": 2141010603,
     "walkinOrders": 4187,
     "marketingRevenue": 434798607,
     "marketingOrdersEst": 705,
@@ -60723,11 +60723,11 @@
     "marketingPct": 17
   },
   "sales": {
-    "totalRevenue": 2452305103,
+    "totalRevenue": 2452515103,
     "salesCount": 505,
     "byType": {
       "Online": 311504500,
-      "Cửa hàng": 2140800603
+      "Cửa hàng": 2141010603
     },
     "onlinePct": 13,
     "storePct": 87
