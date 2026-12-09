@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09T16:32:01.120Z",
+  "generatedAt": "2026-12-09T17:02:54.525Z",
   "source": "lark",
   "period": {
-    "days": 592,
+    "days": 593,
     "fromDate": "2025-01-01",
-    "toDate": "2026-12-09"
+    "toDate": "2026-12-10"
   },
   "channels": [
     "Facebook",
@@ -50554,9 +50554,52 @@
       "leadWeb": 0,
       "leadL5Web": 0,
       "leadL5FBAds": 0,
-      "metaFb": 3313101,
-      "metaIg": 89025,
-      "metaTotal": 3413480,
+      "metaFb": 3402099,
+      "metaIg": 92345,
+      "metaTotal": 3506157,
+      "metaIgPixelRev": 0,
+      "googleAds": 0
+    },
+    {
+      "day": "2026-12-10",
+      "online": {},
+      "onlineRev": 0,
+      "onlineRev31": 0,
+      "onlineOrders": 0,
+      "onlineProducts": 0,
+      "onlineTarget": 0,
+      "fbAds": 0,
+      "ggAds": 0,
+      "social": 0,
+      "brands": {},
+      "bc": {},
+      "store": {},
+      "storeRev": 0,
+      "storeOnline": 0,
+      "storeTarget": 0,
+      "custIn": 0,
+      "custBuy": 0,
+      "memonRev": 0,
+      "leadRaw": 0,
+      "leadQual": 0,
+      "leadL4": 0,
+      "leadFB": 0,
+      "leadL4FB": 0,
+      "leadFBAds": 0,
+      "leadL4FBAds": 0,
+      "leadL5FB": 0,
+      "leadIG": 0,
+      "leadL4IG": 0,
+      "leadL5IG": 0,
+      "leadZalo": 0,
+      "leadL4Zalo": 0,
+      "leadL5Zalo": 0,
+      "leadWeb": 0,
+      "leadL5Web": 0,
+      "leadL5FBAds": 0,
+      "metaFb": 0,
+      "metaIg": 0,
+      "metaTotal": 0,
       "metaIgPixelRev": 0,
       "googleAds": 0
     }
@@ -59965,16 +60008,16 @@
       "objective": "OUTCOME_ENGAGEMENT",
       "optGoal": "MESSAGING_PURCHASE_CONVERSION",
       "thumb": "thumbs/120260249523330112.jpg",
-      "spend": 216174,
-      "impressions": 4115,
-      "reach": 3140,
-      "clicks": 144,
-      "engagement": 105,
-      "messages": 19,
+      "spend": 220619,
+      "impressions": 4213,
+      "reach": 3218,
+      "clicks": 149,
+      "engagement": 108,
+      "messages": 20,
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 580000,
-      "roas": 2.68
+      "roas": 2.63
     },
     {
       "day": "2026-12-09",
@@ -60511,9 +60554,9 @@
       "objective": "OUTCOME_SALES",
       "optGoal": "MESSAGING_PURCHASE_CONVERSION",
       "thumb": "thumbs/120260862379380112.jpg",
-      "spend": 62166,
-      "impressions": 616,
-      "reach": 484,
+      "spend": 62437,
+      "impressions": 621,
+      "reach": 486,
       "clicks": 9,
       "engagement": 96,
       "messages": 0,
@@ -60714,26 +60757,26 @@
   ],
   "memonBills": [],
   "marketing": {
-    "onlineRevenue": 315949000,
-    "onlineOrders": 517,
-    "onlineAov": 611120,
+    "onlineRevenue": 306590000,
+    "onlineOrders": 499,
+    "onlineAov": 614409,
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2187947603,
-    "walkinOrders": 4281,
-    "marketingRevenue": 457365607,
-    "marketingOrdersEst": 748,
-    "custIn": 4529,
-    "closeRate": 95,
+    "walkinRevenue": 2134039853,
+    "walkinOrders": 4179,
+    "marketingRevenue": 452290607,
+    "marketingOrdersEst": 736,
+    "custIn": 4423,
+    "closeRate": 94,
     "marketingPct": 17
   },
   "sales": {
-    "totalRevenue": 2503896603,
-    "salesCount": 517,
+    "totalRevenue": 2440629853,
+    "salesCount": 499,
     "byType": {
-      "Online": 315949000,
-      "Cửa hàng": 2187947603
+      "Online": 306590000,
+      "Cửa hàng": 2134039853
     },
     "onlinePct": 13,
     "storePct": 87
@@ -60775,8 +60818,8 @@
   },
   "weekPeriod": {
     "from": "2026-12-07",
-    "to": "2026-12-09",
-    "days": 3
+    "to": "2026-12-10",
+    "days": 4
   },
   "monthlyTargets": {
     "2025-01": 860000000,
