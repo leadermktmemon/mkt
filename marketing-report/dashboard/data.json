@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T15:02:33.084Z",
+  "generatedAt": "2026-12-09T15:31:55.002Z",
   "source": "lark",
   "period": {
     "days": 592,
@@ -50520,18 +50520,21 @@
       "brands": {},
       "bc": {},
       "store": {
+        "Bạch Mai": 1995000,
         "Xã Đàn": 1720750,
         "Láng": 3940500,
+        "Xuân Thủy": 4662000,
         "Lê Văn Sỹ": 520000,
         "Outlet": 1036000,
         "Cầu Giấy": 1830000,
+        "Nguyễn Văn Cừ": 3580000,
         "Nguyễn Trãi": 1109000
       },
-      "storeRev": 10156250,
-      "storeOnline": 2481000,
-      "storeTarget": 19440000,
-      "custIn": 24,
-      "custBuy": 23,
+      "storeRev": 20393250,
+      "storeOnline": 4225000,
+      "storeTarget": 39072000,
+      "custIn": 48,
+      "custBuy": 45,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -60716,20 +60719,20 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2147527103,
-    "walkinOrders": 4200,
-    "marketingRevenue": 434798607,
-    "marketingOrdersEst": 705,
-    "custIn": 4444,
-    "closeRate": 95,
+    "walkinRevenue": 2157764103,
+    "walkinOrders": 4222,
+    "marketingRevenue": 436542607,
+    "marketingOrdersEst": 708,
+    "custIn": 4468,
+    "closeRate": 94,
     "marketingPct": 17
   },
   "sales": {
-    "totalRevenue": 2459031603,
+    "totalRevenue": 2469268603,
     "salesCount": 505,
     "byType": {
       "Online": 311504500,
-      "Cửa hàng": 2147527103
+      "Cửa hàng": 2157764103
     },
     "onlinePct": 13,
     "storePct": 87
@@ -60746,20 +60749,20 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 137021750,
-    "walkinOrders": 263,
-    "marketingRevenue": 30381500,
+    "walkinRevenue": 147258750,
+    "walkinOrders": 285,
+    "marketingRevenue": 32125500,
     "marketingOrdersEst": 0,
-    "custIn": 279,
+    "custIn": 303,
     "closeRate": 94,
     "marketingPct": 18
   },
   "weekSales": {
-    "totalRevenue": 137021750,
+    "totalRevenue": 147258750,
     "salesCount": 0,
     "byType": {
       "Online": 0,
-      "Cửa hàng": 137021750
+      "Cửa hàng": 147258750
     },
     "onlinePct": 0,
     "storePct": 100
