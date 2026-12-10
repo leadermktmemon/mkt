@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T07:03:52.739Z",
+  "generatedAt": "2026-12-10T07:32:08.102Z",
   "source": "lark",
   "period": {
     "days": 593,
@@ -50426,7 +50426,7 @@
       "storeRev": 62316250,
       "storeOnline": 11409000,
       "storeTarget": 75055000,
-      "custIn": 127,
+      "custIn": 128,
       "custBuy": 120,
       "memonRev": 0,
       "leadRaw": 0,
@@ -50480,7 +50480,7 @@
       "storeRev": 64549250,
       "storeOnline": 16491500,
       "storeTarget": 84108000,
-      "custIn": 128,
+      "custIn": 129,
       "custBuy": 120,
       "memonRev": 0,
       "leadRaw": 0,
@@ -50535,7 +50535,7 @@
       "storeOnline": 25048000,
       "storeTarget": 73836000,
       "custIn": 109,
-      "custBuy": 104,
+      "custBuy": 103,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -61184,10 +61184,10 @@
   },
   "store": {
     "walkinRevenue": 2134039853,
-    "walkinOrders": 4179,
+    "walkinOrders": 4178,
     "marketingRevenue": 452290607,
     "marketingOrdersEst": 736,
-    "custIn": 4423,
+    "custIn": 4425,
     "closeRate": 94,
     "marketingPct": 17
   },
@@ -61214,11 +61214,11 @@
   },
   "weekStore": {
     "walkinRevenue": 177442250,
-    "walkinOrders": 344,
+    "walkinOrders": 343,
     "marketingRevenue": 52948500,
     "marketingOrdersEst": 143,
-    "custIn": 364,
-    "closeRate": 95,
+    "custIn": 366,
+    "closeRate": 94,
     "marketingPct": 23
   },
   "weekSales": {
