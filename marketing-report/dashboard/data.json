@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:02:48.641Z",
+  "generatedAt": "2026-12-10T15:13:12.278Z",
   "source": "lark",
   "period": {
     "days": 593,
@@ -50579,13 +50579,15 @@
         "Outlet": 1501000,
         "Nguyễn Trãi": 2949000,
         "Nguyễn Văn Cừ": 3718000,
-        "Cầu Giấy": 410000
+        "Láng": 2405000,
+        "Cầu Giấy": 410000,
+        "Bạch Mai": -294000
       },
-      "storeRev": 12507000,
-      "storeOnline": 6423000,
-      "storeTarget": 21048000,
-      "custIn": 31,
-      "custBuy": 29,
+      "storeRev": 14618000,
+      "storeOnline": 13490000,
+      "storeTarget": 31128000,
+      "custIn": 51,
+      "custBuy": 46,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -61190,20 +61192,20 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2146546853,
-    "walkinOrders": 4207,
-    "marketingRevenue": 458713607,
-    "marketingOrdersEst": 747,
-    "custIn": 4456,
+    "walkinRevenue": 2148657853,
+    "walkinOrders": 4224,
+    "marketingRevenue": 465780607,
+    "marketingOrdersEst": 758,
+    "custIn": 4476,
     "closeRate": 94,
     "marketingPct": 18
   },
   "sales": {
-    "totalRevenue": 2453136853,
+    "totalRevenue": 2455247853,
     "salesCount": 499,
     "byType": {
       "Online": 306590000,
-      "Cửa hàng": 2146546853
+      "Cửa hàng": 2148657853
     },
     "onlinePct": 12,
     "storePct": 88
@@ -61220,20 +61222,20 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 189949250,
-    "walkinOrders": 372,
-    "marketingRevenue": 59371500,
-    "marketingOrdersEst": 160,
-    "custIn": 397,
-    "closeRate": 94,
-    "marketingPct": 24
+    "walkinRevenue": 192060250,
+    "walkinOrders": 389,
+    "marketingRevenue": 66438500,
+    "marketingOrdersEst": 179,
+    "custIn": 417,
+    "closeRate": 93,
+    "marketingPct": 26
   },
   "weekSales": {
-    "totalRevenue": 194393750,
+    "totalRevenue": 196504750,
     "salesCount": 12,
     "byType": {
       "Online": 4444500,
-      "Cửa hàng": 189949250
+      "Cửa hàng": 192060250
     },
     "onlinePct": 2,
     "storePct": 98
