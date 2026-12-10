@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:01:36.819Z",
+  "generatedAt": "2026-12-10T21:01:33.732Z",
   "since": "2025-01-01",
   "until": "2026-12-10",
   "accounts": [
@@ -5620,11 +5620,11 @@
       "igPurchaseValue": 0
     },
     "2026-12-10": {
-      "facebook": 2890544,
-      "instagram": 102547,
+      "facebook": 2890727,
+      "instagram": 102543,
       "messenger": 0,
       "audience_network": 0,
-      "total": 3002229,
+      "total": 3002408,
       "igPurchaseValue": 0
     }
   },
@@ -18900,9 +18900,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 211194,
-      "impressions": 1599,
-      "reach": 959,
+      "spend": 211249,
+      "impressions": 1600,
+      "reach": 961,
       "clicks": 54,
       "engagement": 34,
       "messages": 5,
@@ -18929,8 +18929,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 190672,
-      "impressions": 2949,
+      "spend": 190716,
+      "impressions": 2950,
       "reach": 2203,
       "clicks": 114,
       "engagement": 78,
@@ -19161,8 +19161,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 107834,
-      "impressions": 1841,
+      "spend": 107866,
+      "impressions": 1842,
       "reach": 1501,
       "clicks": 44,
       "engagement": 280,
@@ -19248,9 +19248,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 104962,
-      "impressions": 1343,
-      "reach": 956,
+      "spend": 104976,
+      "impressions": 1344,
+      "reach": 958,
       "clicks": 32,
       "engagement": 10,
       "messages": 2,
@@ -19335,9 +19335,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 102164,
-      "impressions": 902,
-      "reach": 653,
+      "spend": 102192,
+      "impressions": 903,
+      "reach": 654,
       "clicks": 29,
       "engagement": 16,
       "messages": 3,
@@ -19422,16 +19422,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 92259,
-      "impressions": 2362,
+      "spend": 92356,
+      "impressions": 2363,
       "reach": 2111,
       "clicks": 32,
-      "engagement": 594,
+      "engagement": 595,
       "messages": 3,
       "leads": 0,
       "purchases": 1,
       "purchaseValue": 2599000,
-      "roas": 28.17
+      "roas": 28.14
     },
     {
       "day": "2026-12-10",
