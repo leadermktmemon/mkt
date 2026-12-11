@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:01:33.415Z",
+  "generatedAt": "2026-12-11T20:01:37.135Z",
   "since": "2025-01-01",
   "until": "2026-12-11",
   "accounts": [
@@ -5628,11 +5628,11 @@
       "igPurchaseValue": 0
     },
     "2026-12-11": {
-      "facebook": 2863264,
-      "instagram": 88545,
+      "facebook": 2866151,
+      "instagram": 88568,
       "messenger": 0,
       "audience_network": 0,
-      "total": 2961883,
+      "total": 2964796,
       "igPurchaseValue": 0
     }
   },
@@ -19430,8 +19430,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 299512,
-      "impressions": 1726,
+      "spend": 300191,
+      "impressions": 1727,
       "reach": 1169,
       "clicks": 64,
       "engagement": 42,
@@ -19439,7 +19439,7 @@
       "leads": 10,
       "purchases": 4,
       "purchaseValue": 2615000,
-      "roas": 8.73
+      "roas": 8.71
     },
     {
       "day": "2026-12-11",
@@ -19517,8 +19517,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 195952,
-      "impressions": 2811,
+      "spend": 196630,
+      "impressions": 2812,
       "reach": 2199,
       "clicks": 115,
       "engagement": 85,
@@ -19526,7 +19526,7 @@
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 540000,
-      "roas": 2.76
+      "roas": 2.75
     },
     {
       "day": "2026-12-11",
@@ -19546,16 +19546,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 169408,
-      "impressions": 1366,
-      "reach": 1056,
+      "spend": 169420,
+      "impressions": 1367,
+      "reach": 1058,
       "clicks": 55,
       "engagement": 32,
       "messages": 1,
       "leads": 4,
       "purchases": 2,
       "purchaseValue": 853000,
-      "roas": 5.04
+      "roas": 5.03
     },
     {
       "day": "2026-12-11",
@@ -19575,9 +19575,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 138791,
-      "impressions": 2275,
-      "reach": 1976,
+      "spend": 138831,
+      "impressions": 2277,
+      "reach": 1977,
       "clicks": 58,
       "engagement": 28,
       "messages": 3,
@@ -19604,9 +19604,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 122900,
-      "impressions": 997,
-      "reach": 682,
+      "spend": 123638,
+      "impressions": 1000,
+      "reach": 685,
       "clicks": 43,
       "engagement": 25,
       "messages": 6,
@@ -19662,9 +19662,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 112804,
-      "impressions": 862,
-      "reach": 643,
+      "spend": 113134,
+      "impressions": 864,
+      "reach": 646,
       "clicks": 24,
       "engagement": 16,
       "messages": 3,
@@ -19691,8 +19691,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 111715,
-      "impressions": 2732,
+      "spend": 111739,
+      "impressions": 2733,
       "reach": 2442,
       "clicks": 90,
       "engagement": 957,
@@ -19851,35 +19851,6 @@
       "day": "2026-12-11",
       "account": "Pa15",
       "bm": "BM1",
-      "id": "120249350629850340",
-      "name": "25.11. Noel – cây thông bông (reel)",
-      "status": "ACTIVE",
-      "objective": "OUTCOME_SALES",
-      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
-      "thumb": "thumbs/120249350629850340.jpg",
-      "creative": {
-        "title": "",
-        "body": "Đủ mê mẩn chưa béeee\n#Bemori #gaubong #quatang",
-        "cta": "MESSAGE_PAGE",
-        "linkUrl": "",
-        "imageUrl": "",
-        "images": []
-      },
-      "spend": 101258,
-      "impressions": 5966,
-      "reach": 5627,
-      "clicks": 194,
-      "engagement": 1690,
-      "messages": 50,
-      "leads": 10,
-      "purchases": 3,
-      "purchaseValue": 1093000,
-      "roas": 10.79
-    },
-    {
-      "day": "2026-12-11",
-      "account": "Pa15",
-      "bm": "BM1",
       "id": "120249490243050340",
       "name": "04.12. Cánh cụt yếm caro nuông chiều (reel)",
       "status": "ACTIVE",
@@ -19894,8 +19865,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 101138,
-      "impressions": 1360,
+      "spend": 101343,
+      "impressions": 1361,
       "reach": 1013,
       "clicks": 33,
       "engagement": 246,
@@ -19904,6 +19875,35 @@
       "purchases": 0,
       "purchaseValue": 0,
       "roas": 0
+    },
+    {
+      "day": "2026-12-11",
+      "account": "Pa15",
+      "bm": "BM1",
+      "id": "120249350629850340",
+      "name": "25.11. Noel – cây thông bông (reel)",
+      "status": "ACTIVE",
+      "objective": "OUTCOME_SALES",
+      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
+      "thumb": "thumbs/120249350629850340.jpg",
+      "creative": {
+        "title": "",
+        "body": "Đủ mê mẩn chưa béeee\n#Bemori #gaubong #quatang",
+        "cta": "MESSAGE_PAGE",
+        "linkUrl": "",
+        "imageUrl": "",
+        "images": []
+      },
+      "spend": 101268,
+      "impressions": 5967,
+      "reach": 5631,
+      "clicks": 194,
+      "engagement": 1690,
+      "messages": 50,
+      "leads": 10,
+      "purchases": 3,
+      "purchaseValue": 1093000,
+      "roas": 10.79
     },
     {
       "day": "2026-12-11",
@@ -19923,8 +19923,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 99801,
-      "impressions": 1794,
+      "spend": 99844,
+      "impressions": 1795,
       "reach": 1444,
       "clicks": 22,
       "engagement": 290,
@@ -19952,8 +19952,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 99418,
-      "impressions": 1618,
+      "spend": 99432,
+      "impressions": 1619,
       "reach": 1339,
       "clicks": 44,
       "engagement": 16,
@@ -19983,7 +19983,7 @@
       },
       "spend": 98337,
       "impressions": 1436,
-      "reach": 1141,
+      "reach": 1143,
       "clicks": 25,
       "engagement": 222,
       "messages": 3,
@@ -20012,7 +20012,7 @@
       },
       "spend": 97236,
       "impressions": 2790,
-      "reach": 2347,
+      "reach": 2350,
       "clicks": 42,
       "engagement": 535,
       "messages": 3,
@@ -20039,8 +20039,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 95219,
-      "impressions": 3136,
+      "spend": 95359,
+      "impressions": 3139,
       "reach": 3001,
       "clicks": 83,
       "engagement": 835,
@@ -20070,9 +20070,9 @@
       },
       "spend": 52110,
       "impressions": 501,
-      "reach": 369,
+      "reach": 371,
       "clicks": 16,
-      "engagement": 65,
+      "engagement": 66,
       "messages": 3,
       "leads": 0,
       "purchases": 0,
