@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:02:25.954Z",
+  "generatedAt": "2026-12-11T15:32:37.332Z",
   "source": "lark",
   "period": {
     "days": 594,
@@ -50617,9 +50617,9 @@
     {
       "day": "2026-12-11",
       "online": {},
-      "onlineRev": 0,
+      "onlineRev": 1959000,
       "onlineRev31": 0,
-      "onlineOrders": 0,
+      "onlineOrders": 4,
       "onlineProducts": 0,
       "onlineTarget": 0,
       "fbAds": 0,
@@ -50635,13 +50635,14 @@
         "Cầu Giấy": 959000,
         "Nguyễn Gia Trí": 1319000,
         "Láng": 2488250,
-        "Nguyễn Văn Cừ": 1075000
+        "Nguyễn Văn Cừ": 1075000,
+        "Bạch Mai": 2970000
       },
-      "storeRev": 13307750,
-      "storeOnline": 4776500,
-      "storeTarget": 33536000,
-      "custIn": 35,
-      "custBuy": 32,
+      "storeRev": 16277750,
+      "storeOnline": 6626500,
+      "storeTarget": 39936000,
+      "custIn": 39,
+      "custBuy": 36,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -61555,26 +61556,26 @@
   ],
   "memonBills": [],
   "marketing": {
-    "onlineRevenue": 301246000,
-    "onlineOrders": 483,
-    "onlineAov": 623698,
+    "onlineRevenue": 303205000,
+    "onlineOrders": 487,
+    "onlineAov": 622598,
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2137377103,
-    "walkinOrders": 4210,
-    "marketingRevenue": 471515107,
-    "marketingOrdersEst": 756,
-    "custIn": 4464,
+    "walkinRevenue": 2140347103,
+    "walkinOrders": 4214,
+    "marketingRevenue": 473365107,
+    "marketingOrdersEst": 760,
+    "custIn": 4468,
     "closeRate": 94,
     "marketingPct": 18
   },
   "sales": {
-    "totalRevenue": 2438623103,
-    "salesCount": 483,
+    "totalRevenue": 2443552103,
+    "salesCount": 487,
     "byType": {
-      "Online": 301246000,
-      "Cửa hàng": 2137377103
+      "Online": 303205000,
+      "Cửa hàng": 2140347103
     },
     "onlinePct": 12,
     "storePct": 88
@@ -61585,26 +61586,26 @@
     "Memon": 0
   },
   "weekMarketing": {
-    "onlineRevenue": 15347500,
-    "onlineOrders": 23,
-    "onlineAov": 667283,
+    "onlineRevenue": 17306500,
+    "onlineOrders": 27,
+    "onlineAov": 640981,
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 257856000,
-    "walkinOrders": 517,
-    "marketingRevenue": 84963000,
-    "marketingOrdersEst": 127,
-    "custIn": 554,
+    "walkinRevenue": 260826000,
+    "walkinOrders": 521,
+    "marketingRevenue": 86813000,
+    "marketingOrdersEst": 135,
+    "custIn": 558,
     "closeRate": 93,
     "marketingPct": 25
   },
   "weekSales": {
-    "totalRevenue": 273203500,
-    "salesCount": 23,
+    "totalRevenue": 278132500,
+    "salesCount": 27,
     "byType": {
-      "Online": 15347500,
-      "Cửa hàng": 257856000
+      "Online": 17306500,
+      "Cửa hàng": 260826000
     },
     "onlinePct": 6,
     "storePct": 94
