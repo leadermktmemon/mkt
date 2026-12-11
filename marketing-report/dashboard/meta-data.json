@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:01:36.453Z",
+  "generatedAt": "2026-12-11T09:01:41.473Z",
   "since": "2025-01-01",
   "until": "2026-12-11",
   "accounts": [
@@ -5620,19 +5620,19 @@
       "igPurchaseValue": 0
     },
     "2026-12-10": {
-      "facebook": 2904549,
+      "facebook": 2904566,
       "instagram": 102543,
       "messenger": 0,
       "audience_network": 0,
-      "total": 3016230,
+      "total": 3016247,
       "igPurchaseValue": 0
     },
     "2026-12-11": {
-      "facebook": 1537524,
-      "instagram": 52773,
+      "facebook": 1691298,
+      "instagram": 55681,
       "messenger": 0,
       "audience_network": 0,
-      "total": 1595417,
+      "total": 1752671,
       "igPurchaseValue": 0
     }
   },
@@ -18705,8 +18705,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 191639,
-      "impressions": 2962,
+      "spend": 191656,
+      "impressions": 2963,
       "reach": 2213,
       "clicks": 118,
       "engagement": 81,
@@ -18714,7 +18714,7 @@
       "leads": 6,
       "purchases": 3,
       "purchaseValue": 1605000,
-      "roas": 8.38
+      "roas": 8.37
     },
     {
       "day": "2026-12-10",
@@ -19459,16 +19459,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 119901,
-      "impressions": 1652,
-      "reach": 1362,
-      "clicks": 47,
-      "engagement": 32,
-      "messages": 7,
+      "spend": 129897,
+      "impressions": 1820,
+      "reach": 1466,
+      "clicks": 62,
+      "engagement": 42,
+      "messages": 8,
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 540000,
-      "roas": 4.5
+      "roas": 4.16
     },
     {
       "day": "2026-12-11",
@@ -20068,11 +20068,11 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 24932,
-      "impressions": 215,
-      "reach": 175,
+      "spend": 26337,
+      "impressions": 236,
+      "reach": 193,
       "clicks": 8,
-      "engagement": 32,
+      "engagement": 34,
       "messages": 1,
       "leads": 0,
       "purchases": 0,

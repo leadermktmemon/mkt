@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:32:11.391Z",
+  "generatedAt": "2026-12-11T09:02:51.470Z",
   "source": "lark",
   "period": {
     "days": 594,
@@ -50608,9 +50608,9 @@
       "leadWeb": 0,
       "leadL5Web": 0,
       "leadL5FBAds": 0,
-      "metaFb": 2904549,
+      "metaFb": 2904566,
       "metaIg": 102543,
-      "metaTotal": 3016230,
+      "metaTotal": 3016247,
       "metaIgPixelRev": 0,
       "googleAds": 0
     },
@@ -50651,9 +50651,9 @@
       "leadWeb": 0,
       "leadL5Web": 0,
       "leadL5FBAds": 0,
-      "metaFb": 1537524,
-      "metaIg": 52773,
-      "metaTotal": 1595417,
+      "metaFb": 1691298,
+      "metaIg": 55681,
+      "metaTotal": 1752671,
       "metaIgPixelRev": 0,
       "googleAds": 0
     }
@@ -60545,8 +60545,8 @@
       "objective": "OUTCOME_ENGAGEMENT",
       "optGoal": "MESSAGING_PURCHASE_CONVERSION",
       "thumb": "thumbs/120260249523330112.jpg",
-      "spend": 191639,
-      "impressions": 2962,
+      "spend": 191656,
+      "impressions": 2963,
       "reach": 2213,
       "clicks": 118,
       "engagement": 81,
@@ -60554,7 +60554,7 @@
       "leads": 6,
       "purchases": 3,
       "purchaseValue": 1605000,
-      "roas": 8.38
+      "roas": 8.37
     },
     {
       "day": "2026-12-10",
@@ -61091,16 +61091,16 @@
       "objective": "OUTCOME_ENGAGEMENT",
       "optGoal": "MESSAGING_PURCHASE_CONVERSION",
       "thumb": "thumbs/120260249523330112.jpg",
-      "spend": 119901,
-      "impressions": 1652,
-      "reach": 1362,
-      "clicks": 47,
-      "engagement": 32,
-      "messages": 7,
+      "spend": 129897,
+      "impressions": 1820,
+      "reach": 1466,
+      "clicks": 62,
+      "engagement": 42,
+      "messages": 8,
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 540000,
-      "roas": 4.5
+      "roas": 4.16
     },
     {
       "day": "2026-12-11",
@@ -61532,11 +61532,11 @@
       "objective": "OUTCOME_SALES",
       "optGoal": "MESSAGING_PURCHASE_CONVERSION",
       "thumb": "thumbs/120260862379380112.jpg",
-      "spend": 24932,
-      "impressions": 215,
-      "reach": 175,
+      "spend": 26337,
+      "impressions": 236,
+      "reach": 193,
       "clicks": 8,
-      "engagement": 32,
+      "engagement": 34,
       "messages": 1,
       "leads": 0,
       "purchases": 0,
