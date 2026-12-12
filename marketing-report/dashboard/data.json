@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T12:02:59.597Z",
+  "generatedAt": "2026-12-12T12:31:46.120Z",
   "source": "lark",
   "period": {
     "days": 595,
@@ -50683,16 +50683,17 @@
       "bc": {},
       "store": {
         "Xã Đàn": 7129500,
+        "Cầu Giấy": 5110000,
         "Láng": 2244000,
         "Lê Văn Sỹ": 6894500,
         "Nguyễn Trãi": 5248500,
         "Nguyễn Gia Trí": 1441500
       },
-      "storeRev": 22958000,
-      "storeOnline": 6103500,
-      "storeTarget": 23664000,
-      "custIn": 50,
-      "custBuy": 48,
+      "storeRev": 28068000,
+      "storeOnline": 6767500,
+      "storeTarget": 27664000,
+      "custIn": 60,
+      "custBuy": 57,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -62130,20 +62131,20 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2134095103,
-    "walkinOrders": 4208,
-    "marketingRevenue": 473577357,
-    "marketingOrdersEst": 759,
-    "custIn": 4461,
+    "walkinRevenue": 2139205103,
+    "walkinOrders": 4217,
+    "marketingRevenue": 474241357,
+    "marketingOrdersEst": 760,
+    "custIn": 4471,
     "closeRate": 94,
     "marketingPct": 18
   },
   "sales": {
-    "totalRevenue": 2423727603,
+    "totalRevenue": 2428837603,
     "salesCount": 464,
     "byType": {
       "Online": 289632500,
-      "Cửa hàng": 2134095103
+      "Cửa hàng": 2139205103
     },
     "onlinePct": 12,
     "storePct": 88
@@ -62160,20 +62161,20 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 321822000,
-    "walkinOrders": 654,
-    "marketingRevenue": 102622500,
-    "marketingOrdersEst": 160,
-    "custIn": 699,
+    "walkinRevenue": 326932000,
+    "walkinOrders": 663,
+    "marketingRevenue": 103286500,
+    "marketingOrdersEst": 161,
+    "custIn": 709,
     "closeRate": 94,
     "marketingPct": 24
   },
   "weekSales": {
-    "totalRevenue": 339128500,
+    "totalRevenue": 344238500,
     "salesCount": 27,
     "byType": {
       "Online": 17306500,
-      "Cửa hàng": 321822000
+      "Cửa hàng": 326932000
     },
     "onlinePct": 5,
     "storePct": 95
