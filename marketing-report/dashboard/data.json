@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T16:03:45.874Z",
+  "generatedAt": "2026-12-12T16:09:06.892Z",
   "source": "lark",
   "period": {
     "days": 595,
@@ -50686,18 +50686,18 @@
         "Cầu Giấy": 11524500,
         "Láng": 7390000,
         "Lê Văn Sỹ": 19496500,
-        "Nguyễn Trãi": 8583000,
+        "Nguyễn Trãi": 18236250,
         "Bạch Mai": 17517500,
         "Nguyễn Gia Trí": 10180500,
         "Xuân Thủy": 12682000,
         "Nguyễn Văn Cừ": 7241500,
         "Outlet": 2281000
       },
-      "storeRev": 106961000,
-      "storeOnline": 16276500,
-      "storeTarget": 93016000,
-      "custIn": 230,
-      "custBuy": 218,
+      "storeRev": 116614250,
+      "storeOnline": 20579500,
+      "storeTarget": 99928000,
+      "custIn": 241,
+      "custBuy": 228,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -62135,20 +62135,20 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2218098103,
-    "walkinOrders": 4378,
-    "marketingRevenue": 483750357,
-    "marketingOrdersEst": 775,
-    "custIn": 4641,
+    "walkinRevenue": 2227751353,
+    "walkinOrders": 4388,
+    "marketingRevenue": 488053357,
+    "marketingOrdersEst": 782,
+    "custIn": 4652,
     "closeRate": 94,
     "marketingPct": 18
   },
   "sales": {
-    "totalRevenue": 2507730603,
+    "totalRevenue": 2517383853,
     "salesCount": 464,
     "byType": {
       "Online": 289632500,
-      "Cửa hàng": 2218098103
+      "Cửa hàng": 2227751353
     },
     "onlinePct": 12,
     "storePct": 88
@@ -62165,20 +62165,20 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 405825000,
-    "walkinOrders": 824,
-    "marketingRevenue": 112795500,
-    "marketingOrdersEst": 176,
-    "custIn": 879,
+    "walkinRevenue": 415478250,
+    "walkinOrders": 834,
+    "marketingRevenue": 117098500,
+    "marketingOrdersEst": 183,
+    "custIn": 890,
     "closeRate": 94,
     "marketingPct": 22
   },
   "weekSales": {
-    "totalRevenue": 423131500,
+    "totalRevenue": 432784750,
     "salesCount": 27,
     "byType": {
       "Online": 17306500,
-      "Cửa hàng": 405825000
+      "Cửa hàng": 415478250
     },
     "onlinePct": 4,
     "storePct": 96
