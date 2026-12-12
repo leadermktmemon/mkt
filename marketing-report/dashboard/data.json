@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:02:29.312Z",
+  "generatedAt": "2026-12-12T11:32:15.555Z",
   "source": "lark",
   "period": {
     "days": 595,
@@ -50682,16 +50682,17 @@
       "brands": {},
       "bc": {},
       "store": {
+        "Xã Đàn": 7129500,
         "Láng": 2244000,
         "Lê Văn Sỹ": 6894500,
         "Nguyễn Trãi": 5248500,
         "Nguyễn Gia Trí": 1441500
       },
-      "storeRev": 15828500,
-      "storeOnline": 5364500,
-      "storeTarget": 18264000,
-      "custIn": 35,
-      "custBuy": 33,
+      "storeRev": 22958000,
+      "storeOnline": 6103500,
+      "storeTarget": 23664000,
+      "custIn": 50,
+      "custBuy": 48,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -62129,20 +62130,20 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2126965603,
-    "walkinOrders": 4193,
-    "marketingRevenue": 472838357,
-    "marketingOrdersEst": 758,
-    "custIn": 4446,
+    "walkinRevenue": 2134095103,
+    "walkinOrders": 4208,
+    "marketingRevenue": 473577357,
+    "marketingOrdersEst": 759,
+    "custIn": 4461,
     "closeRate": 94,
     "marketingPct": 18
   },
   "sales": {
-    "totalRevenue": 2416598103,
+    "totalRevenue": 2423727603,
     "salesCount": 464,
     "byType": {
       "Online": 289632500,
-      "Cửa hàng": 2126965603
+      "Cửa hàng": 2134095103
     },
     "onlinePct": 12,
     "storePct": 88
@@ -62159,20 +62160,20 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 314692500,
-    "walkinOrders": 639,
-    "marketingRevenue": 101883500,
-    "marketingOrdersEst": 159,
-    "custIn": 684,
-    "closeRate": 93,
+    "walkinRevenue": 321822000,
+    "walkinOrders": 654,
+    "marketingRevenue": 102622500,
+    "marketingOrdersEst": 160,
+    "custIn": 699,
+    "closeRate": 94,
     "marketingPct": 24
   },
   "weekSales": {
-    "totalRevenue": 331999000,
+    "totalRevenue": 339128500,
     "salesCount": 27,
     "byType": {
       "Online": 17306500,
-      "Cửa hàng": 314692500
+      "Cửa hàng": 321822000
     },
     "onlinePct": 5,
     "storePct": 95
