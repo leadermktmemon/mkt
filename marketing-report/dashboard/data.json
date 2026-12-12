@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:02:13.806Z",
+  "generatedAt": "2026-12-12T07:32:41.939Z",
   "source": "lark",
   "period": {
     "days": 595,
@@ -50682,13 +50682,14 @@
       "brands": {},
       "bc": {},
       "store": {
-        "Lê Văn Sỹ": 6894500
+        "Lê Văn Sỹ": 6894500,
+        "Nguyễn Gia Trí": 1441500
       },
-      "storeRev": 6894500,
-      "storeOnline": 3633000,
-      "storeTarget": 5472000,
-      "custIn": 10,
-      "custBuy": 10,
+      "storeRev": 8336000,
+      "storeOnline": 5033000,
+      "storeTarget": 8832000,
+      "custIn": 13,
+      "custBuy": 13,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -62126,20 +62127,20 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2118031603,
-    "walkinOrders": 4170,
-    "marketingRevenue": 471106857,
-    "marketingOrdersEst": 755,
-    "custIn": 4421,
+    "walkinRevenue": 2119473103,
+    "walkinOrders": 4173,
+    "marketingRevenue": 472506857,
+    "marketingOrdersEst": 757,
+    "custIn": 4424,
     "closeRate": 94,
     "marketingPct": 18
   },
   "sales": {
-    "totalRevenue": 2407664103,
+    "totalRevenue": 2409105603,
     "salesCount": 464,
     "byType": {
       "Online": 289632500,
-      "Cửa hàng": 2118031603
+      "Cửa hàng": 2119473103
     },
     "onlinePct": 12,
     "storePct": 88
@@ -62156,20 +62157,20 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 305758500,
-    "walkinOrders": 616,
-    "marketingRevenue": 100152000,
-    "marketingOrdersEst": 156,
-    "custIn": 659,
-    "closeRate": 93,
+    "walkinRevenue": 307200000,
+    "walkinOrders": 619,
+    "marketingRevenue": 101552000,
+    "marketingOrdersEst": 158,
+    "custIn": 662,
+    "closeRate": 94,
     "marketingPct": 25
   },
   "weekSales": {
-    "totalRevenue": 323065000,
+    "totalRevenue": 324506500,
     "salesCount": 27,
     "byType": {
       "Online": 17306500,
-      "Cửa hàng": 305758500
+      "Cửa hàng": 307200000
     },
     "onlinePct": 5,
     "storePct": 95
