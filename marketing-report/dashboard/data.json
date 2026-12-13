@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:02:16.330Z",
+  "generatedAt": "2026-12-13T17:31:51.312Z",
   "source": "lark",
   "period": {
     "days": 597,
@@ -50481,7 +50481,7 @@
       "storeOnline": 16491500,
       "storeTarget": 84108000,
       "custIn": 129,
-      "custBuy": 120,
+      "custBuy": 119,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -50535,7 +50535,7 @@
       "storeOnline": 25048000,
       "storeTarget": 73836000,
       "custIn": 109,
-      "custBuy": 103,
+      "custBuy": 102,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -62548,7 +62548,7 @@
   },
   "store": {
     "walkinRevenue": 2151112353,
-    "walkinOrders": 4230,
+    "walkinOrders": 4228,
     "marketingRevenue": 480467790,
     "marketingOrdersEst": 765,
     "custIn": 4491,
