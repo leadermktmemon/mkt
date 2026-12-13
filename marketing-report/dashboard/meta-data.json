@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:01:36.555Z",
+  "generatedAt": "2026-12-13T19:01:35.261Z",
   "since": "2025-01-01",
   "until": "2026-12-13",
   "accounts": [
@@ -5644,11 +5644,11 @@
       "igPurchaseValue": 0
     },
     "2026-12-13": {
-      "facebook": 2859061,
-      "instagram": 85925,
+      "facebook": 2864755,
+      "instagram": 85878,
       "messenger": 0,
       "audience_network": 0,
-      "total": 2954743,
+      "total": 2960384,
       "igPurchaseValue": 1613000
     }
   },
@@ -20519,9 +20519,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 348765,
-      "impressions": 2154,
-      "reach": 1390,
+      "spend": 348965,
+      "impressions": 2158,
+      "reach": 1394,
       "clicks": 73,
       "engagement": 46,
       "messages": 13,
@@ -20548,8 +20548,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 257491,
-      "impressions": 1573,
+      "spend": 258025,
+      "impressions": 1577,
       "reach": 887,
       "clicks": 40,
       "engagement": 264,
@@ -20577,16 +20577,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 228159,
-      "impressions": 3652,
-      "reach": 2758,
+      "spend": 228445,
+      "impressions": 3657,
+      "reach": 2762,
       "clicks": 138,
       "engagement": 102,
       "messages": 12,
       "leads": 4,
       "purchases": 1,
       "purchaseValue": 355000,
-      "roas": 1.56
+      "roas": 1.55
     },
     {
       "day": "2026-12-13",
@@ -20635,11 +20635,11 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 137078,
-      "impressions": 1174,
-      "reach": 904,
-      "clicks": 33,
-      "engagement": 16,
+      "spend": 137140,
+      "impressions": 1176,
+      "reach": 906,
+      "clicks": 34,
+      "engagement": 17,
       "messages": 2,
       "leads": 4,
       "purchases": 2,
@@ -20664,16 +20664,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 110900,
-      "impressions": 2324,
-      "reach": 1986,
+      "spend": 111091,
+      "impressions": 2327,
+      "reach": 1988,
       "clicks": 39,
       "engagement": 411,
       "messages": 4,
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 460000,
-      "roas": 4.15
+      "roas": 4.14
     },
     {
       "day": "2026-12-13",
@@ -20693,16 +20693,45 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 107769,
-      "impressions": 1628,
+      "spend": 108115,
+      "impressions": 1630,
       "reach": 1314,
-      "clicks": 35,
-      "engagement": 312,
+      "clicks": 37,
+      "engagement": 314,
       "messages": 4,
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 229000,
       "roas": 2.12
+    },
+    {
+      "day": "2026-12-13",
+      "account": "Pa15",
+      "bm": "BM1",
+      "id": "120249609271690340",
+      "name": "12.12. Noel – BST heo bông (bài ảnh)",
+      "status": "ACTIVE",
+      "objective": "OUTCOME_SALES",
+      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
+      "thumb": "thumbs/120249609271690340.jpg",
+      "creative": {
+        "title": "",
+        "body": "🐷 Các bé heo bông đã chính thức nhập tiệc Giáng Sinh với diện mạo siêu xinh. Bé nào cũng tròn trịa, mềm mại, khiến trái tim hội chị em  ai cũng đều rung rinh. 🎄\n\nNoel đến rồi, cùng người thương ghé Bemori hẹn hò, rinh một bé heo bông về nhà mình cùng chuyện trò thôi nào! 💗\n#bemori #giangsinh #HugTeddyUnboxLove\n---------------------\n𝗕𝗘𝗠𝗢𝗥𝗜 | 𝗛𝗨𝗚 𝗧𝗘𝗗𝗗𝗬, 𝗨𝗡𝗕𝗢𝗫 𝗟𝗢𝗩𝗘\n☎️Hotline: 097.989.6616\n⏰Open Daily: 08:30 - 23:00\n-----------------\n🏩 Hệ thống cửa hàng BEMORI \n🐻TP.Hồ Chí Minh\n▪️ 162B Nguyễn Gia Trí, P. Thạnh Mỹ Tây\n▪️228 Lê Văn Sỹ, P.Tân Sơn Hòa\n🐻TP.Hà Nội\n▪️ 388 Xã Đàn, P.Văn Miếu\n▪️275 Bạch Mai, P.Bạch Mai\n▪️368 Nguyễn Trãi, P.Đại Mỗ\n▪️411 Nguyễn Văn Cừ, P.Bồ Đề\n▪️161 Xuân Thủy, P.Cầu Giấy\n▪️104 -106 Cầu Giấy, P.Nghĩa Đô\n▪️1028 Đường Láng, P.Láng",
+        "cta": "MESSAGE_PAGE",
+        "linkUrl": "",
+        "imageUrl": "",
+        "images": []
+      },
+      "spend": 106203,
+      "impressions": 889,
+      "reach": 564,
+      "clicks": 20,
+      "engagement": 12,
+      "messages": 4,
+      "leads": 2,
+      "purchases": 1,
+      "purchaseValue": 360000,
+      "roas": 3.39
     },
     {
       "day": "2026-12-13",
@@ -20751,8 +20780,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 105180,
-      "impressions": 1096,
+      "spend": 105349,
+      "impressions": 1099,
       "reach": 843,
       "clicks": 35,
       "engagement": 18,
@@ -20780,9 +20809,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 104367,
-      "impressions": 6340,
-      "reach": 6229,
+      "spend": 104481,
+      "impressions": 6342,
+      "reach": 6235,
       "clicks": 173,
       "engagement": 1706,
       "messages": 30,
@@ -20790,35 +20819,6 @@
       "purchases": 0,
       "purchaseValue": 0,
       "roas": 0
-    },
-    {
-      "day": "2026-12-13",
-      "account": "Pa15",
-      "bm": "BM1",
-      "id": "120249609271690340",
-      "name": "12.12. Noel – BST heo bông (bài ảnh)",
-      "status": "ACTIVE",
-      "objective": "OUTCOME_SALES",
-      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
-      "thumb": "thumbs/120249609271690340.jpg",
-      "creative": {
-        "title": "",
-        "body": "🐷 Các bé heo bông đã chính thức nhập tiệc Giáng Sinh với diện mạo siêu xinh. Bé nào cũng tròn trịa, mềm mại, khiến trái tim hội chị em  ai cũng đều rung rinh. 🎄\n\nNoel đến rồi, cùng người thương ghé Bemori hẹn hò, rinh một bé heo bông về nhà mình cùng chuyện trò thôi nào! 💗\n#bemori #giangsinh #HugTeddyUnboxLove\n---------------------\n𝗕𝗘𝗠𝗢𝗥𝗜 | 𝗛𝗨𝗚 𝗧𝗘𝗗𝗗𝗬, 𝗨𝗡𝗕𝗢𝗫 𝗟𝗢𝗩𝗘\n☎️Hotline: 097.989.6616\n⏰Open Daily: 08:30 - 23:00\n-----------------\n🏩 Hệ thống cửa hàng BEMORI \n🐻TP.Hồ Chí Minh\n▪️ 162B Nguyễn Gia Trí, P. Thạnh Mỹ Tây\n▪️228 Lê Văn Sỹ, P.Tân Sơn Hòa\n🐻TP.Hà Nội\n▪️ 388 Xã Đàn, P.Văn Miếu\n▪️275 Bạch Mai, P.Bạch Mai\n▪️368 Nguyễn Trãi, P.Đại Mỗ\n▪️411 Nguyễn Văn Cừ, P.Bồ Đề\n▪️161 Xuân Thủy, P.Cầu Giấy\n▪️104 -106 Cầu Giấy, P.Nghĩa Đô\n▪️1028 Đường Láng, P.Láng",
-        "cta": "MESSAGE_PAGE",
-        "linkUrl": "",
-        "imageUrl": "",
-        "images": []
-      },
-      "spend": 103569,
-      "impressions": 888,
-      "reach": 563,
-      "clicks": 20,
-      "engagement": 12,
-      "messages": 4,
-      "leads": 2,
-      "purchases": 1,
-      "purchaseValue": 360000,
-      "roas": 3.48
     },
     {
       "day": "2026-12-13",
@@ -20838,16 +20838,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 103450,
-      "impressions": 2102,
-      "reach": 1571,
+      "spend": 104031,
+      "impressions": 2106,
+      "reach": 1575,
       "clicks": 57,
       "engagement": 33,
       "messages": 1,
       "leads": 4,
       "purchases": 2,
       "purchaseValue": 1219000,
-      "roas": 11.78
+      "roas": 11.72
     },
     {
       "day": "2026-12-13",
@@ -20896,8 +20896,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 101494,
-      "impressions": 997,
+      "spend": 101631,
+      "impressions": 998,
       "reach": 789,
       "clicks": 27,
       "engagement": 14,
@@ -20925,16 +20925,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 100685,
-      "impressions": 3899,
-      "reach": 3679,
+      "spend": 100831,
+      "impressions": 3902,
+      "reach": 3688,
       "clicks": 84,
       "engagement": 1111,
       "messages": 16,
       "leads": 4,
       "purchases": 2,
       "purchaseValue": 2083000,
-      "roas": 20.69
+      "roas": 20.66
     },
     {
       "day": "2026-12-13",
@@ -20954,16 +20954,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 100403,
-      "impressions": 966,
-      "reach": 703,
+      "spend": 100434,
+      "impressions": 967,
+      "reach": 704,
       "clicks": 29,
       "engagement": 19,
       "messages": 4,
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 1339000,
-      "roas": 13.34
+      "roas": 13.33
     },
     {
       "day": "2026-12-13",
@@ -21012,8 +21012,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 97634,
-      "impressions": 2208,
+      "spend": 97675,
+      "impressions": 2209,
       "reach": 1998,
       "clicks": 25,
       "engagement": 588,
@@ -21041,9 +21041,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 95638,
-      "impressions": 869,
-      "reach": 658,
+      "spend": 95697,
+      "impressions": 871,
+      "reach": 662,
       "clicks": 23,
       "engagement": 17,
       "messages": 2,
@@ -21070,11 +21070,11 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 94112,
-      "impressions": 2271,
+      "spend": 94138,
+      "impressions": 2272,
       "reach": 1852,
       "clicks": 24,
-      "engagement": 434,
+      "engagement": 435,
       "messages": 2,
       "leads": 2,
       "purchases": 0,
@@ -21099,8 +21099,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 88719,
-      "impressions": 2286,
+      "spend": 88749,
+      "impressions": 2288,
       "reach": 2072,
       "clicks": 38,
       "engagement": 631,
@@ -21128,8 +21128,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 87322,
-      "impressions": 1924,
+      "spend": 87350,
+      "impressions": 1925,
       "reach": 1632,
       "clicks": 17,
       "engagement": 436,
@@ -21137,7 +21137,7 @@
       "leads": 4,
       "purchases": 2,
       "purchaseValue": 1673000,
-      "roas": 19.16
+      "roas": 19.15
     },
     {
       "day": "2026-12-13",
@@ -21157,9 +21157,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 62361,
-      "impressions": 678,
-      "reach": 525,
+      "spend": 62387,
+      "impressions": 679,
+      "reach": 526,
       "clicks": 10,
       "engagement": 115,
       "messages": 0,
