@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T15:27:46.820Z",
+  "generatedAt": "2026-12-14T15:32:02.309Z",
   "source": "lark",
   "period": {
     "days": 597,
@@ -50779,9 +50779,9 @@
     {
       "day": "2026-12-14",
       "online": {},
-      "onlineRev": 0,
+      "onlineRev": 2119000,
       "onlineRev31": 0,
-      "onlineOrders": 0,
+      "onlineOrders": 5,
       "onlineProducts": 0,
       "onlineTarget": 0,
       "fbAds": 0,
@@ -62781,25 +62781,25 @@
   ],
   "memonBills": [],
   "marketing": {
-    "onlineRevenue": 264415000,
-    "onlineOrders": 421,
-    "onlineAov": 628064,
+    "onlineRevenue": 266534000,
+    "onlineOrders": 426,
+    "onlineAov": 625667,
     "channels": []
   },
   "store": {
     "walkinRevenue": 2188754853,
     "walkinOrders": 4304,
     "marketingRevenue": 488239790,
-    "marketingOrdersEst": 777,
+    "marketingOrdersEst": 780,
     "custIn": 4570,
     "closeRate": 94,
     "marketingPct": 18
   },
   "sales": {
-    "totalRevenue": 2453169853,
-    "salesCount": 421,
+    "totalRevenue": 2455288853,
+    "salesCount": 426,
     "byType": {
-      "Online": 264415000,
+      "Online": 266534000,
       "Cửa hàng": 2188754853
     },
     "onlinePct": 11,
@@ -62811,29 +62811,29 @@
     "Memon": 0
   },
   "weekMarketing": {
-    "onlineRevenue": 0,
-    "onlineOrders": 0,
-    "onlineAov": 0,
+    "onlineRevenue": 2119000,
+    "onlineOrders": 5,
+    "onlineAov": 423800,
     "channels": []
   },
   "weekStore": {
     "walkinRevenue": 26552500,
     "walkinOrders": 43,
     "marketingRevenue": 5317000,
-    "marketingOrdersEst": 0,
+    "marketingOrdersEst": 13,
     "custIn": 50,
     "closeRate": 86,
     "marketingPct": 17
   },
   "weekSales": {
-    "totalRevenue": 26552500,
-    "salesCount": 0,
+    "totalRevenue": 28671500,
+    "salesCount": 5,
     "byType": {
-      "Online": 0,
+      "Online": 2119000,
       "Cửa hàng": 26552500
     },
-    "onlinePct": 0,
-    "storePct": 100
+    "onlinePct": 7,
+    "storePct": 93
   },
   "weekBrands": {
     "Bemori": 0,
