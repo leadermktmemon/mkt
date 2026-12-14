@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T15:02:26.568Z",
+  "generatedAt": "2026-12-14T15:27:46.820Z",
   "source": "lark",
   "period": {
     "days": 597,
@@ -17,8 +17,8 @@
     "Nguyễn Trãi",
     "Cầu Giấy",
     "Xuân Thủy",
-    "Lê Văn Sỹ",
     "Bạch Mai",
+    "Lê Văn Sỹ",
     "Láng",
     "Nguyễn Văn Cừ",
     "Nguyễn Gia Trí",
@@ -50791,6 +50791,7 @@
       "bc": {},
       "store": {
         "Láng": 1949000,
+        "Bạch Mai": 12571500,
         "Nguyễn Văn Cừ": 215000,
         "Cầu Giấy": 3479000,
         "Outlet": 1362000,
@@ -50798,11 +50799,11 @@
         "Nguyễn Gia Trí": 1025000,
         "Nguyễn Trãi": 4184000
       },
-      "storeRev": 13981000,
-      "storeOnline": 4027000,
-      "storeTarget": 33384000,
-      "custIn": 32,
-      "custBuy": 28,
+      "storeRev": 26552500,
+      "storeOnline": 5317000,
+      "storeTarget": 42984000,
+      "custIn": 50,
+      "custBuy": 43,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -62786,20 +62787,20 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2176183353,
-    "walkinOrders": 4289,
-    "marketingRevenue": 486949790,
-    "marketingOrdersEst": 775,
-    "custIn": 4552,
+    "walkinRevenue": 2188754853,
+    "walkinOrders": 4304,
+    "marketingRevenue": 488239790,
+    "marketingOrdersEst": 777,
+    "custIn": 4570,
     "closeRate": 94,
     "marketingPct": 18
   },
   "sales": {
-    "totalRevenue": 2440598353,
+    "totalRevenue": 2453169853,
     "salesCount": 421,
     "byType": {
       "Online": 264415000,
-      "Cửa hàng": 2176183353
+      "Cửa hàng": 2188754853
     },
     "onlinePct": 11,
     "storePct": 89
@@ -62816,20 +62817,20 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 13981000,
-    "walkinOrders": 28,
-    "marketingRevenue": 4027000,
+    "walkinRevenue": 26552500,
+    "walkinOrders": 43,
+    "marketingRevenue": 5317000,
     "marketingOrdersEst": 0,
-    "custIn": 32,
-    "closeRate": 88,
-    "marketingPct": 22
+    "custIn": 50,
+    "closeRate": 86,
+    "marketingPct": 17
   },
   "weekSales": {
-    "totalRevenue": 13981000,
+    "totalRevenue": 26552500,
     "salesCount": 0,
     "byType": {
       "Online": 0,
-      "Cửa hàng": 13981000
+      "Cửa hàng": 26552500
     },
     "onlinePct": 0,
     "storePct": 100
