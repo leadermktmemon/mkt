@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:01:37.849Z",
+  "generatedAt": "2026-12-14T21:01:46.616Z",
   "since": "2025-01-01",
   "until": "2026-12-14",
   "accounts": [
@@ -5652,11 +5652,11 @@
       "igPurchaseValue": 1613000
     },
     "2026-12-14": {
-      "facebook": 1766677,
-      "instagram": 44923,
+      "facebook": 1775454,
+      "instagram": 45287,
       "messenger": 0,
       "audience_network": 0,
-      "total": 1817915,
+      "total": 1827076,
       "igPurchaseValue": 0
     }
   },
@@ -20933,8 +20933,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 138981,
-      "impressions": 1142,
+      "spend": 139136,
+      "impressions": 1144,
       "reach": 750,
       "clicks": 31,
       "engagement": 21,
@@ -20962,16 +20962,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 105203,
-      "impressions": 1904,
-      "reach": 1444,
+      "spend": 105504,
+      "impressions": 1911,
+      "reach": 1446,
       "clicks": 77,
       "engagement": 57,
       "messages": 6,
       "leads": 0,
       "purchases": 1,
       "purchaseValue": 370000,
-      "roas": 3.52
+      "roas": 3.51
     },
     {
       "day": "2026-12-14",
@@ -20991,8 +20991,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 101629,
-      "impressions": 938,
+      "spend": 102889,
+      "impressions": 946,
       "reach": 653,
       "clicks": 32,
       "engagement": 19,
@@ -21020,16 +21020,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 100565,
-      "impressions": 4882,
-      "reach": 4410,
+      "spend": 101269,
+      "impressions": 4900,
+      "reach": 4418,
       "clicks": 133,
-      "engagement": 1237,
+      "engagement": 1238,
       "messages": 22,
       "leads": 6,
       "purchases": 1,
       "purchaseValue": 165000,
-      "roas": 1.64
+      "roas": 1.63
     },
     {
       "day": "2026-12-14",
@@ -21049,8 +21049,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 98349,
-      "impressions": 696,
+      "spend": 98761,
+      "impressions": 698,
       "reach": 435,
       "clicks": 11,
       "engagement": 120,
@@ -21058,7 +21058,7 @@
       "leads": 4,
       "purchases": 2,
       "purchaseValue": 1565000,
-      "roas": 15.91
+      "roas": 15.85
     },
     {
       "day": "2026-12-14",
@@ -21078,8 +21078,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 91928,
-      "impressions": 2463,
+      "spend": 92477,
+      "impressions": 2471,
       "reach": 1940,
       "clicks": 50,
       "engagement": 25,
@@ -21107,13 +21107,42 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 89773,
-      "impressions": 2105,
+      "spend": 89778,
+      "impressions": 2106,
       "reach": 1837,
       "clicks": 25,
       "engagement": 555,
       "messages": 3,
       "leads": 2,
+      "purchases": 0,
+      "purchaseValue": 0,
+      "roas": 0
+    },
+    {
+      "day": "2026-12-14",
+      "account": "Pa15",
+      "bm": "BM1",
+      "id": "120249557547590340",
+      "name": "09.12. Noel – All I want for Christmas set 199K (reel)",
+      "status": "ACTIVE",
+      "objective": "OUTCOME_SALES",
+      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
+      "thumb": "thumbs/120249557547590340.jpg",
+      "creative": {
+        "title": "",
+        "body": "All i want for Christmas is Bemori ⛄️⛄️⛄️\n#Bemori #gaubong #quagiangsinh #noel",
+        "cta": "MESSAGE_PAGE",
+        "linkUrl": "",
+        "imageUrl": "",
+        "images": []
+      },
+      "spend": 89746,
+      "impressions": 1963,
+      "reach": 1630,
+      "clicks": 26,
+      "engagement": 324,
+      "messages": 2,
+      "leads": 0,
       "purchases": 0,
       "purchaseValue": 0,
       "roas": 0
@@ -21136,45 +21165,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 88292,
-      "impressions": 1112,
-      "reach": 804,
+      "spend": 88488,
+      "impressions": 1115,
+      "reach": 806,
       "clicks": 32,
       "engagement": 16,
       "messages": 0,
       "leads": 4,
       "purchases": 1,
       "purchaseValue": 458000,
-      "roas": 5.19
-    },
-    {
-      "day": "2026-12-14",
-      "account": "Pa15",
-      "bm": "BM1",
-      "id": "120249557547590340",
-      "name": "09.12. Noel – All I want for Christmas set 199K (reel)",
-      "status": "ACTIVE",
-      "objective": "OUTCOME_SALES",
-      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
-      "thumb": "thumbs/120249557547590340.jpg",
-      "creative": {
-        "title": "",
-        "body": "All i want for Christmas is Bemori ⛄️⛄️⛄️\n#Bemori #gaubong #quagiangsinh #noel",
-        "cta": "MESSAGE_PAGE",
-        "linkUrl": "",
-        "imageUrl": "",
-        "images": []
-      },
-      "spend": 87329,
-      "impressions": 1956,
-      "reach": 1630,
-      "clicks": 26,
-      "engagement": 324,
-      "messages": 2,
-      "leads": 0,
-      "purchases": 0,
-      "purchaseValue": 0,
-      "roas": 0
+      "roas": 5.18
     },
     {
       "day": "2026-12-14",
@@ -21194,9 +21194,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 86041,
-      "impressions": 1335,
-      "reach": 1043,
+      "spend": 86881,
+      "impressions": 1337,
+      "reach": 1044,
       "clicks": 30,
       "engagement": 22,
       "messages": 0,
@@ -21223,16 +21223,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 84958,
-      "impressions": 2757,
-      "reach": 2520,
+      "spend": 85605,
+      "impressions": 2761,
+      "reach": 2523,
       "clicks": 79,
-      "engagement": 784,
+      "engagement": 785,
       "messages": 12,
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 229000,
-      "roas": 2.7
+      "roas": 2.68
     },
     {
       "day": "2026-12-14",
@@ -21252,9 +21252,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 80586,
-      "impressions": 788,
-      "reach": 616,
+      "spend": 81231,
+      "impressions": 792,
+      "reach": 619,
       "clicks": 19,
       "engagement": 10,
       "messages": 0,
@@ -21281,8 +21281,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 78823,
-      "impressions": 1062,
+      "spend": 78844,
+      "impressions": 1063,
       "reach": 822,
       "clicks": 20,
       "engagement": 14,
@@ -21310,9 +21310,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 78292,
-      "impressions": 908,
-      "reach": 647,
+      "spend": 78670,
+      "impressions": 910,
+      "reach": 649,
       "clicks": 22,
       "engagement": 8,
       "messages": 1,
@@ -21339,11 +21339,11 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 74775,
-      "impressions": 1054,
+      "spend": 74835,
+      "impressions": 1055,
       "reach": 760,
       "clicks": 22,
-      "engagement": 193,
+      "engagement": 194,
       "messages": 1,
       "leads": 2,
       "purchases": 2,
@@ -21368,8 +21368,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 68515,
-      "impressions": 739,
+      "spend": 68591,
+      "impressions": 740,
       "reach": 561,
       "clicks": 20,
       "engagement": 10,
@@ -21426,8 +21426,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 39045,
-      "impressions": 336,
+      "spend": 39097,
+      "impressions": 337,
       "reach": 236,
       "clicks": 4,
       "engagement": 48,
@@ -21484,8 +21484,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 30193,
-      "impressions": 543,
+      "spend": 30347,
+      "impressions": 544,
       "reach": 520,
       "clicks": 16,
       "engagement": 189,
