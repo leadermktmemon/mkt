@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T06:02:11.417Z",
+  "generatedAt": "2026-12-14T07:01:33.784Z",
   "since": "2025-01-01",
   "until": "2026-12-14",
   "accounts": [
@@ -5329,6 +5329,334 @@
       "messenger": 0,
       "audience_network": 0,
       "total": 868743,
+      "igPurchaseValue": 0
+    },
+    "2026-11-13": {
+      "facebook": 583782,
+      "instagram": 9515,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 593297,
+      "igPurchaseValue": 0
+    },
+    "2026-11-14": {
+      "facebook": 371159,
+      "instagram": 193,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 371352,
+      "igPurchaseValue": 0
+    },
+    "2026-11-15": {
+      "facebook": 645259,
+      "instagram": 660,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 645919,
+      "igPurchaseValue": 0
+    },
+    "2026-11-16": {
+      "facebook": 548046,
+      "instagram": 478,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 548524,
+      "igPurchaseValue": 0
+    },
+    "2026-11-17": {
+      "facebook": 589869,
+      "instagram": 1201,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 591070,
+      "igPurchaseValue": 0
+    },
+    "2026-11-18": {
+      "facebook": 495863,
+      "instagram": 118,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 495981,
+      "igPurchaseValue": 0
+    },
+    "2026-11-19": {
+      "facebook": 556310,
+      "instagram": 847,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 557157,
+      "igPurchaseValue": 0
+    },
+    "2026-11-20": {
+      "facebook": 489958,
+      "instagram": 1168,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 491126,
+      "igPurchaseValue": 0
+    },
+    "2026-11-04": {
+      "facebook": 1156109,
+      "instagram": 1683,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 1157792,
+      "igPurchaseValue": 0
+    },
+    "2026-11-05": {
+      "facebook": 986654,
+      "instagram": 1354,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 988008,
+      "igPurchaseValue": 0
+    },
+    "2026-11-06": {
+      "facebook": 977753,
+      "instagram": 1980,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 979733,
+      "igPurchaseValue": 0
+    },
+    "2026-11-07": {
+      "facebook": 713228,
+      "instagram": 2492,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 715720,
+      "igPurchaseValue": 0
+    },
+    "2026-11-08": {
+      "facebook": 754517,
+      "instagram": 7697,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 762214,
+      "igPurchaseValue": 0
+    },
+    "2026-11-09": {
+      "facebook": 714503,
+      "instagram": 1102,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 715605,
+      "igPurchaseValue": 0
+    },
+    "2026-11-10": {
+      "facebook": 639643,
+      "instagram": 848,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 640491,
+      "igPurchaseValue": 0
+    },
+    "2026-11-11": {
+      "facebook": 635773,
+      "instagram": 615,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 636388,
+      "igPurchaseValue": 0
+    },
+    "2026-11-12": {
+      "facebook": 638592,
+      "instagram": 768,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 639360,
+      "igPurchaseValue": 0
+    },
+    "2026-11-21": {
+      "facebook": 380552,
+      "instagram": 735,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 381287,
+      "igPurchaseValue": 0
+    },
+    "2026-11-22": {
+      "facebook": 506181,
+      "instagram": 188,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 506369,
+      "igPurchaseValue": 0
+    },
+    "2026-11-23": {
+      "facebook": 471754,
+      "instagram": 463,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 472217,
+      "igPurchaseValue": 0
+    },
+    "2026-11-24": {
+      "facebook": 523165,
+      "instagram": 256,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 523421,
+      "igPurchaseValue": 0
+    },
+    "2026-11-25": {
+      "facebook": 415551,
+      "instagram": 731,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 416282,
+      "igPurchaseValue": 0
+    },
+    "2026-11-26": {
+      "facebook": 435718,
+      "instagram": 139,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 435857,
+      "igPurchaseValue": 0
+    },
+    "2026-11-27": {
+      "facebook": 378125,
+      "instagram": 5353,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 383478,
+      "igPurchaseValue": 0
+    },
+    "2026-11-28": {
+      "facebook": 395332,
+      "instagram": 648,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 395980,
+      "igPurchaseValue": 0
+    },
+    "2026-11-29": {
+      "facebook": 542191,
+      "instagram": 1333,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 543524,
+      "igPurchaseValue": 0
+    },
+    "2026-11-30": {
+      "facebook": 258656,
+      "instagram": 94,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 258750,
+      "igPurchaseValue": 0
+    },
+    "2026-12-01": {
+      "facebook": 226811,
+      "instagram": 128,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 226939,
+      "igPurchaseValue": 0
+    },
+    "2026-12-02": {
+      "facebook": 193902,
+      "instagram": 924,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 194826,
+      "igPurchaseValue": 0
+    },
+    "2026-12-03": {
+      "facebook": 187145,
+      "instagram": 1079,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 188224,
+      "igPurchaseValue": 0
+    },
+    "2026-12-04": {
+      "facebook": 177525,
+      "instagram": 175,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 177700,
+      "igPurchaseValue": 0
+    },
+    "2026-12-05": {
+      "facebook": 144254,
+      "instagram": 68,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 144322,
+      "igPurchaseValue": 0
+    },
+    "2026-12-06": {
+      "facebook": 193566,
+      "instagram": 22,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 193598,
+      "igPurchaseValue": 0
+    },
+    "2026-12-07": {
+      "facebook": 451474,
+      "instagram": 1188,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 452681,
+      "igPurchaseValue": 0
+    },
+    "2026-12-08": {
+      "facebook": 494026,
+      "instagram": 504,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 494614,
+      "igPurchaseValue": 0
+    },
+    "2026-12-09": {
+      "facebook": 366706,
+      "instagram": 276,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 367045,
+      "igPurchaseValue": 0
+    },
+    "2026-12-10": {
+      "facebook": 232523,
+      "instagram": 510,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 233037,
+      "igPurchaseValue": 0
+    },
+    "2026-12-11": {
+      "facebook": 250396,
+      "instagram": 1028,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 251483,
+      "igPurchaseValue": 0
+    },
+    "2026-12-12": {
+      "facebook": 218664,
+      "instagram": 122,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 218928,
+      "igPurchaseValue": 0
+    },
+    "2026-12-13": {
+      "facebook": 292030,
+      "instagram": 0,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 292159,
+      "igPurchaseValue": 0
+    },
+    "2026-12-14": {
+      "facebook": 70974,
+      "instagram": 930,
+      "messenger": 0,
+      "audience_network": 0,
+      "total": 71907,
       "igPurchaseValue": 0
     }
   },
@@ -20605,16 +20933,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 55544,
-      "impressions": 1067,
-      "reach": 835,
+      "spend": 55984,
+      "impressions": 1074,
+      "reach": 928,
       "clicks": 43,
-      "engagement": 24,
+      "engagement": 31,
       "messages": 5,
       "leads": 0,
       "purchases": 1,
       "purchaseValue": 370000,
-      "roas": 6.66
+      "roas": 6.61
     },
     {
       "day": "2026-12-14",
@@ -21156,9 +21484,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 15910,
-      "impressions": 103,
-      "reach": 70,
+      "spend": 15923,
+      "impressions": 104,
+      "reach": 75,
       "clicks": 1,
       "engagement": 14,
       "messages": 0,
