@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:02:43.603Z",
+  "generatedAt": "2026-12-15T15:33:27.362Z",
   "source": "lark",
   "period": {
     "days": 598,
@@ -50844,19 +50844,21 @@
       "brands": {},
       "bc": {},
       "store": {
+        "Nguyễn Văn Cừ": 2909000,
         "Outlet": 827000,
         "Lê Văn Sỹ": 1064000,
         "Láng": 1985000,
-        "Cầu Giấy": 2915000,
+        "Xuân Thủy": 7990000,
+        "Cầu Giấy": 4102500,
         "Xã Đàn": 1789000,
         "Nguyễn Trãi": 2100000,
         "Nguyễn Gia Trí": 1370000
       },
-      "storeRev": 12050000,
+      "storeRev": 24136500,
       "storeOnline": 4765000,
-      "storeTarget": 31104000,
-      "custIn": 28,
-      "custBuy": 26,
+      "storeTarget": 39720000,
+      "custIn": 49,
+      "custBuy": 46,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -63021,20 +63023,20 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2126831067,
-    "walkinOrders": 4220,
+    "walkinRevenue": 2138917567,
+    "walkinOrders": 4240,
     "marketingRevenue": 493168076,
     "marketingOrdersEst": 788,
-    "custIn": 4480,
+    "custIn": 4501,
     "closeRate": 94,
     "marketingPct": 19
   },
   "sales": {
-    "totalRevenue": 2393365067,
+    "totalRevenue": 2405451567,
     "salesCount": 426,
     "byType": {
       "Online": 266534000,
-      "Cửa hàng": 2126831067
+      "Cửa hàng": 2138917567
     },
     "onlinePct": 11,
     "storePct": 89
@@ -63051,23 +63053,23 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 72763000,
-    "walkinOrders": 140,
+    "walkinRevenue": 84849500,
+    "walkinOrders": 160,
     "marketingRevenue": 30755500,
     "marketingOrdersEst": 73,
-    "custIn": 150,
-    "closeRate": 93,
-    "marketingPct": 30
+    "custIn": 171,
+    "closeRate": 94,
+    "marketingPct": 27
   },
   "weekSales": {
-    "totalRevenue": 74882000,
+    "totalRevenue": 86968500,
     "salesCount": 5,
     "byType": {
       "Online": 2119000,
-      "Cửa hàng": 72763000
+      "Cửa hàng": 84849500
     },
-    "onlinePct": 3,
-    "storePct": 97
+    "onlinePct": 2,
+    "storePct": 98
   },
   "weekBrands": {
     "Bemori": 0,
