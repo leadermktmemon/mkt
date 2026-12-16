@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:32:54.454Z",
+  "generatedAt": "2026-12-16T15:02:22.747Z",
   "source": "lark",
   "period": {
     "days": 599,
@@ -50899,17 +50899,18 @@
       "bc": {},
       "store": {
         "Nguyễn Gia Trí": 1220000,
-        "Outlet": 380000,
+        "Outlet": 2577500,
         "Cầu Giấy": 4785000,
         "Láng": 1165000,
         "Nguyễn Trãi": 2818500,
-        "Lê Văn Sỹ": 1345000
+        "Lê Văn Sỹ": 1345000,
+        "Nguyễn Văn Cừ": 3514000
       },
-      "storeRev": 11713500,
-      "storeOnline": 1239000,
-      "storeTarget": 20304000,
-      "custIn": 21,
-      "custBuy": 18,
+      "storeRev": 17425000,
+      "storeOnline": 3058000,
+      "storeTarget": 26352000,
+      "custIn": 34,
+      "custBuy": 30,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -63379,20 +63380,20 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2112988567,
-    "walkinOrders": 4176,
-    "marketingRevenue": 502410076,
-    "marketingOrdersEst": 823,
-    "custIn": 4441,
+    "walkinRevenue": 2118700067,
+    "walkinOrders": 4188,
+    "marketingRevenue": 504229076,
+    "marketingOrdersEst": 826,
+    "custIn": 4454,
     "closeRate": 94,
     "marketingPct": 19
   },
   "sales": {
-    "totalRevenue": 2363330067,
+    "totalRevenue": 2369041567,
     "salesCount": 410,
     "byType": {
       "Online": 250341500,
-      "Cửa hàng": 2112988567
+      "Cửa hàng": 2118700067
     },
     "onlinePct": 11,
     "storePct": 89
@@ -63409,23 +63410,23 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 134245750,
-    "walkinOrders": 240,
-    "marketingRevenue": 54134500,
-    "marketingOrdersEst": 128,
-    "custIn": 260,
+    "walkinRevenue": 139957250,
+    "walkinOrders": 252,
+    "marketingRevenue": 55953500,
+    "marketingOrdersEst": 132,
+    "custIn": 273,
     "closeRate": 92,
     "marketingPct": 29
   },
   "weekSales": {
-    "totalRevenue": 136364750,
+    "totalRevenue": 142076250,
     "salesCount": 5,
     "byType": {
       "Online": 2119000,
-      "Cửa hàng": 134245750
+      "Cửa hàng": 139957250
     },
-    "onlinePct": 2,
-    "storePct": 98
+    "onlinePct": 1,
+    "storePct": 99
   },
   "weekBrands": {
     "Bemori": 0,
