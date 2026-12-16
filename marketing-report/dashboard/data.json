@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:33:12.969Z",
+  "generatedAt": "2026-12-16T10:03:45.348Z",
   "source": "lark",
   "period": {
     "days": 599,
@@ -50899,13 +50899,15 @@
       "bc": {},
       "store": {
         "Nguyễn Gia Trí": 1220000,
-        "Cầu Giấy": 295000
+        "Cầu Giấy": 4785000,
+        "Láng": 1165000,
+        "Lê Văn Sỹ": 1345000
       },
-      "storeRev": 1515000,
-      "storeOnline": 849000,
-      "storeTarget": 5160000,
-      "custIn": 3,
-      "custBuy": 3,
+      "storeRev": 8515000,
+      "storeOnline": 1239000,
+      "storeTarget": 14400000,
+      "custIn": 13,
+      "custBuy": 11,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -63346,20 +63348,20 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2102790067,
-    "walkinOrders": 4161,
-    "marketingRevenue": 502020076,
-    "marketingOrdersEst": 822,
-    "custIn": 4423,
+    "walkinRevenue": 2109790067,
+    "walkinOrders": 4169,
+    "marketingRevenue": 502410076,
+    "marketingOrdersEst": 823,
+    "custIn": 4433,
     "closeRate": 94,
     "marketingPct": 19
   },
   "sales": {
-    "totalRevenue": 2353131567,
+    "totalRevenue": 2360131567,
     "salesCount": 410,
     "byType": {
       "Online": 250341500,
-      "Cửa hàng": 2102790067
+      "Cửa hàng": 2109790067
     },
     "onlinePct": 11,
     "storePct": 89
@@ -63376,20 +63378,20 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 124047250,
-    "walkinOrders": 225,
-    "marketingRevenue": 53744500,
-    "marketingOrdersEst": 127,
-    "custIn": 242,
-    "closeRate": 93,
-    "marketingPct": 30
+    "walkinRevenue": 131047250,
+    "walkinOrders": 233,
+    "marketingRevenue": 54134500,
+    "marketingOrdersEst": 128,
+    "custIn": 252,
+    "closeRate": 92,
+    "marketingPct": 29
   },
   "weekSales": {
-    "totalRevenue": 126166250,
+    "totalRevenue": 133166250,
     "salesCount": 5,
     "byType": {
       "Online": 2119000,
-      "Cửa hàng": 124047250
+      "Cửa hàng": 131047250
     },
     "onlinePct": 2,
     "storePct": 98
