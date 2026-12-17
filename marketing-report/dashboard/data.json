@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:32:48.778Z",
+  "generatedAt": "2026-12-17T16:02:01.498Z",
   "source": "lark",
   "period": {
     "days": 600,
@@ -50941,9 +50941,9 @@
     {
       "day": "2026-12-17",
       "online": {},
-      "onlineRev": 0,
+      "onlineRev": 3473000,
       "onlineRev31": 0,
-      "onlineOrders": 0,
+      "onlineOrders": 7,
       "onlineProducts": 0,
       "onlineTarget": 0,
       "fbAds": 0,
@@ -50953,18 +50953,20 @@
       "bc": {},
       "store": {
         "Outlet": 650500,
-        "Bạch Mai": 6622500,
-        "Nguyễn Văn Cừ": 1124000,
-        "Láng": 1385000,
-        "Nguyễn Gia Trí": 1537000,
-        "Cầu Giấy": 903000,
-        "Lê Văn Sỹ": 5698250
+        "Bạch Mai": 7332500,
+        "Nguyễn Trãi": 8303500,
+        "Nguyễn Văn Cừ": 9320500,
+        "Láng": 6538000,
+        "Nguyễn Gia Trí": 6149000,
+        "Cầu Giấy": 6217000,
+        "Xã Đàn": 5677000,
+        "Lê Văn Sỹ": 10007250
       },
-      "storeRev": 17920250,
-      "storeOnline": 4445500,
-      "storeTarget": 27144000,
-      "custIn": 44,
-      "custBuy": 40,
+      "storeRev": 60195250,
+      "storeOnline": 16720000,
+      "storeTarget": 64104000,
+      "custIn": 127,
+      "custBuy": 118,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -63672,26 +63674,26 @@
   ],
   "memonBills": [],
   "marketing": {
-    "onlineRevenue": 236860500,
-    "onlineOrders": 384,
-    "onlineAov": 616824,
+    "onlineRevenue": 240333500,
+    "onlineOrders": 391,
+    "onlineAov": 614664,
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2119181817,
-    "walkinOrders": 4187,
-    "marketingRevenue": 508740076,
-    "marketingOrdersEst": 825,
-    "custIn": 4456,
+    "walkinRevenue": 2161456817,
+    "walkinOrders": 4265,
+    "marketingRevenue": 521014576,
+    "marketingOrdersEst": 848,
+    "custIn": 4539,
     "closeRate": 94,
     "marketingPct": 19
   },
   "sales": {
-    "totalRevenue": 2356042317,
-    "salesCount": 384,
+    "totalRevenue": 2401790317,
+    "salesCount": 391,
     "byType": {
-      "Online": 236860500,
-      "Cửa hàng": 2119181817
+      "Online": 240333500,
+      "Cửa hàng": 2161456817
     },
     "onlinePct": 10,
     "storePct": 90
@@ -63702,29 +63704,29 @@
     "Memon": 0
   },
   "weekMarketing": {
-    "onlineRevenue": 2119000,
-    "onlineOrders": 5,
-    "onlineAov": 423800,
+    "onlineRevenue": 5592000,
+    "onlineOrders": 12,
+    "onlineAov": 466000,
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 222269750,
-    "walkinOrders": 402,
-    "marketingRevenue": 76887500,
-    "marketingOrdersEst": 181,
-    "custIn": 436,
+    "walkinRevenue": 264544750,
+    "walkinOrders": 480,
+    "marketingRevenue": 89162000,
+    "marketingOrdersEst": 191,
+    "custIn": 519,
     "closeRate": 92,
-    "marketingPct": 26
+    "marketingPct": 25
   },
   "weekSales": {
-    "totalRevenue": 224388750,
-    "salesCount": 5,
+    "totalRevenue": 270136750,
+    "salesCount": 12,
     "byType": {
-      "Online": 2119000,
-      "Cửa hàng": 222269750
+      "Online": 5592000,
+      "Cửa hàng": 264544750
     },
-    "onlinePct": 1,
-    "storePct": 99
+    "onlinePct": 2,
+    "storePct": 98
   },
   "weekBrands": {
     "Bemori": 0,
