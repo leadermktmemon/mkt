@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:31:36.000Z",
+  "generatedAt": "2026-12-17T22:31:36.714Z",
   "since": "2025-01-01",
   "until": "2026-12-17",
   "accounts": [
@@ -5676,11 +5676,11 @@
       "igPurchaseValue": 425000
     },
     "2026-12-17": {
-      "facebook": 2461217,
-      "instagram": 88462,
+      "facebook": 2463108,
+      "instagram": 88458,
       "messenger": 0,
       "audience_network": 0,
-      "total": 2556069,
+      "total": 2557956,
       "igPurchaseValue": 1240000
     }
   },
@@ -21885,9 +21885,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 341948,
-      "impressions": 2324,
-      "reach": 1634,
+      "spend": 342021,
+      "impressions": 2326,
+      "reach": 1637,
       "clicks": 103,
       "engagement": 59,
       "messages": 9,
@@ -21914,8 +21914,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 224668,
-      "impressions": 2136,
+      "spend": 224795,
+      "impressions": 2138,
       "reach": 1474,
       "clicks": 69,
       "engagement": 38,
@@ -21972,9 +21972,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 123369,
-      "impressions": 2531,
-      "reach": 2004,
+      "spend": 123394,
+      "impressions": 2532,
+      "reach": 2005,
       "clicks": 87,
       "engagement": 51,
       "messages": 7,
@@ -22016,6 +22016,35 @@
       "day": "2026-12-17",
       "account": "Pa15",
       "bm": "BM1",
+      "id": "120249490243030340",
+      "name": "04.12. Noel – Teddy bên em khi anh vắng (bài ảnh)",
+      "status": "ACTIVE",
+      "objective": "OUTCOME_SALES",
+      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
+      "thumb": "thumbs/120249490243030340.jpg",
+      "creative": {
+        "title": "",
+        "body": "🧸 Khi anh vắng mặt, đã có Teddy bên em 💗\n\nNoel năm nay, anh gửi Teddy đến thay mình trao những chiếc ôm thật ấm áp. Để mỗi lần em ôm Teddy là một lần cảm nhận được tình yêu mà anh gửi gắm 🎄🎁\n\n#bemori #HugTeddyUnboxLove \n---------------------\n𝗕𝗘𝗠𝗢𝗥𝗜 | 𝗛𝗨𝗚 𝗧𝗘𝗗𝗗𝗬, 𝗨𝗡𝗕𝗢𝗫 𝗟𝗢𝗩𝗘\n☎️Hotline: 097.989.6616\n⏰Open Daily: 08:30 - 23:00\n-----------------\n🏩 Hệ thống cửa hàng BEMORI \n🐻TP.Hồ Chí Minh\n▪️ 162B Nguyễn Gia Trí, P. Thạnh Mỹ Tây\n▪️228 Lê Văn Sỹ, P.Tân Sơn Hòa\n🐻TP.Hà Nội\n▪️ 388 Xã Đàn, P.Văn Miếu\n▪️275 Bạch Mai, P.Bạch Mai\n▪️368 Nguyễn Trãi, P.Đại Mỗ\n▪️411 Nguyễn Văn Cừ, P.Bồ Đề\n▪️161 Xuân Thủy, P.Cầu Giấy\n▪️104 -106 Cầu Giấy, P.Nghĩa Đô\n▪️1028 Đường Láng, P.Láng",
+        "cta": "MESSAGE_PAGE",
+        "linkUrl": "",
+        "imageUrl": "",
+        "images": []
+      },
+      "spend": 120175,
+      "impressions": 1028,
+      "reach": 834,
+      "clicks": 27,
+      "engagement": 19,
+      "messages": 3,
+      "leads": 0,
+      "purchases": 0,
+      "purchaseValue": 0,
+      "roas": 0
+    },
+    {
+      "day": "2026-12-17",
+      "account": "Pa15",
+      "bm": "BM1",
       "id": "120249609271650340",
       "name": "12.12. Noel – hải cẩu người tuyết giống em (reel)",
       "status": "ACTIVE",
@@ -22030,8 +22059,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 119670,
-      "impressions": 3865,
+      "spend": 119717,
+      "impressions": 3866,
       "reach": 3512,
       "clicks": 58,
       "engagement": 1230,
@@ -22039,7 +22068,7 @@
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 580000,
-      "roas": 4.85
+      "roas": 4.84
     },
     {
       "day": "2026-12-17",
@@ -22069,35 +22098,6 @@
       "purchases": 1,
       "purchaseValue": 220000,
       "roas": 1.85
-    },
-    {
-      "day": "2026-12-17",
-      "account": "Pa15",
-      "bm": "BM1",
-      "id": "120249490243030340",
-      "name": "04.12. Noel – Teddy bên em khi anh vắng (bài ảnh)",
-      "status": "ACTIVE",
-      "objective": "OUTCOME_SALES",
-      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
-      "thumb": "thumbs/120249490243030340.jpg",
-      "creative": {
-        "title": "",
-        "body": "🧸 Khi anh vắng mặt, đã có Teddy bên em 💗\n\nNoel năm nay, anh gửi Teddy đến thay mình trao những chiếc ôm thật ấm áp. Để mỗi lần em ôm Teddy là một lần cảm nhận được tình yêu mà anh gửi gắm 🎄🎁\n\n#bemori #HugTeddyUnboxLove \n---------------------\n𝗕𝗘𝗠𝗢𝗥𝗜 | 𝗛𝗨𝗚 𝗧𝗘𝗗𝗗𝗬, 𝗨𝗡𝗕𝗢𝗫 𝗟𝗢𝗩𝗘\n☎️Hotline: 097.989.6616\n⏰Open Daily: 08:30 - 23:00\n-----------------\n🏩 Hệ thống cửa hàng BEMORI \n🐻TP.Hồ Chí Minh\n▪️ 162B Nguyễn Gia Trí, P. Thạnh Mỹ Tây\n▪️228 Lê Văn Sỹ, P.Tân Sơn Hòa\n🐻TP.Hà Nội\n▪️ 388 Xã Đàn, P.Văn Miếu\n▪️275 Bạch Mai, P.Bạch Mai\n▪️368 Nguyễn Trãi, P.Đại Mỗ\n▪️411 Nguyễn Văn Cừ, P.Bồ Đề\n▪️161 Xuân Thủy, P.Cầu Giấy\n▪️104 -106 Cầu Giấy, P.Nghĩa Đô\n▪️1028 Đường Láng, P.Láng",
-        "cta": "MESSAGE_PAGE",
-        "linkUrl": "",
-        "imageUrl": "",
-        "images": []
-      },
-      "spend": 118810,
-      "impressions": 1027,
-      "reach": 831,
-      "clicks": 27,
-      "engagement": 19,
-      "messages": 3,
-      "leads": 0,
-      "purchases": 0,
-      "purchaseValue": 0,
-      "roas": 0
     },
     {
       "day": "2026-12-17",
@@ -22146,8 +22146,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 112950,
-      "impressions": 939,
+      "spend": 113234,
+      "impressions": 942,
       "reach": 731,
       "clicks": 26,
       "engagement": 20,
@@ -22175,16 +22175,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 112506,
-      "impressions": 897,
-      "reach": 686,
+      "spend": 112545,
+      "impressions": 898,
+      "reach": 687,
       "clicks": 28,
       "engagement": 15,
       "messages": 2,
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 1030000,
-      "roas": 9.16
+      "roas": 9.15
     },
     {
       "day": "2026-12-17",
@@ -22204,8 +22204,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 112207,
-      "impressions": 835,
+      "spend": 112239,
+      "impressions": 836,
       "reach": 632,
       "clicks": 24,
       "engagement": 18,
@@ -22233,8 +22233,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 109795,
-      "impressions": 5240,
+      "spend": 109831,
+      "impressions": 5241,
       "reach": 4901,
       "clicks": 126,
       "engagement": 1260,
@@ -22320,9 +22320,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 101515,
-      "impressions": 973,
-      "reach": 728,
+      "spend": 101533,
+      "impressions": 974,
+      "reach": 730,
       "clicks": 33,
       "engagement": 15,
       "messages": 2,
