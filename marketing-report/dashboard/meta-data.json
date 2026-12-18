@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:31:43.729Z",
+  "generatedAt": "2026-12-18T21:31:37.387Z",
   "since": "2025-01-01",
   "until": "2026-12-18",
   "accounts": [
@@ -5684,11 +5684,11 @@
       "igPurchaseValue": 1240000
     },
     "2026-12-18": {
-      "facebook": 2540381,
+      "facebook": 2541283,
       "instagram": 102000,
       "messenger": 0,
       "audience_network": 0,
-      "total": 2654272,
+      "total": 2655174,
       "igPurchaseValue": 0
     }
   },
@@ -22270,11 +22270,11 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 401295,
-      "impressions": 57662,
+      "spend": 401369,
+      "impressions": 57672,
       "reach": 52369,
       "clicks": 186,
-      "engagement": 577,
+      "engagement": 578,
       "messages": 0,
       "leads": 0,
       "purchases": 0,
@@ -22328,9 +22328,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 186884,
-      "impressions": 1650,
-      "reach": 1010,
+      "spend": 186915,
+      "impressions": 1652,
+      "reach": 1013,
       "clicks": 53,
       "engagement": 31,
       "messages": 1,
@@ -22372,6 +22372,35 @@
       "day": "2026-12-18",
       "account": "Pa15",
       "bm": "BM1",
+      "id": "120249609271670340",
+      "name": "12.12. Noel – cánh cụt mũ dâu cầm hoa (reel)",
+      "status": "ACTIVE",
+      "objective": "OUTCOME_SALES",
+      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
+      "thumb": "thumbs/120249609271670340.jpg",
+      "creative": {
+        "title": "",
+        "body": "mấy bà mấy ông phải biết làm gì rùi đó nhaaa =)))\n#Bemori #quagiangsinh #noel #gaubong",
+        "cta": "MESSAGE_PAGE",
+        "linkUrl": "",
+        "imageUrl": "",
+        "images": []
+      },
+      "spend": 108097,
+      "impressions": 1496,
+      "reach": 1171,
+      "clicks": 18,
+      "engagement": 246,
+      "messages": 7,
+      "leads": 2,
+      "purchases": 1,
+      "purchaseValue": 478000,
+      "roas": 4.42
+    },
+    {
+      "day": "2026-12-18",
+      "account": "Pa15",
+      "bm": "BM1",
       "id": "120249662896620340",
       "name": "16.12. Noel – cái cớ để gần Dáng Xinh (reel)",
       "status": "ACTIVE",
@@ -22396,35 +22425,6 @@
       "purchases": 2,
       "purchaseValue": 1309000,
       "roas": 12.12
-    },
-    {
-      "day": "2026-12-18",
-      "account": "Pa15",
-      "bm": "BM1",
-      "id": "120249609271670340",
-      "name": "12.12. Noel – cánh cụt mũ dâu cầm hoa (reel)",
-      "status": "ACTIVE",
-      "objective": "OUTCOME_SALES",
-      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
-      "thumb": "thumbs/120249609271670340.jpg",
-      "creative": {
-        "title": "",
-        "body": "mấy bà mấy ông phải biết làm gì rùi đó nhaaa =)))\n#Bemori #quagiangsinh #noel #gaubong",
-        "cta": "MESSAGE_PAGE",
-        "linkUrl": "",
-        "imageUrl": "",
-        "images": []
-      },
-      "spend": 107805,
-      "impressions": 1495,
-      "reach": 1171,
-      "clicks": 18,
-      "engagement": 246,
-      "messages": 7,
-      "leads": 2,
-      "purchases": 1,
-      "purchaseValue": 478000,
-      "roas": 4.43
     },
     {
       "day": "2026-12-18",
@@ -22502,8 +22502,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 101168,
-      "impressions": 1480,
+      "spend": 101179,
+      "impressions": 1481,
       "reach": 1133,
       "clicks": 62,
       "engagement": 39,
@@ -22705,8 +22705,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 93794,
-      "impressions": 713,
+      "spend": 93815,
+      "impressions": 714,
       "reach": 527,
       "clicks": 17,
       "engagement": 10,
@@ -22792,8 +22792,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 90502,
-      "impressions": 1330,
+      "spend": 90752,
+      "impressions": 1331,
       "reach": 1079,
       "clicks": 27,
       "engagement": 253,
@@ -22879,8 +22879,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 56354,
-      "impressions": 617,
+      "spend": 56481,
+      "impressions": 618,
       "reach": 504,
       "clicks": 24,
       "engagement": 12,
@@ -22888,7 +22888,7 @@
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 234000,
-      "roas": 4.15
+      "roas": 4.14
     }
   ]
 }
