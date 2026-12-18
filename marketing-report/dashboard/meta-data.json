@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:31:45.966Z",
+  "generatedAt": "2026-12-18T19:31:47.740Z",
   "since": "2025-01-01",
   "until": "2026-12-18",
   "accounts": [
@@ -5684,11 +5684,11 @@
       "igPurchaseValue": 1240000
     },
     "2026-12-18": {
-      "facebook": 2535390,
-      "instagram": 102002,
+      "facebook": 2538180,
+      "instagram": 102010,
       "messenger": 0,
       "audience_network": 0,
-      "total": 2649283,
+      "total": 2652082,
       "igPurchaseValue": 0
     }
   },
@@ -22270,9 +22270,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 400852,
-      "impressions": 57600,
-      "reach": 52319,
+      "spend": 401122,
+      "impressions": 57638,
+      "reach": 52369,
       "clicks": 186,
       "engagement": 577,
       "messages": 0,
@@ -22357,16 +22357,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 115549,
-      "impressions": 1295,
-      "reach": 887,
+      "spend": 115590,
+      "impressions": 1297,
+      "reach": 890,
       "clicks": 50,
       "engagement": 37,
       "messages": 1,
       "leads": 4,
       "purchases": 3,
       "purchaseValue": 1303000,
-      "roas": 11.28
+      "roas": 11.27
     },
     {
       "day": "2026-12-18",
@@ -22444,8 +22444,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 103538,
-      "impressions": 1766,
+      "spend": 104455,
+      "impressions": 1769,
       "reach": 1466,
       "clicks": 26,
       "engagement": 409,
@@ -22453,7 +22453,7 @@
       "leads": 2,
       "purchases": 2,
       "purchaseValue": 1459000,
-      "roas": 14.09
+      "roas": 13.97
     },
     {
       "day": "2026-12-18",
@@ -22488,35 +22488,6 @@
       "day": "2026-12-18",
       "account": "Pa15",
       "bm": "BM1",
-      "id": "120249609271660340",
-      "name": "12.12. Noel – Unbox set quà 199K cánh cụt 3 outfit (bài ảnh)",
-      "status": "ACTIVE",
-      "objective": "OUTCOME_SALES",
-      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
-      "thumb": "thumbs/120249609271660340.jpg",
-      "creative": {
-        "title": "",
-        "body": "🐧🎀 𝐔𝐍𝐁𝐎𝐗 𝐒𝐄𝐓 𝐐𝐔𝐀̀ 𝐍𝐎𝐄𝐋 𝟏𝟗𝟗𝐊 💗\n👉Duy nhất từ ngày 5/12 - 25/12/2026\n\n☃️ĐỒNG GIÁ 199K set quà Noel cánh cụt bông, 3 outfit xinh xắn: mũ áo choàng đỏ, mũ cây thông, mũ nồi khăn kẻ\n☃️TẶNG túi đựng Noel, đèn led miễn phí\n\n- Chương trình áp dụng khi mua online và tại hệ thống cửa hàng\n- Không giới hạn số lượng mua, không yêu cầu hóa đơn đính kèm\n\nCùng Bemori đón Giáng Sinh thật ấm áp bên những em cánh cụt thật đáng yêu nhé cả nhà mình ơi ❤️🎄\n#bemori #giangsinh #HugTeddyUnboxLove\n---------------------\n𝗕𝗘𝗠𝗢𝗥𝗜 | 𝗛𝗨𝗚 𝗧𝗘𝗗𝗗𝗬, 𝗨𝗡𝗕𝗢𝗫 𝗟𝗢𝗩𝗘\n☎️Hotline: 097.989.6616\n⏰Open Daily: 08:30 - 23:00\n-----------------\n🏩 Hệ thống cửa hàng BEMORI \n🐻TP.Hồ Chí Minh\n▪️ 162B Nguyễn Gia Trí, P. Thạnh Mỹ Tây\n▪️228 Lê Văn Sỹ, P.Tân Sơn Hòa\n🐻TP.Hà Nội\n▪️ 388 Xã Đàn, P.Văn Miếu\n▪️275 Bạch Mai, P.Bạch Mai\n▪️368 Nguyễn Trãi, P.Đại Mỗ\n▪️411 Nguyễn Văn Cừ, P.Bồ Đề\n▪️161 Xuân Thủy, P.Cầu Giấy\n▪️104 -106 Cầu Giấy, P.Nghĩa Đô\n▪️1028 Đường Láng, P.Láng",
-        "cta": "MESSAGE_PAGE",
-        "linkUrl": "",
-        "imageUrl": "",
-        "images": []
-      },
-      "spend": 101034,
-      "impressions": 782,
-      "reach": 571,
-      "clicks": 23,
-      "engagement": 15,
-      "messages": 2,
-      "leads": 0,
-      "purchases": 0,
-      "purchaseValue": 0,
-      "roas": 0
-    },
-    {
-      "day": "2026-12-18",
-      "account": "Pa15",
-      "bm": "BM1",
       "id": "120249662896590340",
       "name": "16.12. Noel – combo quà xinh Noel trọn tình (bài ảnh)",
       "status": "ACTIVE",
@@ -22531,8 +22502,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 100834,
-      "impressions": 975,
+      "spend": 101114,
+      "impressions": 976,
       "reach": 744,
       "clicks": 30,
       "engagement": 15,
@@ -22540,7 +22511,36 @@
       "leads": 4,
       "purchases": 2,
       "purchaseValue": 609000,
-      "roas": 6.04
+      "roas": 6.02
+    },
+    {
+      "day": "2026-12-18",
+      "account": "Pa15",
+      "bm": "BM1",
+      "id": "120249609271660340",
+      "name": "12.12. Noel – Unbox set quà 199K cánh cụt 3 outfit (bài ảnh)",
+      "status": "ACTIVE",
+      "objective": "OUTCOME_SALES",
+      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
+      "thumb": "thumbs/120249609271660340.jpg",
+      "creative": {
+        "title": "",
+        "body": "🐧🎀 𝐔𝐍𝐁𝐎𝐗 𝐒𝐄𝐓 𝐐𝐔𝐀̀ 𝐍𝐎𝐄𝐋 𝟏𝟗𝟗𝐊 💗\n👉Duy nhất từ ngày 5/12 - 25/12/2026\n\n☃️ĐỒNG GIÁ 199K set quà Noel cánh cụt bông, 3 outfit xinh xắn: mũ áo choàng đỏ, mũ cây thông, mũ nồi khăn kẻ\n☃️TẶNG túi đựng Noel, đèn led miễn phí\n\n- Chương trình áp dụng khi mua online và tại hệ thống cửa hàng\n- Không giới hạn số lượng mua, không yêu cầu hóa đơn đính kèm\n\nCùng Bemori đón Giáng Sinh thật ấm áp bên những em cánh cụt thật đáng yêu nhé cả nhà mình ơi ❤️🎄\n#bemori #giangsinh #HugTeddyUnboxLove\n---------------------\n𝗕𝗘𝗠𝗢𝗥𝗜 | 𝗛𝗨𝗚 𝗧𝗘𝗗𝗗𝗬, 𝗨𝗡𝗕𝗢𝗫 𝗟𝗢𝗩𝗘\n☎️Hotline: 097.989.6616\n⏰Open Daily: 08:30 - 23:00\n-----------------\n🏩 Hệ thống cửa hàng BEMORI \n🐻TP.Hồ Chí Minh\n▪️ 162B Nguyễn Gia Trí, P. Thạnh Mỹ Tây\n▪️228 Lê Văn Sỹ, P.Tân Sơn Hòa\n🐻TP.Hà Nội\n▪️ 388 Xã Đàn, P.Văn Miếu\n▪️275 Bạch Mai, P.Bạch Mai\n▪️368 Nguyễn Trãi, P.Đại Mỗ\n▪️411 Nguyễn Văn Cừ, P.Bồ Đề\n▪️161 Xuân Thủy, P.Cầu Giấy\n▪️104 -106 Cầu Giấy, P.Nghĩa Đô\n▪️1028 Đường Láng, P.Láng",
+        "cta": "MESSAGE_PAGE",
+        "linkUrl": "",
+        "imageUrl": "",
+        "images": []
+      },
+      "spend": 101095,
+      "impressions": 784,
+      "reach": 572,
+      "clicks": 23,
+      "engagement": 15,
+      "messages": 2,
+      "leads": 0,
+      "purchases": 0,
+      "purchaseValue": 0,
+      "roas": 0
     },
     {
       "day": "2026-12-18",
@@ -22618,16 +22618,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 97123,
-      "impressions": 688,
-      "reach": 506,
+      "spend": 97597,
+      "impressions": 690,
+      "reach": 507,
       "clicks": 20,
       "engagement": 9,
       "messages": 1,
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 780000,
-      "roas": 8.03
+      "roas": 7.99
     },
     {
       "day": "2026-12-18",
@@ -22792,9 +22792,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 90372,
-      "impressions": 1326,
-      "reach": 1076,
+      "spend": 90458,
+      "impressions": 1329,
+      "reach": 1079,
       "clicks": 27,
       "engagement": 253,
       "messages": 6,
@@ -22850,9 +22850,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 70111,
-      "impressions": 1071,
-      "reach": 835,
+      "spend": 70542,
+      "impressions": 1075,
+      "reach": 840,
       "clicks": 17,
       "engagement": 122,
       "messages": 6,
@@ -22879,8 +22879,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 56116,
-      "impressions": 615,
+      "spend": 56354,
+      "impressions": 617,
       "reach": 503,
       "clicks": 24,
       "engagement": 12,
@@ -22888,7 +22888,7 @@
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 234000,
-      "roas": 4.17
+      "roas": 4.15
     }
   ]
 }
