@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:31:54.547Z",
+  "generatedAt": "2026-12-18T10:31:54.694Z",
   "since": "2025-01-01",
   "until": "2026-12-18",
   "accounts": [
@@ -5676,19 +5676,19 @@
       "igPurchaseValue": 425000
     },
     "2026-12-17": {
-      "facebook": 2476205,
+      "facebook": 2476747,
       "instagram": 88458,
       "messenger": 0,
       "audience_network": 0,
-      "total": 2571053,
+      "total": 2571595,
       "igPurchaseValue": 1240000
     },
     "2026-12-18": {
-      "facebook": 1608892,
-      "instagram": 70976,
+      "facebook": 1801566,
+      "instagram": 75102,
       "messenger": 0,
       "audience_network": 0,
-      "total": 1687371,
+      "total": 1885006,
       "igPurchaseValue": 0
     }
   },
@@ -22341,6 +22341,35 @@
     },
     {
       "day": "2026-12-18",
+      "account": "Bemori 3",
+      "bm": "BM2",
+      "id": "120260249523330112",
+      "name": "4.11.Gối ôm lạnh nhiều mẫu",
+      "status": "ACTIVE",
+      "objective": "OUTCOME_ENGAGEMENT",
+      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
+      "thumb": "thumbs/120260249523330112.jpg",
+      "creative": {
+        "title": "",
+        "body": "🤔 Hôm oi nóng, hôm trở lạnh - Mẹ chọn gối nào cho giấc ngủ con ngoan?\" \n\n🥲 Hôm nay 33 độ oi bức, mai sụt xuống 22 độ trở gió. Nhìn con trằn trọc, mẹ phân vân mãi: bật điều hòa thì sợ con lạnh, tắt đi thì con râm rấm mồ hôi lưng...\n\n✨ Gửi mẹ Bộ sưu tập Gối Kem Lạnh – \"bảo bối\" tự điều chỉnh theo nhiệt độ phòng vô cùng kỳ diệu! \n\n-  Bật điều hòa: Vải kem Lạnh lập tức mát rượi, xua tan oi nóng.\n\n- Tắt điều hòa: Gối giữ độ mềm mướt, thoáng mịn tự nhiên, ôm dịu êm không sợ bé giật mình.\n\n- Chất vải lành tính cho bé ôm ngủ mỗi ngày...\n\n👉 Mẹ lướt ảnh chọn mẫu rồi chốt liền tay cho bé nhe, BST đợt này xinh lắm, chậm chân là tiếc hụi đó ạ! 💕\n---------------------\n𝗕𝗘𝗠𝗢𝗥𝗜 | 𝗛𝗨𝗚 𝗧𝗘𝗗𝗗𝗬, 𝗨𝗡𝗕𝗢𝗫 𝗟𝗢𝗩𝗘\n☎️Hotline: 097.989.6616\n⏰Open Daily: 08:30 - 23:00\n-----------------\n🏩 Hệ thống cửa hàng BEMORI \n🐻TP.Hồ Chí Minh\n▪️ 162B Nguyễn Gia Trí, P. Thạnh Mỹ Tây\n▪️228 Lê Văn Sỹ, P.Tân Sơn Hòa\n🐻TP.Hà Nội\n▪️ 388 Xã Đàn, P.Văn Miếu\n▪️275 Bạch Mai, P.Bạch Mai\n▪️368 Nguyễn Trãi, P.Đại Mỗ\n▪️411 Nguyễn Văn Cừ, P.Bồ Đề\n▪️161 Xuân Thủy, P.Cầu Giấy\n▪️104 -106 Cầu Giấy, P.Nghĩa Đô\n▪️1028 Đường Láng, P.Láng",
+        "cta": "MESSAGE_PAGE",
+        "linkUrl": "",
+        "imageUrl": "",
+        "images": []
+      },
+      "spend": 77985,
+      "impressions": 1026,
+      "reach": 803,
+      "clicks": 49,
+      "engagement": 30,
+      "messages": 5,
+      "leads": 0,
+      "purchases": 0,
+      "purchaseValue": 0,
+      "roas": 0
+    },
+    {
+      "day": "2026-12-18",
       "account": "Pa15",
       "bm": "BM1",
       "id": "120249662896590340",
@@ -22367,35 +22396,6 @@
       "purchases": 2,
       "purchaseValue": 609000,
       "roas": 7.92
-    },
-    {
-      "day": "2026-12-18",
-      "account": "Bemori 3",
-      "bm": "BM2",
-      "id": "120260249523330112",
-      "name": "4.11.Gối ôm lạnh nhiều mẫu",
-      "status": "ACTIVE",
-      "objective": "OUTCOME_ENGAGEMENT",
-      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
-      "thumb": "thumbs/120260249523330112.jpg",
-      "creative": {
-        "title": "",
-        "body": "🤔 Hôm oi nóng, hôm trở lạnh - Mẹ chọn gối nào cho giấc ngủ con ngoan?\" \n\n🥲 Hôm nay 33 độ oi bức, mai sụt xuống 22 độ trở gió. Nhìn con trằn trọc, mẹ phân vân mãi: bật điều hòa thì sợ con lạnh, tắt đi thì con râm rấm mồ hôi lưng...\n\n✨ Gửi mẹ Bộ sưu tập Gối Kem Lạnh – \"bảo bối\" tự điều chỉnh theo nhiệt độ phòng vô cùng kỳ diệu! \n\n-  Bật điều hòa: Vải kem Lạnh lập tức mát rượi, xua tan oi nóng.\n\n- Tắt điều hòa: Gối giữ độ mềm mướt, thoáng mịn tự nhiên, ôm dịu êm không sợ bé giật mình.\n\n- Chất vải lành tính cho bé ôm ngủ mỗi ngày...\n\n👉 Mẹ lướt ảnh chọn mẫu rồi chốt liền tay cho bé nhe, BST đợt này xinh lắm, chậm chân là tiếc hụi đó ạ! 💕\n---------------------\n𝗕𝗘𝗠𝗢𝗥𝗜 | 𝗛𝗨𝗚 𝗧𝗘𝗗𝗗𝗬, 𝗨𝗡𝗕𝗢𝗫 𝗟𝗢𝗩𝗘\n☎️Hotline: 097.989.6616\n⏰Open Daily: 08:30 - 23:00\n-----------------\n🏩 Hệ thống cửa hàng BEMORI \n🐻TP.Hồ Chí Minh\n▪️ 162B Nguyễn Gia Trí, P. Thạnh Mỹ Tây\n▪️228 Lê Văn Sỹ, P.Tân Sơn Hòa\n🐻TP.Hà Nội\n▪️ 388 Xã Đàn, P.Văn Miếu\n▪️275 Bạch Mai, P.Bạch Mai\n▪️368 Nguyễn Trãi, P.Đại Mỗ\n▪️411 Nguyễn Văn Cừ, P.Bồ Đề\n▪️161 Xuân Thủy, P.Cầu Giấy\n▪️104 -106 Cầu Giấy, P.Nghĩa Đô\n▪️1028 Đường Láng, P.Láng",
-        "cta": "MESSAGE_PAGE",
-        "linkUrl": "",
-        "imageUrl": "",
-        "images": []
-      },
-      "spend": 74742,
-      "impressions": 987,
-      "reach": 766,
-      "clicks": 45,
-      "engagement": 27,
-      "messages": 4,
-      "leads": 0,
-      "purchases": 0,
-      "purchaseValue": 0,
-      "roas": 0
     },
     {
       "day": "2026-12-18",

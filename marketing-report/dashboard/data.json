@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:02:16.352Z",
+  "generatedAt": "2026-12-18T10:32:48.732Z",
   "source": "lark",
   "period": {
     "days": 601,
@@ -50986,9 +50986,9 @@
       "leadWeb": 0,
       "leadL5Web": 0,
       "leadL5FBAds": 0,
-      "metaFb": 2476205,
+      "metaFb": 2476747,
       "metaIg": 88458,
-      "metaTotal": 2571053,
+      "metaTotal": 2571595,
       "metaIgPixelRev": 1240000,
       "googleAds": 0
     },
@@ -51007,13 +51007,16 @@
       "bc": {},
       "store": {
         "Lê Văn Sỹ": 2922000,
-        "Nguyễn Gia Trí": 1231500
+        "Nguyễn Gia Trí": 1231500,
+        "Xã Đàn": 1330000,
+        "Nguyễn Trãi": 2848000,
+        "Cầu Giấy": 2574000
       },
-      "storeRev": 4153500,
-      "storeOnline": 1890114,
-      "storeTarget": 6880000,
-      "custIn": 10,
-      "custBuy": 10,
+      "storeRev": 10905500,
+      "storeOnline": 5858114,
+      "storeTarget": 21824000,
+      "custIn": 26,
+      "custBuy": 24,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -51032,9 +51035,9 @@
       "leadWeb": 0,
       "leadL5Web": 0,
       "leadL5FBAds": 0,
-      "metaFb": 1608892,
-      "metaIg": 70976,
-      "metaTotal": 1687371,
+      "metaFb": 1801566,
+      "metaIg": 75102,
+      "metaTotal": 1885006,
       "metaIgPixelRev": 0,
       "googleAds": 0
     }
@@ -63618,6 +63621,27 @@
     },
     {
       "day": "2026-12-18",
+      "account": "Bemori 3",
+      "bm": "BM2",
+      "id": "120260249523330112",
+      "name": "4.11.Gối ôm lạnh nhiều mẫu",
+      "status": "ACTIVE",
+      "objective": "OUTCOME_ENGAGEMENT",
+      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
+      "thumb": "thumbs/120260249523330112.jpg",
+      "spend": 77985,
+      "impressions": 1026,
+      "reach": 803,
+      "clicks": 49,
+      "engagement": 30,
+      "messages": 5,
+      "leads": 0,
+      "purchases": 0,
+      "purchaseValue": 0,
+      "roas": 0
+    },
+    {
+      "day": "2026-12-18",
       "account": "Pa15",
       "bm": "BM1",
       "id": "120249662896590340",
@@ -63636,27 +63660,6 @@
       "purchases": 2,
       "purchaseValue": 609000,
       "roas": 7.92
-    },
-    {
-      "day": "2026-12-18",
-      "account": "Bemori 3",
-      "bm": "BM2",
-      "id": "120260249523330112",
-      "name": "4.11.Gối ôm lạnh nhiều mẫu",
-      "status": "ACTIVE",
-      "objective": "OUTCOME_ENGAGEMENT",
-      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
-      "thumb": "thumbs/120260249523330112.jpg",
-      "spend": 74742,
-      "impressions": 987,
-      "reach": 766,
-      "clicks": 45,
-      "engagement": 27,
-      "messages": 4,
-      "leads": 0,
-      "purchases": 0,
-      "purchaseValue": 0,
-      "roas": 0
     },
     {
       "day": "2026-12-18",
@@ -64024,20 +64027,20 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2124299317,
-    "walkinOrders": 4167,
-    "marketingRevenue": 508520190,
-    "marketingOrdersEst": 885,
-    "custIn": 4438,
+    "walkinRevenue": 2131051317,
+    "walkinOrders": 4181,
+    "marketingRevenue": 512488190,
+    "marketingOrdersEst": 892,
+    "custIn": 4454,
     "closeRate": 94,
     "marketingPct": 19
   },
   "sales": {
-    "totalRevenue": 2329453067,
+    "totalRevenue": 2336205067,
     "salesCount": 357,
     "byType": {
       "Online": 205153750,
-      "Cửa hàng": 2124299317
+      "Cửa hàng": 2131051317
     },
     "onlinePct": 9,
     "storePct": 91
@@ -64054,20 +64057,20 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 285201250,
-    "walkinOrders": 509,
-    "marketingRevenue": 91676114,
-    "marketingOrdersEst": 197,
-    "custIn": 550,
-    "closeRate": 93,
-    "marketingPct": 24
+    "walkinRevenue": 291953250,
+    "walkinOrders": 523,
+    "marketingRevenue": 95644114,
+    "marketingOrdersEst": 205,
+    "custIn": 566,
+    "closeRate": 92,
+    "marketingPct": 25
   },
   "weekSales": {
-    "totalRevenue": 290793250,
+    "totalRevenue": 297545250,
     "salesCount": 12,
     "byType": {
       "Online": 5592000,
-      "Cửa hàng": 285201250
+      "Cửa hàng": 291953250
     },
     "onlinePct": 2,
     "storePct": 98
