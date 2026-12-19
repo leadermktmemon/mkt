@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T08:32:38.336Z",
+  "generatedAt": "2026-12-19T09:02:17.680Z",
   "source": "lark",
   "period": {
     "days": 602,
@@ -51060,15 +51060,16 @@
       "brands": {},
       "bc": {},
       "store": {
+        "Nguyễn Gia Trí": 1350000,
         "Nguyễn Trãi": 2108000,
         "Cầu Giấy": 2879000,
         "Láng": 1375000
       },
-      "storeRev": 6362000,
-      "storeOnline": 0,
-      "storeTarget": 9396000,
-      "custIn": 16,
-      "custBuy": 16,
+      "storeRev": 7712000,
+      "storeOnline": 1515000,
+      "storeTarget": 14436000,
+      "custIn": 20,
+      "custBuy": 20,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -64352,20 +64353,20 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2180216607,
-    "walkinOrders": 4152,
-    "marketingRevenue": 519038750,
-    "marketingOrdersEst": 896,
-    "custIn": 4414,
+    "walkinRevenue": 2181566607,
+    "walkinOrders": 4156,
+    "marketingRevenue": 520553750,
+    "marketingOrdersEst": 898,
+    "custIn": 4418,
     "closeRate": 94,
     "marketingPct": 19
   },
   "sales": {
-    "totalRevenue": 2358128357,
+    "totalRevenue": 2359478357,
     "salesCount": 307,
     "byType": {
       "Online": 177911750,
-      "Cửa hàng": 2180216607
+      "Cửa hàng": 2181566607
     },
     "onlinePct": 8,
     "storePct": 92
@@ -64382,20 +64383,20 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 450596100,
-    "walkinOrders": 694,
-    "marketingRevenue": 121068614,
-    "marketingOrdersEst": 260,
-    "custIn": 747,
+    "walkinRevenue": 451946100,
+    "walkinOrders": 698,
+    "marketingRevenue": 122583614,
+    "marketingOrdersEst": 263,
+    "custIn": 751,
     "closeRate": 93,
     "marketingPct": 21
   },
   "weekSales": {
-    "totalRevenue": 456188100,
+    "totalRevenue": 457538100,
     "salesCount": 12,
     "byType": {
       "Online": 5592000,
-      "Cửa hàng": 450596100
+      "Cửa hàng": 451946100
     },
     "onlinePct": 1,
     "storePct": 99
