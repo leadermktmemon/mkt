@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:32:25.747Z",
+  "generatedAt": "2026-12-19T10:02:27.515Z",
   "source": "lark",
   "period": {
     "days": 602,
@@ -51062,14 +51062,14 @@
       "store": {
         "Nguyễn Gia Trí": 1350000,
         "Nguyễn Trãi": 2108000,
-        "Cầu Giấy": 2879000,
-        "Láng": 1375000
+        "Cầu Giấy": 6304000,
+        "Láng": 2490000
       },
-      "storeRev": 7712000,
-      "storeOnline": 1515000,
-      "storeTarget": 14436000,
-      "custIn": 20,
-      "custBuy": 20,
+      "storeRev": 12252000,
+      "storeOnline": 1740000,
+      "storeTarget": 22896000,
+      "custIn": 28,
+      "custBuy": 28,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -64353,20 +64353,20 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2181566607,
-    "walkinOrders": 4156,
-    "marketingRevenue": 520553750,
-    "marketingOrdersEst": 898,
-    "custIn": 4418,
+    "walkinRevenue": 2186106607,
+    "walkinOrders": 4164,
+    "marketingRevenue": 520778750,
+    "marketingOrdersEst": 899,
+    "custIn": 4426,
     "closeRate": 94,
     "marketingPct": 19
   },
   "sales": {
-    "totalRevenue": 2359478357,
+    "totalRevenue": 2364018357,
     "salesCount": 307,
     "byType": {
       "Online": 177911750,
-      "Cửa hàng": 2181566607
+      "Cửa hàng": 2186106607
     },
     "onlinePct": 8,
     "storePct": 92
@@ -64383,20 +64383,20 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 451946100,
-    "walkinOrders": 698,
-    "marketingRevenue": 122583614,
-    "marketingOrdersEst": 263,
-    "custIn": 751,
+    "walkinRevenue": 456486100,
+    "walkinOrders": 706,
+    "marketingRevenue": 122808614,
+    "marketingOrdersEst": 264,
+    "custIn": 759,
     "closeRate": 93,
     "marketingPct": 21
   },
   "weekSales": {
-    "totalRevenue": 457538100,
+    "totalRevenue": 462078100,
     "salesCount": 12,
     "byType": {
       "Online": 5592000,
-      "Cửa hàng": 451946100
+      "Cửa hàng": 456486100
     },
     "onlinePct": 1,
     "storePct": 99
