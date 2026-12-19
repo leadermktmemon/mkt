@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:49:30.556Z",
+  "generatedAt": "2026-12-19T12:02:19.806Z",
   "source": "lark",
   "period": {
     "days": 602,
@@ -51060,6 +51060,7 @@
       "brands": {},
       "bc": {},
       "store": {
+        "Lê Văn Sỹ": 3804000,
         "Nguyễn Gia Trí": 1799000,
         "Nguyễn Trãi": 2108000,
         "Cầu Giấy": 6304000,
@@ -51067,11 +51068,11 @@
         "Láng": 2490000,
         "Xã Đàn": 4403500
       },
-      "storeRev": 18861000,
+      "storeRev": 22665000,
       "storeOnline": 4010000,
-      "storeTarget": 35280000,
-      "custIn": 44,
-      "custBuy": 43,
+      "storeTarget": 38160000,
+      "custIn": 50,
+      "custBuy": 49,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -64355,23 +64356,23 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2192715607,
-    "walkinOrders": 4179,
+    "walkinRevenue": 2196519607,
+    "walkinOrders": 4185,
     "marketingRevenue": 523048750,
     "marketingOrdersEst": 903,
-    "custIn": 4442,
+    "custIn": 4448,
     "closeRate": 94,
     "marketingPct": 19
   },
   "sales": {
-    "totalRevenue": 2370627357,
+    "totalRevenue": 2374431357,
     "salesCount": 307,
     "byType": {
       "Online": 177911750,
-      "Cửa hàng": 2192715607
+      "Cửa hàng": 2196519607
     },
-    "onlinePct": 8,
-    "storePct": 92
+    "onlinePct": 7,
+    "storePct": 93
   },
   "brands": {
     "Bemori": 0,
@@ -64385,20 +64386,20 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 463095100,
-    "walkinOrders": 721,
+    "walkinRevenue": 466899100,
+    "walkinOrders": 727,
     "marketingRevenue": 125078614,
     "marketingOrdersEst": 268,
-    "custIn": 775,
+    "custIn": 781,
     "closeRate": 93,
     "marketingPct": 21
   },
   "weekSales": {
-    "totalRevenue": 468687100,
+    "totalRevenue": 472491100,
     "salesCount": 12,
     "byType": {
       "Online": 5592000,
-      "Cửa hàng": 463095100
+      "Cửa hàng": 466899100
     },
     "onlinePct": 1,
     "storePct": 99
