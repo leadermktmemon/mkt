@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:32:34.911Z",
+  "generatedAt": "2026-12-20T10:02:29.626Z",
   "source": "lark",
   "period": {
     "days": 603,
@@ -51113,12 +51113,16 @@
       "social": 0,
       "brands": {},
       "bc": {},
-      "store": {},
-      "storeRev": 0,
-      "storeOnline": 0,
-      "storeTarget": 0,
-      "custIn": 0,
-      "custBuy": 0,
+      "store": {
+        "Lê Văn Sỹ": 3922000,
+        "Nguyễn Gia Trí": 125000,
+        "Cầu Giấy": 9318000
+      },
+      "storeRev": 13365000,
+      "storeOnline": 1954000,
+      "storeTarget": 15780000,
+      "custIn": 22,
+      "custBuy": 21,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -64675,23 +64679,23 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2191762357,
-    "walkinOrders": 4168,
-    "marketingRevenue": 522055250,
-    "marketingOrdersEst": 922,
-    "custIn": 4434,
+    "walkinRevenue": 2205127357,
+    "walkinOrders": 4189,
+    "marketingRevenue": 524009250,
+    "marketingOrdersEst": 925,
+    "custIn": 4456,
     "closeRate": 94,
     "marketingPct": 19
   },
   "sales": {
-    "totalRevenue": 2344144107,
+    "totalRevenue": 2357509107,
     "salesCount": 269,
     "byType": {
       "Online": 152381750,
-      "Cửa hàng": 2191762357
+      "Cửa hàng": 2205127357
     },
-    "onlinePct": 7,
-    "storePct": 93
+    "onlinePct": 6,
+    "storePct": 94
   },
   "brands": {
     "Bemori": 0,
@@ -64705,20 +64709,20 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 561310100,
-    "walkinOrders": 905,
-    "marketingRevenue": 144465614,
-    "marketingOrdersEst": 315,
-    "custIn": 971,
+    "walkinRevenue": 574675100,
+    "walkinOrders": 926,
+    "marketingRevenue": 146419614,
+    "marketingOrdersEst": 319,
+    "custIn": 993,
     "closeRate": 93,
     "marketingPct": 20
   },
   "weekSales": {
-    "totalRevenue": 572778100,
+    "totalRevenue": 586143100,
     "salesCount": 25,
     "byType": {
       "Online": 11468000,
-      "Cửa hàng": 561310100
+      "Cửa hàng": 574675100
     },
     "onlinePct": 2,
     "storePct": 98
