@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T06:01:39.390Z",
+  "generatedAt": "2026-12-20T06:03:11.354Z",
   "source": "lark",
   "period": {
     "days": 603,
@@ -51103,9 +51103,9 @@
     {
       "day": "2026-12-20",
       "online": {},
-      "onlineRev": 0,
+      "onlineRev": 5876000,
       "onlineRev31": 0,
-      "onlineOrders": 0,
+      "onlineOrders": 13,
       "onlineProducts": 0,
       "onlineTarget": 0,
       "fbAds": 0,
@@ -64669,29 +64669,29 @@
   ],
   "memonBills": [],
   "marketing": {
-    "onlineRevenue": 146505750,
-    "onlineOrders": 256,
-    "onlineAov": 572288,
+    "onlineRevenue": 152381750,
+    "onlineOrders": 269,
+    "onlineAov": 566475,
     "channels": []
   },
   "store": {
     "walkinRevenue": 2191762357,
     "walkinOrders": 4168,
     "marketingRevenue": 522055250,
-    "marketingOrdersEst": 912,
+    "marketingOrdersEst": 922,
     "custIn": 4434,
     "closeRate": 94,
     "marketingPct": 19
   },
   "sales": {
-    "totalRevenue": 2338268107,
-    "salesCount": 256,
+    "totalRevenue": 2344144107,
+    "salesCount": 269,
     "byType": {
-      "Online": 146505750,
+      "Online": 152381750,
       "Cửa hàng": 2191762357
     },
-    "onlinePct": 6,
-    "storePct": 94
+    "onlinePct": 7,
+    "storePct": 93
   },
   "brands": {
     "Bemori": 0,
@@ -64699,29 +64699,29 @@
     "Memon": 0
   },
   "weekMarketing": {
-    "onlineRevenue": 5592000,
-    "onlineOrders": 12,
-    "onlineAov": 466000,
+    "onlineRevenue": 11468000,
+    "onlineOrders": 25,
+    "onlineAov": 458720,
     "channels": []
   },
   "weekStore": {
     "walkinRevenue": 561310100,
     "walkinOrders": 905,
     "marketingRevenue": 144465614,
-    "marketingOrdersEst": 310,
+    "marketingOrdersEst": 315,
     "custIn": 971,
     "closeRate": 93,
     "marketingPct": 20
   },
   "weekSales": {
-    "totalRevenue": 566902100,
-    "salesCount": 12,
+    "totalRevenue": 572778100,
+    "salesCount": 25,
     "byType": {
-      "Online": 5592000,
+      "Online": 11468000,
       "Cửa hàng": 561310100
     },
-    "onlinePct": 1,
-    "storePct": 99
+    "onlinePct": 2,
+    "storePct": 98
   },
   "weekBrands": {
     "Bemori": 0,
