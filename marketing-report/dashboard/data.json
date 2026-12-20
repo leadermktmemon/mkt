@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T16:32:28.059Z",
+  "generatedAt": "2026-12-20T17:02:19.549Z",
   "source": "lark",
   "period": {
-    "days": 603,
+    "days": 604,
     "fromDate": "2025-01-01",
-    "toDate": "2026-12-20"
+    "toDate": "2026-12-21"
   },
   "channels": [
     "Facebook",
@@ -51153,6 +51153,49 @@
       "metaTotal": 2984787,
       "metaIgPixelRev": 545000,
       "googleAds": 0
+    },
+    {
+      "day": "2026-12-21",
+      "online": {},
+      "onlineRev": 0,
+      "onlineRev31": 0,
+      "onlineOrders": 0,
+      "onlineProducts": 0,
+      "onlineTarget": 0,
+      "fbAds": 0,
+      "ggAds": 0,
+      "social": 0,
+      "brands": {},
+      "bc": {},
+      "store": {},
+      "storeRev": 0,
+      "storeOnline": 0,
+      "storeTarget": 0,
+      "custIn": 0,
+      "custBuy": 0,
+      "memonRev": 0,
+      "leadRaw": 0,
+      "leadQual": 0,
+      "leadL4": 0,
+      "leadFB": 0,
+      "leadL4FB": 0,
+      "leadFBAds": 0,
+      "leadL4FBAds": 0,
+      "leadL5FB": 0,
+      "leadIG": 0,
+      "leadL4IG": 0,
+      "leadL5IG": 0,
+      "leadZalo": 0,
+      "leadL4Zalo": 0,
+      "leadL5Zalo": 0,
+      "leadWeb": 0,
+      "leadL5Web": 0,
+      "leadL5FBAds": 0,
+      "metaFb": 0,
+      "metaIg": 0,
+      "metaTotal": 0,
+      "metaIgPixelRev": 0,
+      "googleAds": 0
     }
   ],
   "creativeMap": {
@@ -64680,26 +64723,26 @@
   ],
   "memonBills": [],
   "marketing": {
-    "onlineRevenue": 152381750,
-    "onlineOrders": 269,
-    "onlineAov": 566475,
+    "onlineRevenue": 132608500,
+    "onlineOrders": 225,
+    "onlineAov": 589371,
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2285136357,
-    "walkinOrders": 4355,
-    "marketingRevenue": 538950250,
-    "marketingOrdersEst": 951,
-    "custIn": 4634,
+    "walkinRevenue": 2185928107,
+    "walkinOrders": 4167,
+    "marketingRevenue": 524595500,
+    "marketingOrdersEst": 890,
+    "custIn": 4439,
     "closeRate": 94,
     "marketingPct": 19
   },
   "sales": {
-    "totalRevenue": 2437518107,
-    "salesCount": 269,
+    "totalRevenue": 2318536607,
+    "salesCount": 225,
     "byType": {
-      "Online": 152381750,
-      "Cửa hàng": 2285136357
+      "Online": 132608500,
+      "Cửa hàng": 2185928107
     },
     "onlinePct": 6,
     "storePct": 94
@@ -64710,29 +64753,29 @@
     "Memon": 0
   },
   "weekMarketing": {
-    "onlineRevenue": 11468000,
-    "onlineOrders": 25,
-    "onlineAov": 458720,
+    "onlineRevenue": 0,
+    "onlineOrders": 0,
+    "onlineAov": 0,
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 654684100,
-    "walkinOrders": 1092,
-    "marketingRevenue": 161360614,
-    "marketingOrdersEst": 352,
-    "custIn": 1171,
-    "closeRate": 93,
-    "marketingPct": 20
+    "walkinRevenue": 0,
+    "walkinOrders": 0,
+    "marketingRevenue": 0,
+    "marketingOrdersEst": 0,
+    "custIn": 0,
+    "closeRate": 0,
+    "marketingPct": 0
   },
   "weekSales": {
-    "totalRevenue": 666152100,
-    "salesCount": 25,
+    "totalRevenue": 0,
+    "salesCount": 0,
     "byType": {
-      "Online": 11468000,
-      "Cửa hàng": 654684100
+      "Online": 0,
+      "Cửa hàng": 0
     },
-    "onlinePct": 2,
-    "storePct": 98
+    "onlinePct": 0,
+    "storePct": 0
   },
   "weekBrands": {
     "Bemori": 0,
@@ -64740,9 +64783,9 @@
     "Memon": 0
   },
   "weekPeriod": {
-    "from": "2026-12-14",
-    "to": "2026-12-20",
-    "days": 7
+    "from": "2026-12-21",
+    "to": "2026-12-21",
+    "days": 1
   },
   "monthlyTargets": {
     "2025-01": 860000000,
