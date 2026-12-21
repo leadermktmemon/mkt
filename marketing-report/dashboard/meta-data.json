@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:31:52.472Z",
+  "generatedAt": "2026-12-21T19:31:42.218Z",
   "since": "2025-01-01",
   "until": "2026-12-21",
   "accounts": [
@@ -5700,19 +5700,19 @@
       "igPurchaseValue": 0
     },
     "2026-12-20": {
-      "facebook": 2905151,
+      "facebook": 2905601,
       "instagram": 150333,
       "messenger": 0,
       "audience_network": 0,
-      "total": 3066852,
+      "total": 3067302,
       "igPurchaseValue": 545000
     },
     "2026-12-21": {
-      "facebook": 2049675,
-      "instagram": 76691,
+      "facebook": 2052455,
+      "instagram": 76682,
       "messenger": 0,
       "audience_network": 0,
-      "total": 2138263,
+      "total": 2141033,
       "igPurchaseValue": 0
     }
   },
@@ -22932,11 +22932,11 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 126458,
-      "impressions": 2998,
-      "reach": 2611,
+      "spend": 126908,
+      "impressions": 2999,
+      "reach": 2614,
       "clicks": 61,
-      "engagement": 455,
+      "engagement": 456,
       "messages": 7,
       "leads": 0,
       "purchases": 0,
@@ -23425,8 +23425,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 352327,
-      "impressions": 1750,
+      "spend": 353397,
+      "impressions": 1754,
       "reach": 1053,
       "clicks": 80,
       "engagement": 45,
@@ -23434,7 +23434,7 @@
       "leads": 4,
       "purchases": 3,
       "purchaseValue": 2115000,
-      "roas": 6
+      "roas": 5.98
     },
     {
       "day": "2026-12-21",
@@ -23456,7 +23456,7 @@
       },
       "spend": 229826,
       "impressions": 1639,
-      "reach": 942,
+      "reach": 945,
       "clicks": 65,
       "engagement": 33,
       "messages": 5,
@@ -23483,11 +23483,11 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 133022,
-      "impressions": 943,
+      "spend": 134177,
+      "impressions": 945,
       "reach": 509,
       "clicks": 21,
-      "engagement": 138,
+      "engagement": 139,
       "messages": 0,
       "leads": 0,
       "purchases": 0,
@@ -23512,8 +23512,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 122402,
-      "impressions": 1147,
+      "spend": 122440,
+      "impressions": 1148,
       "reach": 910,
       "clicks": 35,
       "engagement": 16,
@@ -23541,12 +23541,41 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 118975,
-      "impressions": 1030,
+      "spend": 119204,
+      "impressions": 1031,
       "reach": 754,
       "clicks": 26,
       "engagement": 20,
       "messages": 3,
+      "leads": 0,
+      "purchases": 0,
+      "purchaseValue": 0,
+      "roas": 0
+    },
+    {
+      "day": "2026-12-21",
+      "account": "Pa15",
+      "bm": "BM1",
+      "id": "120249689146890340",
+      "name": "18.12. Noel – anh người yêu tặng quà bất ngờ (reel)",
+      "status": "ACTIVE",
+      "objective": "OUTCOME_SALES",
+      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
+      "thumb": "thumbs/120249689146890340.jpg",
+      "creative": {
+        "title": "",
+        "body": "Khi có anh người yêu thích tặng quà bất ngờ kiểu 🥺 #bemori #gaubong #quatang #HugTeddyUnboxLove",
+        "cta": "MESSAGE_PAGE",
+        "linkUrl": "",
+        "imageUrl": "",
+        "images": []
+      },
+      "spend": 118039,
+      "impressions": 3318,
+      "reach": 2897,
+      "clicks": 65,
+      "engagement": 503,
+      "messages": 12,
       "leads": 0,
       "purchases": 0,
       "purchaseValue": 0,
@@ -23580,35 +23609,6 @@
       "purchases": 1,
       "purchaseValue": 550000,
       "roas": 4.66
-    },
-    {
-      "day": "2026-12-21",
-      "account": "Pa15",
-      "bm": "BM1",
-      "id": "120249689146890340",
-      "name": "18.12. Noel – anh người yêu tặng quà bất ngờ (reel)",
-      "status": "ACTIVE",
-      "objective": "OUTCOME_SALES",
-      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
-      "thumb": "thumbs/120249689146890340.jpg",
-      "creative": {
-        "title": "",
-        "body": "Khi có anh người yêu thích tặng quà bất ngờ kiểu 🥺 #bemori #gaubong #quatang #HugTeddyUnboxLove",
-        "cta": "MESSAGE_PAGE",
-        "linkUrl": "",
-        "imageUrl": "",
-        "images": []
-      },
-      "spend": 118006,
-      "impressions": 3317,
-      "reach": 2897,
-      "clicks": 65,
-      "engagement": 503,
-      "messages": 12,
-      "leads": 0,
-      "purchases": 0,
-      "purchaseValue": 0,
-      "roas": 0
     },
     {
       "day": "2026-12-21",
@@ -23715,8 +23715,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 114109,
-      "impressions": 15625,
+      "spend": 114116,
+      "impressions": 15626,
       "reach": 14277,
       "clicks": 37,
       "engagement": 31,
@@ -23802,16 +23802,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 102522,
-      "impressions": 4987,
+      "spend": 102640,
+      "impressions": 4988,
       "reach": 4948,
       "clicks": 125,
-      "engagement": 1310,
+      "engagement": 1311,
       "messages": 19,
       "leads": 6,
       "purchases": 3,
       "purchaseValue": 895500,
-      "roas": 8.73
+      "roas": 8.72
     },
     {
       "day": "2026-12-21",
