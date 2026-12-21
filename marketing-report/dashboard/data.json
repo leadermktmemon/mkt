@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:32:35.528Z",
+  "generatedAt": "2026-12-21T07:02:42.941Z",
   "source": "lark",
   "period": {
     "days": 604,
@@ -51167,12 +51167,14 @@
       "social": 0,
       "brands": {},
       "bc": {},
-      "store": {},
-      "storeRev": 0,
-      "storeOnline": 0,
-      "storeTarget": 0,
-      "custIn": 0,
-      "custBuy": 0,
+      "store": {
+        "Nguyễn Gia Trí": 1660000
+      },
+      "storeRev": 1660000,
+      "storeOnline": 3782250,
+      "storeTarget": 6480000,
+      "custIn": 4,
+      "custBuy": 3,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -64876,20 +64878,20 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2185928107,
-    "walkinOrders": 4167,
-    "marketingRevenue": 524595500,
-    "marketingOrdersEst": 890,
-    "custIn": 4439,
+    "walkinRevenue": 2187588107,
+    "walkinOrders": 4170,
+    "marketingRevenue": 528377750,
+    "marketingOrdersEst": 897,
+    "custIn": 4443,
     "closeRate": 94,
     "marketingPct": 19
   },
   "sales": {
-    "totalRevenue": 2318536607,
+    "totalRevenue": 2320196607,
     "salesCount": 225,
     "byType": {
       "Online": 132608500,
-      "Cửa hàng": 2185928107
+      "Cửa hàng": 2187588107
     },
     "onlinePct": 6,
     "storePct": 94
@@ -64906,23 +64908,23 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 0,
-    "walkinOrders": 0,
-    "marketingRevenue": 0,
+    "walkinRevenue": 1660000,
+    "walkinOrders": 3,
+    "marketingRevenue": 3782250,
     "marketingOrdersEst": 0,
-    "custIn": 0,
-    "closeRate": 0,
-    "marketingPct": 0
+    "custIn": 4,
+    "closeRate": 75,
+    "marketingPct": 69
   },
   "weekSales": {
-    "totalRevenue": 0,
+    "totalRevenue": 1660000,
     "salesCount": 0,
     "byType": {
       "Online": 0,
-      "Cửa hàng": 0
+      "Cửa hàng": 1660000
     },
     "onlinePct": 0,
-    "storePct": 0
+    "storePct": 100
   },
   "weekBrands": {
     "Bemori": 0,
