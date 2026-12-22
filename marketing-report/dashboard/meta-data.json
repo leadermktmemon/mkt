@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:31:41.293Z",
+  "generatedAt": "2026-12-22T22:31:39.776Z",
   "since": "2025-01-01",
   "until": "2026-12-22",
   "accounts": [
@@ -5716,11 +5716,11 @@
       "igPurchaseValue": 0
     },
     "2026-12-22": {
-      "facebook": 1754360,
+      "facebook": 1755315,
       "instagram": 63241,
       "messenger": 0,
       "audience_network": 0,
-      "total": 1826327,
+      "total": 1827282,
       "igPurchaseValue": 0
     }
   },
@@ -23636,16 +23636,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 323006,
-      "impressions": 1714,
-      "reach": 953,
+      "spend": 323190,
+      "impressions": 1715,
+      "reach": 955,
       "clicks": 70,
       "engagement": 39,
       "messages": 10,
       "leads": 10,
       "purchases": 6,
       "purchaseValue": 3845500,
-      "roas": 11.91
+      "roas": 11.9
     },
     {
       "day": "2026-12-22",
@@ -23781,16 +23781,45 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 110097,
-      "impressions": 1051,
-      "reach": 826,
-      "clicks": 35,
+      "spend": 110123,
+      "impressions": 1052,
+      "reach": 828,
+      "clicks": 36,
       "engagement": 21,
       "messages": 4,
       "leads": 0,
       "purchases": 1,
       "purchaseValue": 930000,
       "roas": 8.45
+    },
+    {
+      "day": "2026-12-22",
+      "account": "Pa15",
+      "bm": "BM1",
+      "id": "120249662896610340",
+      "name": "16.12. Noel – Teddy lãng tử (bài ảnh)",
+      "status": "ACTIVE",
+      "objective": "OUTCOME_SALES",
+      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
+      "thumb": "thumbs/120249662896610340.jpg",
+      "creative": {
+        "title": "",
+        "body": "🧸💗 Tuyển tập hội “bạn trai” Teddy lãng tử khiến nàng tương tư của nhà Bemori!\n\nNgười thì điển trai, người thì lãng mạn, người lại ghi điểm bằng chiếc ôm siêu ấm áp. Đúng chuẩn hội người yêu trong mơ, chỉ thiếu mỗi bước ghé Bemori rước \"chàng\" về tặng nàng thôi! 💗\n#bemori #giangsinh #HugTeddyUnboxLove\n---------------------\n𝗕𝗘𝗠𝗢𝗥𝗜 | 𝗛𝗨𝗚 𝗧𝗘𝗗𝗗𝗬, 𝗨𝗡𝗕𝗢𝗫 𝗟𝗢𝗩𝗘\n☎️Hotline: 097.989.6616\n⏰Open Daily: 08:30 - 23:00\n-----------------\n🏩 Hệ thống cửa hàng BEMORI \n🐻TP.Hồ Chí Minh\n▪️ 162B Nguyễn Gia Trí, P. Thạnh Mỹ Tây\n▪️228 Lê Văn Sỹ, P.Tân Sơn Hòa\n🐻TP.Hà Nội\n▪️ 388 Xã Đàn, P.Văn Miếu\n▪️275 Bạch Mai, P.Bạch Mai\n▪️368 Nguyễn Trãi, P.Đại Mỗ\n▪️411 Nguyễn Văn Cừ, P.Bồ Đề\n▪️161 Xuân Thủy, P.Cầu Giấy\n▪️104 -106 Cầu Giấy, P.Nghĩa Đô\n▪️1028 Đường Láng, P.Láng",
+        "cta": "MESSAGE_PAGE",
+        "linkUrl": "",
+        "imageUrl": "",
+        "images": []
+      },
+      "spend": 108112,
+      "impressions": 594,
+      "reach": 430,
+      "clicks": 33,
+      "engagement": 21,
+      "messages": 5,
+      "leads": 4,
+      "purchases": 1,
+      "purchaseValue": 245000,
+      "roas": 2.27
     },
     {
       "day": "2026-12-22",
@@ -23820,35 +23849,6 @@
       "purchases": 1,
       "purchaseValue": 2250000,
       "roas": 20.87
-    },
-    {
-      "day": "2026-12-22",
-      "account": "Pa15",
-      "bm": "BM1",
-      "id": "120249662896610340",
-      "name": "16.12. Noel – Teddy lãng tử (bài ảnh)",
-      "status": "ACTIVE",
-      "objective": "OUTCOME_SALES",
-      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
-      "thumb": "thumbs/120249662896610340.jpg",
-      "creative": {
-        "title": "",
-        "body": "🧸💗 Tuyển tập hội “bạn trai” Teddy lãng tử khiến nàng tương tư của nhà Bemori!\n\nNgười thì điển trai, người thì lãng mạn, người lại ghi điểm bằng chiếc ôm siêu ấm áp. Đúng chuẩn hội người yêu trong mơ, chỉ thiếu mỗi bước ghé Bemori rước \"chàng\" về tặng nàng thôi! 💗\n#bemori #giangsinh #HugTeddyUnboxLove\n---------------------\n𝗕𝗘𝗠𝗢𝗥𝗜 | 𝗛𝗨𝗚 𝗧𝗘𝗗𝗗𝗬, 𝗨𝗡𝗕𝗢𝗫 𝗟𝗢𝗩𝗘\n☎️Hotline: 097.989.6616\n⏰Open Daily: 08:30 - 23:00\n-----------------\n🏩 Hệ thống cửa hàng BEMORI \n🐻TP.Hồ Chí Minh\n▪️ 162B Nguyễn Gia Trí, P. Thạnh Mỹ Tây\n▪️228 Lê Văn Sỹ, P.Tân Sơn Hòa\n🐻TP.Hà Nội\n▪️ 388 Xã Đàn, P.Văn Miếu\n▪️275 Bạch Mai, P.Bạch Mai\n▪️368 Nguyễn Trãi, P.Đại Mỗ\n▪️411 Nguyễn Văn Cừ, P.Bồ Đề\n▪️161 Xuân Thủy, P.Cầu Giấy\n▪️104 -106 Cầu Giấy, P.Nghĩa Đô\n▪️1028 Đường Láng, P.Láng",
-        "cta": "MESSAGE_PAGE",
-        "linkUrl": "",
-        "imageUrl": "",
-        "images": []
-      },
-      "spend": 107775,
-      "impressions": 593,
-      "reach": 430,
-      "clicks": 33,
-      "engagement": 21,
-      "messages": 5,
-      "leads": 4,
-      "purchases": 1,
-      "purchaseValue": 245000,
-      "roas": 2.27
     },
     {
       "day": "2026-12-22",
