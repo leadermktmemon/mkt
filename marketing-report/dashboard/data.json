@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T06:32:57.687Z",
+  "generatedAt": "2026-12-22T07:02:48.307Z",
   "source": "lark",
   "period": {
     "days": 605,
@@ -51222,13 +51222,14 @@
       "brands": {},
       "bc": {},
       "store": {
+        "Cầu Giấy": 887000,
         "Nguyễn Trãi": 879000
       },
-      "storeRev": 879000,
-      "storeOnline": 0,
-      "storeTarget": 4060000,
-      "custIn": 3,
-      "custBuy": 3,
+      "storeRev": 1766000,
+      "storeOnline": 640000,
+      "storeTarget": 6685000,
+      "custIn": 6,
+      "custBuy": 6,
       "memonRev": 0,
       "leadRaw": 0,
       "leadQual": 0,
@@ -65058,20 +65059,20 @@
     "channels": []
   },
   "store": {
-    "walkinRevenue": 2181147107,
-    "walkinOrders": 4159,
-    "marketingRevenue": 557453749,
-    "marketingOrdersEst": 950,
-    "custIn": 4433,
+    "walkinRevenue": 2182034107,
+    "walkinOrders": 4162,
+    "marketingRevenue": 558093749,
+    "marketingOrdersEst": 952,
+    "custIn": 4436,
     "closeRate": 94,
     "marketingPct": 20
   },
   "sales": {
-    "totalRevenue": 2307250607,
+    "totalRevenue": 2308137607,
     "salesCount": 215,
     "byType": {
       "Online": 126103500,
-      "Cửa hàng": 2181147107
+      "Cửa hàng": 2182034107
     },
     "onlinePct": 5,
     "storePct": 95
@@ -65088,23 +65089,23 @@
     "channels": []
   },
   "weekStore": {
-    "walkinRevenue": 86366250,
-    "walkinOrders": 175,
-    "marketingRevenue": 41753250,
-    "marketingOrdersEst": 71,
-    "custIn": 189,
+    "walkinRevenue": 87253250,
+    "walkinOrders": 178,
+    "marketingRevenue": 42393250,
+    "marketingOrdersEst": 72,
+    "custIn": 192,
     "closeRate": 93,
     "marketingPct": 33
   },
   "weekSales": {
-    "totalRevenue": 90461250,
+    "totalRevenue": 91348250,
     "salesCount": 7,
     "byType": {
       "Online": 4095000,
-      "Cửa hàng": 86366250
+      "Cửa hàng": 87253250
     },
-    "onlinePct": 5,
-    "storePct": 95
+    "onlinePct": 4,
+    "storePct": 96
   },
   "weekBrands": {
     "Bemori": 0,
