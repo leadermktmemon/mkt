@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:31:52.798Z",
+  "generatedAt": "2026-12-23T19:31:38.935Z",
   "since": "2025-01-01",
   "until": "2026-12-23",
   "accounts": [
@@ -5724,11 +5724,11 @@
       "igPurchaseValue": 0
     },
     "2026-12-23": {
-      "facebook": 1727253,
-      "instagram": 60605,
+      "facebook": 1729362,
+      "instagram": 60615,
       "messenger": 0,
       "audience_network": 0,
-      "total": 1793168,
+      "total": 1795288,
       "igPurchaseValue": 0
     }
   },
@@ -23847,8 +23847,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 206169,
-      "impressions": 1366,
+      "spend": 206253,
+      "impressions": 1368,
       "reach": 829,
       "clicks": 52,
       "engagement": 26,
@@ -23905,9 +23905,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 108173,
-      "impressions": 1640,
-      "reach": 1187,
+      "spend": 108213,
+      "impressions": 1642,
+      "reach": 1189,
       "clicks": 56,
       "engagement": 34,
       "messages": 5,
@@ -23915,6 +23915,35 @@
       "purchases": 1,
       "purchaseValue": 700000,
       "roas": 6.47
+    },
+    {
+      "day": "2026-12-23",
+      "account": "Pa15",
+      "bm": "BM1",
+      "id": "120249490243130340",
+      "name": "04.12. Noel – quà nhỏ cho công chúa (reel)",
+      "status": "ACTIVE",
+      "objective": "OUTCOME_SALES",
+      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
+      "thumb": "thumbs/120249490243130340.jpg",
+      "creative": {
+        "title": "",
+        "body": "nho nhỏ thế này thui nha bé\n#Bemori #gaubong #quagiangsinh #noel",
+        "cta": "MESSAGE_PAGE",
+        "linkUrl": "",
+        "imageUrl": "",
+        "images": []
+      },
+      "spend": 107918,
+      "impressions": 2531,
+      "reach": 2498,
+      "clicks": 79,
+      "engagement": 741,
+      "messages": 7,
+      "leads": 0,
+      "purchases": 0,
+      "purchaseValue": 670000,
+      "roas": 6.21
     },
     {
       "day": "2026-12-23",
@@ -23949,35 +23978,6 @@
       "day": "2026-12-23",
       "account": "Pa15",
       "bm": "BM1",
-      "id": "120249490243130340",
-      "name": "04.12. Noel – quà nhỏ cho công chúa (reel)",
-      "status": "ACTIVE",
-      "objective": "OUTCOME_SALES",
-      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
-      "thumb": "thumbs/120249490243130340.jpg",
-      "creative": {
-        "title": "",
-        "body": "nho nhỏ thế này thui nha bé\n#Bemori #gaubong #quagiangsinh #noel",
-        "cta": "MESSAGE_PAGE",
-        "linkUrl": "",
-        "imageUrl": "",
-        "images": []
-      },
-      "spend": 107741,
-      "impressions": 2530,
-      "reach": 2498,
-      "clicks": 79,
-      "engagement": 740,
-      "messages": 7,
-      "leads": 0,
-      "purchases": 0,
-      "purchaseValue": 670000,
-      "roas": 6.22
-    },
-    {
-      "day": "2026-12-23",
-      "account": "Pa15",
-      "bm": "BM1",
       "id": "120249350629850340",
       "name": "25.11. Noel – cây thông bông (reel)",
       "status": "ACTIVE",
@@ -23992,8 +23992,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 105787,
-      "impressions": 4079,
+      "spend": 105850,
+      "impressions": 4080,
       "reach": 3897,
       "clicks": 93,
       "engagement": 1067,
@@ -24001,7 +24001,7 @@
       "leads": 8,
       "purchases": 3,
       "purchaseValue": 1306000,
-      "roas": 12.35
+      "roas": 12.34
     },
     {
       "day": "2026-12-23",
@@ -24021,16 +24021,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 104462,
-      "impressions": 1399,
-      "reach": 1112,
+      "spend": 105166,
+      "impressions": 1401,
+      "reach": 1114,
       "clicks": 34,
       "engagement": 258,
       "messages": 0,
       "leads": 0,
       "purchases": 1,
       "purchaseValue": 630000,
-      "roas": 6.03
+      "roas": 5.99
     },
     {
       "day": "2026-12-23",
@@ -24050,9 +24050,9 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 100290,
-      "impressions": 856,
-      "reach": 692,
+      "spend": 100299,
+      "impressions": 857,
+      "reach": 693,
       "clicks": 51,
       "engagement": 30,
       "messages": 8,
@@ -24108,8 +24108,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 96024,
-      "impressions": 608,
+      "spend": 96771,
+      "impressions": 610,
       "reach": 515,
       "clicks": 25,
       "engagement": 20,
@@ -24117,7 +24117,7 @@
       "leads": 8,
       "purchases": 3,
       "purchaseValue": 1069000,
-      "roas": 11.13
+      "roas": 11.05
     },
     {
       "day": "2026-12-23",
@@ -24137,8 +24137,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 92712,
-      "impressions": 1157,
+      "spend": 92863,
+      "impressions": 1158,
       "reach": 910,
       "clicks": 39,
       "engagement": 268,
@@ -24146,7 +24146,7 @@
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 905000,
-      "roas": 9.76
+      "roas": 9.75
     },
     {
       "day": "2026-12-23",
@@ -24166,10 +24166,10 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 86273,
-      "impressions": 793,
+      "spend": 86370,
+      "impressions": 795,
       "reach": 591,
-      "clicks": 18,
+      "clicks": 19,
       "engagement": 12,
       "messages": 2,
       "leads": 2,
@@ -24195,8 +24195,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 83538,
-      "impressions": 1875,
+      "spend": 83586,
+      "impressions": 1876,
       "reach": 1634,
       "clicks": 38,
       "engagement": 324,
