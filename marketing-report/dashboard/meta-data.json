@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:31:41.776Z",
+  "generatedAt": "2026-12-23T14:31:41.877Z",
   "since": "2025-01-01",
   "until": "2026-12-23",
   "accounts": [
@@ -5716,19 +5716,19 @@
       "igPurchaseValue": 0
     },
     "2026-12-22": {
-      "facebook": 1766907,
+      "facebook": 1767952,
       "instagram": 63241,
       "messenger": 0,
       "audience_network": 0,
-      "total": 1838874,
+      "total": 1839919,
       "igPurchaseValue": 0
     },
     "2026-12-23": {
-      "facebook": 1443933,
-      "instagram": 38507,
+      "facebook": 1529479,
+      "instagram": 42399,
       "messenger": 0,
       "audience_network": 0,
-      "total": 1486729,
+      "total": 1576494,
       "igPurchaseValue": 0
     }
   },
@@ -23499,8 +23499,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 111672,
-      "impressions": 1104,
+      "spend": 111687,
+      "impressions": 1105,
       "reach": 779,
       "clicks": 48,
       "engagement": 28,
@@ -23528,8 +23528,8 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 110309,
-      "impressions": 1056,
+      "spend": 110657,
+      "impressions": 1057,
       "reach": 828,
       "clicks": 36,
       "engagement": 21,
@@ -23537,7 +23537,7 @@
       "leads": 0,
       "purchases": 1,
       "purchaseValue": 930000,
-      "roas": 8.43
+      "roas": 8.4
     },
     {
       "day": "2026-12-22",
@@ -23702,16 +23702,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 101395,
-      "impressions": 754,
-      "reach": 495,
+      "spend": 101874,
+      "impressions": 755,
+      "reach": 497,
       "clicks": 15,
       "engagement": 9,
       "messages": 1,
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 234000,
-      "roas": 2.31
+      "roas": 2.3
     },
     {
       "day": "2026-12-22",
@@ -23731,11 +23731,11 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 99530,
-      "impressions": 2448,
+      "spend": 99733,
+      "impressions": 2449,
       "reach": 2131,
       "clicks": 47,
-      "engagement": 359,
+      "engagement": 360,
       "messages": 12,
       "leads": 0,
       "purchases": 0,
@@ -23818,16 +23818,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 262332,
-      "impressions": 1317,
-      "reach": 778,
-      "clicks": 63,
-      "engagement": 31,
+      "spend": 276873,
+      "impressions": 1389,
+      "reach": 816,
+      "clicks": 65,
+      "engagement": 32,
       "messages": 8,
       "leads": 8,
       "purchases": 3,
       "purchaseValue": 2290000,
-      "roas": 8.73
+      "roas": 8.27
     },
     {
       "day": "2026-12-23",
@@ -23847,16 +23847,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 178036,
-      "impressions": 1185,
-      "reach": 734,
-      "clicks": 44,
-      "engagement": 22,
+      "spend": 190401,
+      "impressions": 1243,
+      "reach": 762,
+      "clicks": 47,
+      "engagement": 23,
       "messages": 2,
-      "leads": 4,
-      "purchases": 1,
-      "purchaseValue": 220000,
-      "roas": 1.24
+      "leads": 6,
+      "purchases": 3,
+      "purchaseValue": 1140000,
+      "roas": 5.99
     },
     {
       "day": "2026-12-23",
@@ -23876,16 +23876,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 103873,
-      "impressions": 963,
-      "reach": 744,
-      "clicks": 42,
-      "engagement": 17,
+      "spend": 105241,
+      "impressions": 981,
+      "reach": 759,
+      "clicks": 44,
+      "engagement": 18,
       "messages": 6,
       "leads": 6,
       "purchases": 3,
       "purchaseValue": 909000,
-      "roas": 8.75
+      "roas": 8.64
     },
     {
       "day": "2026-12-23",
@@ -23905,16 +23905,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 95701,
-      "impressions": 1378,
-      "reach": 988,
-      "clicks": 47,
-      "engagement": 28,
+      "spend": 100491,
+      "impressions": 1477,
+      "reach": 1069,
+      "clicks": 51,
+      "engagement": 31,
       "messages": 4,
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 700000,
-      "roas": 7.31
+      "roas": 6.97
     },
     {
       "day": "2026-12-23",
@@ -23934,16 +23934,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 94538,
-      "impressions": 802,
-      "reach": 580,
-      "clicks": 41,
-      "engagement": 23,
+      "spend": 98241,
+      "impressions": 834,
+      "reach": 596,
+      "clicks": 42,
+      "engagement": 24,
       "messages": 4,
       "leads": 2,
       "purchases": 2,
       "purchaseValue": 613000,
-      "roas": 6.48
+      "roas": 6.24
     },
     {
       "day": "2026-12-23",
@@ -23963,16 +23963,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 90830,
-      "impressions": 2212,
-      "reach": 2192,
-      "clicks": 67,
-      "engagement": 636,
-      "messages": 4,
+      "spend": 96477,
+      "impressions": 2333,
+      "reach": 2307,
+      "clicks": 71,
+      "engagement": 666,
+      "messages": 6,
       "leads": 0,
       "purchases": 0,
       "purchaseValue": 670000,
-      "roas": 7.38
+      "roas": 6.94
     },
     {
       "day": "2026-12-23",
@@ -23992,16 +23992,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 89469,
-      "impressions": 3653,
-      "reach": 3493,
-      "clicks": 85,
-      "engagement": 943,
+      "spend": 94950,
+      "impressions": 3806,
+      "reach": 3620,
+      "clicks": 90,
+      "engagement": 979,
       "messages": 12,
       "leads": 8,
       "purchases": 3,
       "purchaseValue": 1306000,
-      "roas": 14.6
+      "roas": 13.75
     },
     {
       "day": "2026-12-23",
@@ -24021,16 +24021,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 88058,
-      "impressions": 564,
-      "reach": 480,
+      "spend": 91894,
+      "impressions": 576,
+      "reach": 489,
       "clicks": 23,
       "engagement": 18,
       "messages": 4,
       "leads": 8,
       "purchases": 3,
       "purchaseValue": 1069000,
-      "roas": 12.14
+      "roas": 11.63
     },
     {
       "day": "2026-12-23",
@@ -24050,45 +24050,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 85891,
-      "impressions": 766,
-      "reach": 617,
-      "clicks": 43,
-      "engagement": 26,
+      "spend": 90314,
+      "impressions": 793,
+      "reach": 643,
+      "clicks": 48,
+      "engagement": 29,
       "messages": 8,
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 425000,
-      "roas": 4.95
-    },
-    {
-      "day": "2026-12-23",
-      "account": "Pa15",
-      "bm": "BM1",
-      "id": "120248477805350340",
-      "name": "9.10.BST Hoa Video",
-      "status": "ACTIVE",
-      "objective": "OUTCOME_ENGAGEMENT",
-      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
-      "thumb": "thumbs/120248477805350340.jpg",
-      "creative": {
-        "title": "",
-        "body": "Mỗi ngày một bó hoa, mỗi bó hoa mang theo lời nhắn riêng #bemori #gaubong #hoa #quatang #couple",
-        "cta": "MESSAGE_PAGE",
-        "linkUrl": "",
-        "imageUrl": "",
-        "images": []
-      },
-      "spend": 84438,
-      "impressions": 499,
-      "reach": 273,
-      "clicks": 10,
-      "engagement": 71,
-      "messages": 0,
-      "leads": 0,
-      "purchases": 0,
-      "purchaseValue": 0,
-      "roas": 0
+      "roas": 4.71
     },
     {
       "day": "2026-12-23",
@@ -24108,16 +24079,45 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 84428,
-      "impressions": 1170,
-      "reach": 980,
+      "spend": 89468,
+      "impressions": 1234,
+      "reach": 1019,
       "clicks": 26,
-      "engagement": 214,
+      "engagement": 223,
       "messages": 0,
       "leads": 0,
       "purchases": 1,
       "purchaseValue": 630000,
-      "roas": 7.46
+      "roas": 7.04
+    },
+    {
+      "day": "2026-12-23",
+      "account": "Pa15",
+      "bm": "BM1",
+      "id": "120248477805350340",
+      "name": "9.10.BST Hoa Video",
+      "status": "ACTIVE",
+      "objective": "OUTCOME_ENGAGEMENT",
+      "optGoal": "MESSAGING_PURCHASE_CONVERSION",
+      "thumb": "thumbs/120248477805350340.jpg",
+      "creative": {
+        "title": "",
+        "body": "Mỗi ngày một bó hoa, mỗi bó hoa mang theo lời nhắn riêng #bemori #gaubong #hoa #quatang #couple",
+        "cta": "MESSAGE_PAGE",
+        "linkUrl": "",
+        "imageUrl": "",
+        "images": []
+      },
+      "spend": 87178,
+      "impressions": 531,
+      "reach": 286,
+      "clicks": 10,
+      "engagement": 75,
+      "messages": 0,
+      "leads": 0,
+      "purchases": 0,
+      "purchaseValue": 0,
+      "roas": 0
     },
     {
       "day": "2026-12-23",
@@ -24137,16 +24137,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 77820,
-      "impressions": 981,
-      "reach": 795,
-      "clicks": 33,
-      "engagement": 224,
-      "messages": 6,
+      "spend": 84669,
+      "impressions": 1048,
+      "reach": 843,
+      "clicks": 34,
+      "engagement": 239,
+      "messages": 7,
       "leads": 2,
       "purchases": 1,
       "purchaseValue": 905000,
-      "roas": 11.63
+      "roas": 10.69
     },
     {
       "day": "2026-12-23",
@@ -24166,11 +24166,11 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 72383,
-      "impressions": 1731,
-      "reach": 1531,
-      "clicks": 36,
-      "engagement": 302,
+      "spend": 75841,
+      "impressions": 1784,
+      "reach": 1552,
+      "clicks": 37,
+      "engagement": 312,
       "messages": 5,
       "leads": 0,
       "purchases": 0,
@@ -24195,16 +24195,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 59979,
-      "impressions": 552,
-      "reach": 448,
-      "clicks": 19,
-      "engagement": 12,
+      "spend": 61334,
+      "impressions": 567,
+      "reach": 453,
+      "clicks": 23,
+      "engagement": 15,
       "messages": 3,
-      "leads": 4,
-      "purchases": 1,
-      "purchaseValue": 234000,
-      "roas": 3.9
+      "leads": 6,
+      "purchases": 2,
+      "purchaseValue": 523000,
+      "roas": 8.53
     },
     {
       "day": "2026-12-23",
@@ -24224,16 +24224,16 @@
         "imageUrl": "",
         "images": []
       },
-      "spend": 21709,
-      "impressions": 234,
-      "reach": 191,
-      "clicks": 5,
-      "engagement": 5,
+      "spend": 44381,
+      "impressions": 421,
+      "reach": 335,
+      "clicks": 7,
+      "engagement": 6,
       "messages": 1,
-      "leads": 0,
-      "purchases": 0,
-      "purchaseValue": 0,
-      "roas": 0
+      "leads": 2,
+      "purchases": 1,
+      "purchaseValue": 239000,
+      "roas": 5.39
     }
   ]
 }
